@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Fire VFX Kit v2.0 — Visual Catalog (Godot 4)</title>
+<meta name="description" content="Interactive visual catalog of all 23 modular 3D fire effects and combined skills in the 3D Fire VFX Kit for Godot 4 (EN / JA).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3D Fire VFX Kit v2.1 — 23 Modular 3D Fire Effects &amp; Skills for Godot 4">
+<meta property="og:description" content="Pyro jets, burner jets, 3D explosions, fireballs, 10 combined fire skills, slope fire walls, and volumetric hearths. Click any short name to copy.">
+<meta property="og:image" content="https://burnedfishgames.github.io/vfx-catalog/fire/og_preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D Fire VFX Kit v2.1 — 23 Modular 3D Fire Effects &amp; Skills for Godot 4">
+<meta name="twitter:description" content="Browse all 23 modular 3D fire effects &amp; combined skills for Godot 4 &amp; copy short names in 1 click.">
+<meta name="twitter:image" content="https://burnedfishgames.github.io/vfx-catalog/fire/og_preview.png">
+<style>
+:root{
+  --bg:#111215; --surface:#17191e; --line:#262932; --line-hi:#3a3f4d;
+  --text:#f0f2f5; --sub:#9096a4; --dim:#646a78; --accent:#f5ac2a; --ok:#4cc38a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;-webkit-font-smoothing:antialiased}
+.page{max-width:1380px;margin:0 auto;padding:28px 24px 72px}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.top h1{margin:0;font-size:20px;font-weight:600;letter-spacing:-0.2px}
+.top p{margin:4px 0 0;color:var(--sub);font-size:13px}
+.top-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}
+.top-right a{color:var(--sub);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
+.top-right a:hover{color:var(--text);border-bottom-color:var(--sub)}
+.top-right a.store{color:var(--accent)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--sub);padding:4px 10px;font:12px inherit;cursor:pointer}
+.lang button.on{background:#252831;color:var(--text);font-weight:600}
+
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.notes{grid-template-columns:1fr}}
+.note{display:flex;gap:12px;align-items:center}
+.note img{width:112px;height:84px;object-fit:cover;background:#0a0b0d;border:1px solid var(--line);flex-shrink:0}
+.note h3{margin:0 0 3px;font-size:13px;font-weight:600;color:var(--text)}
+.note p{margin:0;font-size:12.5px;color:var(--sub);line-height:1.4}
+
+.controls{position:sticky;top:0;z-index:10;background:rgba(17,18,21,0.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.nav-tabs{display:flex;gap:18px;flex-wrap:wrap}
+.nav-tab{border:0;background:none;color:var(--sub);padding:6px 0;font:13.5px inherit;cursor:pointer;border-bottom:2px solid transparent}
+.nav-tab:hover{color:var(--text)}
+.nav-tab.on{color:var(--text);font-weight:600;border-bottom-color:var(--accent)}
+
+.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.search{width:240px;padding:6px 10px;background:var(--surface);border:1px solid var(--line);border-radius:4px;color:var(--text);font:13px inherit;outline:none}
+.search:focus{border-color:var(--line-hi)}
+
+.tier{margin-top:34px}
+.tier-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.tier-head h2{margin:0;font-size:16px;font-weight:600;letter-spacing:-0.1px}
+.tier-head span{font-size:12.5px;color:var(--sub)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.item{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}
+.item:hover{border-color:var(--line-hi)}
+.media{aspect-ratio:4/3;background:#0a0b0e;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px}
+.meta-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.name{font:600 14px/1.2 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;color:var(--text);cursor:pointer}
+.name:hover{color:var(--accent)}
+.right-meta{display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;color:var(--dim);letter-spacing:0.03em}
+.tag.lite{color:var(--ok);font-weight:600}
+.copy{border:1px solid var(--line);background:transparent;color:var(--sub);padding:2px 8px;border-radius:3px;font:11.5px inherit;cursor:pointer}
+.copy:hover{border-color:var(--line-hi);color:var(--text)}
+.copy.done{border-color:var(--ok);color:var(--ok)}
+.desc{margin:0;font-size:12.5px;color:var(--sub);line-height:1.42}
+
+.color-card{background:var(--surface);border:1px solid var(--line);padding:14px}
+.color-card img{width:100%;max-width:880px;display:block;margin:0 auto;border:1px solid var(--line)}
+
+.colors-note{margin-top:28px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;color:var(--sub)}
+.colors-note code{color:var(--text);font-family:ui-monospace,Consolas,monospace}
+.empty{padding:48px 0;text-align:center;color:var(--sub);display:none}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div>
+      <h1 id="u-title">3D Fire VFX Kit — Catalog</h1>
+      <p id="u-sub">23 modular 3D fire effects &amp; combined skills for Godot 4 · Click a short name to copy it for your AI coding assistant.</p>
+    </div>
+    <div class="top-right">
+      <a href="../slash/" id="u-slash">Slash Kit Catalog</a>
+      <a href="https://burnt-fish.itch.io/godot-3d-fire-vfx-lite" target="_blank" rel="noopener" id="u-lite">Free Fireball Lite</a>
+      <a class="store" href="https://burnt-fish.itch.io/godot-3d-fire-vfx-kit" target="_blank" rel="noopener" id="u-full">Full Kit ($7.99) →</a>
+      <div class="lang">
+        <button id="b-en" onclick="setLang('en')">EN</button>
+        <button id="b-ja" onclick="setLang('ja')">JA</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="notes" id="showcase-root"></section>
+
+  <div class="controls">
+    <nav class="nav-tabs" id="tabs-root"></nav>
+    <div class="filters">
+      <input class="search" type="search" id="q-in" oninput="render()" placeholder="Filter...">
+    </div>
+  </div>
+
+  <div id="root"></div>
+  <div class="empty" id="empty">No matching effects.</div>
+
+  <div class="colors-note" id="u-colors"></div>
+
+  <footer>
+    <span id="u-f1">Godot 4.3 – 4.7+ (Forward+ &amp; Compatibility) · 100% Procedural VFX · Commercial License</span>
+    <span id="u-f2">Included AGENTS.md maps every short name directly to Godot 4 scenes and recipes.</span>
+  </footer>
+</div>
+
+<script>
+const SHOWCASES = [{"clip": "clips/x1/sc_combat_duo.webp", "title_en": "2 Jet Styles: Pyro vs Burner", "title_ja": "2系統の炎ジェット：パイロ vs バーナー", "desc_en": "Billowing dragon breath with warm-lit charcoal smoke (fire jet) or clean ionized blowtorch / thruster flames (burner jet).", "desc_ja": "黒煙を伴う重厚な火炎放射（fire jet）と、煙ゼロの高圧バーナー／スラスター炎（burner jet）を用途で使い分け。"}, {"clip": "clips/x1/sc_fireball_blast.webp", "title_en": "Projectile + Impact Explosion", "title_ja": "飛翔体ファイアボール＋着弾爆発", "desc_en": "Attach fireball to any projectile and trigger fire blast on collision for instant combat readability.", "desc_ja": "飛翔体に fireball を載せ、着弾時に fire blast を再生する王道の戦闘セットアップ。"}, {"clip": "clips/x1/colors_7_strip.png", "title_en": "7 Shared Element Presets", "title_ja": "全エフェクト共通7属性カラー", "desc_en": "Switch any fire effect between Physical, Fire, Ice, Thunder, Wind, Guard, Dark, or custom RGB in one property.", "desc_ja": "Physical・Fire・Ice・Thunder・Wind・Guard・Dark の7色＋自由なカスタム色を1プロパティで切替。"}];
+const ITEMS = [{"name": "fire jet", "tier": "combat", "tag": "v2.0", "lite": false, "clip": "fire_jet", "en": "Volumetric billowing dragon breath and flamethrower stream with warm-lit charcoal smoke tail and optional wall deflection.", "ja": "熱に照らされた黒煙の尾を引く立体火炎放射・ドラゴンブレス。壁面衝突時の広がりにも対応。", "kw": "jet breath flamethrower dragon trap pyro smoke 火炎放射 ドラゴン ブレス パイロ"}, {"name": "burner jet", "tier": "combat", "tag": "v2.0", "lite": false, "clip": "burner_jet", "en": "High-pressure ionized blue-violet core gas burner, blowtorch, and thruster jet with taut flame blades and zero smoke.", "ja": "青紫の電離コアと鋭い高速炎ブレードを描く煙ゼロの高圧バーナー・スラスター炎。ICE色でイオン推進にも。", "kw": "burner blowtorch thruster plasma gas jet mech rocket バーナー トーチ スラスター 推進"}, {"name": "fire blast", "tier": "combat", "tag": "v2.0", "lite": false, "clip": "fire_blast", "en": "Compact 3D pyroclastic explosion for barrels, bombs, mines, and fireball impacts. Supports grounded dome or 360° mid-air burst.", "ja": "爆弾・樽・着弾用の高密度3Dパイロ爆発。地面接地ドームと空中360°爆発を1フラグで切替。", "kw": "blast explosion bomb barrel aoe impact impact 爆発 爆弾 樽 着弾"}, {"name": "fireball", "tier": "combat", "tag": "v2.0", "lite": true, "clip": "fireball", "en": "High-density 3D projectile fireball with world-space charcoal smoke and glowing cinder wake. Included free in Fire Lite.", "ja": "立体的な炎コアと黒煙・火の粉の尾を引く3Dファイアボール飛翔体。無料Lite版にも収録。", "kw": "fireball projectile orb shot magic lite ファイアボール 弾 魔法 ライト"}, {"name": "fire sweep", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_fire_sweep", "en": "Wide 110° sweeping dragon breath and flamethrower arc using FireJetVfx in one call.", "ja": "前方110°を扇状に薙ぎ払うドラゴンブレス／火炎放射の1行レシピ。", "kw": "sweep breath dragon arc fan jet 薙ぎ払い ブレス 扇状"}, {"name": "spin breath", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_spin_breath", "en": "Dual opposing FireJetVfx arms rotating 360° around a center point for dungeon traps or boss attacks.", "ja": "2方向へ火炎放射を噴きながら360°回転するダンジョントラップ・ボス回転ブレス。", "kw": "spin rotate trap breath dual 360 回転 トラップ ブレス"}, {"name": "cross burner", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_cross_burner", "en": "4-way high-pressure BurnerJetVfx pulsing outward in a crisp cross pattern from a pillar or floor trap.", "ja": "柱や床から十字4方向へ高圧バーナーが一斉噴射する周期トラップ。", "kw": "cross 4-way burner trap pillar pulse 十字 バーナー トラップ"}, {"name": "spiral nova", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_spiral_nova", "en": "Three angled-upward BurnerJetVfx arms spinning rapidly into a rising 3D vortex for boss awakenings or charge releases.", "ja": "斜め上48°の3本バーナーが高速回転し、立体的な炎の螺旋渦を巻き上げる解放演出。", "kw": "spiral nova vortex burner awakening charge 螺旋 ノヴァ 覚醒 渦"}, {"name": "fireball barrage", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_fireball_barrage", "en": "Fan-spread staggered 5-shot FireballVfx salvo for multi-shot spells and turret barrages.", "ja": "扇状に5発のファイアボールを時間差で斉射する魔法弾幕・タレット連射レシピ。", "kw": "barrage salvo fan multi fireball spread 弾幕 斉射 扇状 連射"}, {"name": "orbit shield", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_orbit_shield", "en": "Three smoke-free FireballVfx orbs orbiting a character on a tilted 3D ring with tangent-aligned flame tails.", "ja": "煙・火花ゼロのクリーンな火球3発がキャラ周囲を斜め3D軌道で周回する防御・自動攻撃オーブ。", "kw": "orbit shield barrier ring orbs survivor 周回 シールド オーブ バリア"}, {"name": "double helix", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_double_helix", "en": "Two clean FireballVfx orbs spiraling around each other in a forward double helix.", "ja": "2発のクリーンな火球が二重螺旋を描いて絡み合いながら直進する必殺魔法弾。", "kw": "double helix twin spiral fireball shot 二重螺旋 ツイン 必殺弾"}, {"name": "flame fountain", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_flame_fountain", "en": "Volcanic 360° upward fountain of clean FireballVfx orbs erupting and arcing outward.", "ja": "中心から上空へ火球が次々と打ち上がり放射状に降り注ぐ噴水・火山噴火ギミック。", "kw": "fountain volcano erupt scatter fireball 噴水 火山 噴火 打ち上げ"}, {"name": "meteor rain", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_meteor_rain", "en": "Staggered diagonal FireballVfx meteors slamming down into compact FireBlastVfx explosions.", "ja": "斜め上空から複数発のメテオが時間差で降り注ぎ、着弾点で小規模3D爆発が連鎖する大魔法。", "kw": "meteor rain skyfall blast aoe magic メテオ 隕石 連鎖爆発 大魔法"}, {"name": "mortar bomb", "tier": "skills", "tag": "Recipe", "lite": false, "clip": "skill_mortar_bomb", "en": "High parabolic FireballVfx lobbed onto a target point, detonating into a compact FireBlastVfx on landing.", "ja": "高い山なり放物線で飛んで着弾点で小規模爆発する迫撃砲・投擲火炎瓶レシピ。", "kw": "mortar bomb grenade lob arc parabolic 迫撃砲 投擲 ボム 放物線"}, {"name": "vol flame", "tier": "ambient", "tag": "Volumetric", "lite": false, "clip": "vol_flame", "en": "True 3D raymarched volumetric hearth flame that holds full thickness from 90° top-down and 360° camera angles.", "ja": "真上90°や360°どの角度から見ても薄くならない立体レイマーチ焚き火・暖炉炎。", "kw": "volume volumetric hearth fireplace 3d top-down 立体 暖炉 焚き火 真上"}, {"name": "fire wall", "tier": "ambient", "tag": "Terrain", "lite": false, "clip": "fire_wall", "en": "Running wall of fire spawned between any two world points with optional dynamic floor lighting.", "ja": "始点と終点を指定するだけで走る炎の壁。床を照らす動的ライト付き版も収録。", "kw": "wall line strip barrier spell 炎の壁 ライン バリア"}, {"name": "slope fire wall", "tier": "ambient", "tag": "Terrain", "lite": false, "clip": "slope_fire_wall", "en": "Slope-climbing fire wall that rises cleanly up stairs and uneven ramps while keeping flames upright.", "ja": "階段や坂道に沿って駆け上がる傾斜対応ファイアウォール。炎の向きは自動で垂直を維持。", "kw": "slope stair ramp incline wall 坂道 階段 傾斜 炎の壁"}, {"name": "fire ring", "tier": "ambient", "tag": "Terrain", "lite": false, "clip": "fire_ring", "en": "Closing circular arena ring of fire for boss phases, rituals, and expanding hazards.", "ja": "ボス戦のアリーナ封鎖や儀式に使える、ぐるりと閉じる炎のリング。", "kw": "ring circle arena boss ritual hazard リング 円 ボス 儀式"}, {"name": "fire pillar", "tier": "ambient", "tag": "Cel", "lite": false, "clip": "fire_pillar", "en": "Vertical erupting or sustained column of 3-band stylized fire for geysers, shrines, and pillars.", "ja": "噴き上げ（単発）と持続を切り替えられる3段セル調の垂直火柱。", "kw": "pillar column geyser erupt vertical 火柱 噴出 柱"}, {"name": "cel campfire", "tier": "ambient", "tag": "Cel", "lite": false, "clip": "cel_campfire", "en": "Multi-tongue stylized campfire bundle with unified wind sway and warm glow.", "ja": "複数の炎の舌が統一された風揺れで燃えるスタイライズド焚き火バンドル。", "kw": "campfire bonfire camp cel logs 焚き火 キャンプ セル"}, {"name": "brazier flame", "tier": "ambient", "tag": "Cel", "lite": false, "clip": "brazier_flame", "en": "Bold 3-band anime cel brazier flame in 1 draw call; desynchronizes automatically across rooms.", "ja": "1ドローコールで映える3段セル調の篝火（かがりび）炎。複数配置しても揺れが自動分散。", "kw": "brazier cel dungeon fire bowl 篝火 かがりび セル"}, {"name": "torch flame", "tier": "ambient", "tag": "Natural", "lite": false, "clip": "torch_flame", "en": "Soft natural flickering flame for wall torches, lanterns, and realistic stylized dungeons.", "ja": "自然な揺らぎと柔らかな輪郭の松明・ランタン向けナチュラル炎。", "kw": "torch natural lantern sconce 松明 たいまつ ナチュラル"}, {"name": "candle flame", "tier": "ambient", "tag": "Cel", "lite": false, "clip": "candle_flame", "en": "Crisp 1-draw-call stylized candle flame with metre-accurate scaling under any prop.", "ja": "どんなスケールの燭台の下でも実寸サイズを維持する1ドローコールのロウソク炎。", "kw": "candle wax lamp small cel ロウソク ろうそく キャンドル"}];
+
+const TEXT = {
+  en: {
+    title: "3D Fire VFX Kit — Catalog",
+    sub: "23 modular 3D fire effects & combined skills for Godot 4 · Click a short name to copy it for Cursor, Claude Code, or Antigravity",
+    slash: "Slash Kit Catalog",
+    lite: "Free Fireball Lite",
+    full: "Full Kit ($7.99) →",
+    ph: "Filter effects (jet, blast, meteor, orbit...)",
+    copy: "Copy",
+    done: "Copied",
+    liteTag: "Free in Lite",
+    empty: "No effects match your filter.",
+    colorsBar: "<strong>Color presets (all effects):</strong> <code>physical</code> · <code>fire</code> · <code>ice</code> · <code>thunder</code> · <code>wind</code> · <code>guard</code> · <code>dark</code> — or ask your AI assistant for any custom RGB color.",
+    f1: "Godot 4.3 – 4.7+ (Forward+ & Compatibility) · 100% Procedural VFX · Commercial Use Allowed",
+    f2: "Included AGENTS.md resolves every short name above into clean Godot 4 code.",
+    tabs: [
+      ["all", "All (23)"],
+      ["combat", "1. Core Combat (4)"],
+      ["skills", "2. Combined Skills (10)"],
+      ["ambient", "3. Ambient & Terrain (9)"],
+      ["lite", "Free in Lite (1)"],
+      ["colors", "7 Colors"]
+    ],
+    tiers: {
+      combat: ["1. Core Combat, Trap & Action Fire", "Volumetric dragon breath, ionized burner jets, 3D explosions, and moving fireballs"],
+      skills: ["2. Combined Fire Skills (1-Call Recipes)", "10 ready-to-call combat skills, traps, barrages, orbits, and boss patterns built from the core modules"],
+      ambient: ["3. Ambient, Prop & Terrain Fire", "Slope-climbing fire walls, closing arena rings, volumetric hearths, and 1-draw-call cel flames"],
+      colors: ["7 Element Color Reference", "Every effect supports all 7 built-in presets plus custom RGB colors"]
+    }
+  },
+  ja: {
+    title: "3D Fire VFX Kit — 収録エフェクト一覧",
+    sub: "Godot 4用 3D炎エフェクト＆応用レシピ全23種 · 短縮名をクリックでコピーし、AIアシスタントにそのまま指示できます",
+    slash: "斬撃キット一覧",
+    lite: "無料ファイアボールLite版",
+    full: "製品版 ($7.99) →",
+    ph: "エフェクトを検索 (jet, blast, meteor, orbit...)",
+    copy: "コピー",
+    done: "完了",
+    liteTag: "Lite収録",
+    empty: "該当するエフェクトがありません。",
+    colorsBar: "<strong>全エフェクト共通カラー：</strong> <code>physical</code> · <code>fire</code> · <code>ice</code> · <code>thunder</code> · <code>wind</code> · <code>guard</code> · <code>dark</code>（または自由なRGB指定に対応）",
+    f1: "Godot 4.3 – 4.7+（Forward+ / Compatibility）· 100%プロシージャルVFX · 商用利用可",
+    f2: "同梱の AGENTS.md により、上記の短縮名からそのまま Godot 4 コードへ配線できます。",
+    tabs: [
+      ["all", "すべて (23)"],
+      ["combat", "1. 戦闘コア炎 (4)"],
+      ["skills", "2. 応用スキルレシピ (10)"],
+      ["ambient", "3. 環境・地形炎 (9)"],
+      ["lite", "無料Lite収録 (1)"],
+      ["colors", "7属性カラー"]
+    ],
+    tiers: {
+      combat: ["1. 戦闘・トラップ・アクション コア炎", "立体パイロ火炎放射、高圧バーナー炎、3D爆発、3Dファイアボール"],
+      skills: ["2. 応用スキル＆トラップレシピ（1行呼び出し）", "4つのコア炎を組み合わせた、即戦力のボス技・弾幕・周回シールド・トラップ全10種"],
+      ambient: ["3. 環境・プロップ・地形炎", "坂道を登る炎の壁、閉じるボス戦リング、真上90°対応の立体焚き火、3段セル炎"],
+      colors: ["7属性カラーリファレンス", "全エフェクトで7種の組み込みプリセット＋カスタムRGBカラーに対応"]
+    }
+  }
+};
+
+let lang = new URLSearchParams(location.search).get("lang") === "ja" ? "ja" : "ja";
+let tab = "all";
+
+function setLang(l){
+  lang = l;
+  document.documentElement.lang = l;
+  document.getElementById("b-en").classList.toggle("on", l === "en");
+  document.getElementById("b-ja").classList.toggle("on", l === "ja");
+  const t = TEXT[l];
+  document.getElementById("u-title").textContent = t.title;
+  document.getElementById("u-sub").textContent = t.sub;
+  document.getElementById("u-slash").textContent = t.slash;
+  document.getElementById("u-lite").textContent = t.lite;
+  document.getElementById("u-full").textContent = t.full;
+  document.getElementById("q-in").placeholder = t.ph;
+  document.getElementById("empty").textContent = t.empty;
+  document.getElementById("u-colors").innerHTML = t.colorsBar;
+  document.getElementById("u-f1").textContent = t.f1;
+  document.getElementById("u-f2").textContent = t.f2;
+
+  document.getElementById("showcase-root").innerHTML = SHOWCASES.map(s => `
+    <div class="note">
+      <img src="${s.clip}" alt="${l === 'ja' ? s.title_ja : s.title_en}">
+      <div>
+        <h3>${l === 'ja' ? s.title_ja : s.title_en}</h3>
+        <p>${l === 'ja' ? s.desc_ja : s.desc_en}</p>
+      </div>
+    </div>`).join("");
+
+  renderTabs();
+  render();
+}
+
+function renderTabs(){
+  const t = TEXT[lang];
+  document.getElementById("tabs-root").innerHTML = t.tabs.map(([id, lbl]) =>
+    `<button class="nav-tab ${tab === id ? 'on' : ''}" onclick="setTab('${id}')">${lbl}</button>`
+  ).join("");
+}
+
+function setTab(id){ tab = id; renderTabs(); render(); }
+
+function copyName(name, btn){
+  navigator.clipboard.writeText(name).then(() => {
+    const t = TEXT[lang];
+    btn.textContent = t.done;
+    btn.classList.add("done");
+    setTimeout(() => { btn.textContent = t.copy; btn.classList.remove("done"); }, 1200);
+  });
+}
+
+function cardHtml(it){
+  const t = TEXT[lang];
+  const desc = lang === "ja" ? it.ja : it.en;
+  const liteBadge = it.lite ? `<span class="tag lite">${t.liteTag}</span>` : `<span class="tag">${it.tag}</span>`;
+  return `
+    <article class="item">
+      <div class="media"><img loading="lazy" src="clips/x1/${it.clip}.webp" alt="${it.name}"></div>
+      <div class="meta">
+        <div class="meta-top">
+          <span class="name" onclick="copyName('${it.name}', this.parentElement.querySelector('.copy'))">${it.name}</span>
+          <div class="right-meta">
+            ${liteBadge}
+            <button class="copy" onclick="copyName('${it.name}', this)">${t.copy}</button>
+          </div>
+        </div>
+        <p class="desc">${desc}</p>
+      </div>
+    </article>`;
+}
+
+function render(){
+  const root = document.getElementById("root");
+  const q = document.getElementById("q-in").value.trim().toLowerCase();
+  const t = TEXT[lang];
+
+  if (tab === "colors"){
+    document.getElementById("empty").style.display = "none";
+    root.innerHTML = `
+      <section class="tier">
+        <div class="tier-head"><h2>${t.tiers.colors[0]}</h2><span>${t.tiers.colors[1]}</span></div>
+        <div class="color-card"><img src="clips/x1/colors_7_strip.png" alt="7 Element Color Presets"></div>
+      </section>`;
+    return;
+  }
+
+  const list = ITEMS.filter(it => {
+    if (tab === "lite" && !it.lite) return false;
+    if (tab !== "all" && tab !== "lite" && it.tier !== tab) return false;
+    if (q){
+      const hay = (it.name + " " + it.en + " " + it.ja + " " + it.kw).toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (!list.length){
+    root.innerHTML = "";
+    document.getElementById("empty").style.display = "block";
+    return;
+  }
+  document.getElementById("empty").style.display = "none";
+
+  const order = tab === "all" ? ["combat", "skills", "ambient"] : (tab === "lite" ? ["combat"] : [tab]);
+  let html = "";
+  for (const tid of order){
+    const sub = list.filter(i => i.tier === tid);
+    if (!sub.length) continue;
+    html += `
+      <section class="tier">
+        <div class="tier-head"><h2>${t.tiers[tid][0]}</h2><span>${t.tiers[tid][1]}</span></div>
+        <div class="grid">${sub.map(cardHtml).join("")}</div>
+      </section>`;
+  }
+  root.innerHTML = html;
+}
+
+setLang(lang);
+</script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anime Slash &amp; Impact VFX Kit — 51 Modular 3D Effects Catalog for Godot 4</title>
+<meta name="description" content="Interactive EN/JA visual catalog of 51 modular Modern &amp; Classic Cel 3D VFX for Godot 4. Click any short name to copy it for your AI coding assistant.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Anime Slash &amp; Impact VFX Kit — 51 Modular 3D Effects for Godot 4">
+<meta property="og:description" content="Browse all 51 Modern &amp; Classic Cel 3D slashes, thrusts, trails, hits, skills &amp; single parts. 1-click short-name copy for AI coding assistants.">
+<meta property="og:image" content="https://burnedfishgames.github.io/vfx-catalog/slash/og_preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anime Slash &amp; Impact VFX Kit — 51 Modular 3D Effects for Godot 4">
+<meta name="twitter:description" content="Browse all 51 Modern &amp; Classic Cel 3D effects &amp; copy short names in 1 click.">
+<meta name="twitter:image" content="https://burnedfishgames.github.io/vfx-catalog/slash/og_preview.png">
+<style>
+:root{
+  --bg:#111215; --surface:#17191e; --line:#262932; --line-hi:#3a3f4d;
+  --text:#f0f2f5; --sub:#9096a4; --dim:#646a78; --accent:#e5b968; --ok:#4cc38a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;-webkit-font-smoothing:antialiased}
+.page{max-width:1380px;margin:0 auto;padding:28px 24px 72px}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.top h1{margin:0;font-size:20px;font-weight:600;letter-spacing:-0.2px}
+.top p{margin:4px 0 0;color:var(--sub);font-size:13px}
+.top-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}
+.top-right a{color:var(--sub);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
+.top-right a:hover{color:var(--text);border-bottom-color:var(--sub)}
+.top-right a.store{color:var(--accent)}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.lang button{border:0;background:transparent;color:var(--sub);padding:4px 10px;font:12px inherit;cursor:pointer}
+.lang button.on{background:#252831;color:var(--text);font-weight:600}
+
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.notes{grid-template-columns:1fr}}
+.note{display:flex;gap:12px;align-items:center}
+.note img{width:112px;height:84px;object-fit:cover;background:#0a0b0d;border:1px solid var(--line);flex-shrink:0}
+.note h3{margin:0 0 3px;font-size:13px;font-weight:600;color:var(--text)}
+.note p{margin:0;font-size:12.5px;color:var(--sub);line-height:1.4}
+
+.controls{position:sticky;top:0;z-index:10;background:rgba(17,18,21,0.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.nav-tabs{display:flex;gap:18px;flex-wrap:wrap}
+.nav-tab{border:0;background:none;color:var(--sub);padding:6px 0;font:13.5px inherit;cursor:pointer;border-bottom:2px solid transparent}
+.nav-tab:hover{color:var(--text)}
+.nav-tab.on{color:var(--text);font-weight:600;border-bottom-color:var(--accent)}
+
+.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.style-seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.style-seg button{border:0;background:transparent;color:var(--sub);padding:5px 10px;font:12.5px inherit;cursor:pointer}
+.style-seg button.on{background:#252831;color:var(--text);font-weight:600}
+.search{width:240px;padding:6px 10px;background:var(--surface);border:1px solid var(--line);border-radius:4px;color:var(--text);font:13px inherit;outline:none}
+.search:focus{border-color:var(--line-hi)}
+
+.tier{margin-top:34px}
+.tier-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.tier-head h2{margin:0;font-size:16px;font-weight:600;letter-spacing:-0.1px}
+.tier-head span{font-size:12.5px;color:var(--sub)}
+.sub-label{margin:18px 0 10px;font-size:11.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--dim)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.item{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}
+.item:hover{border-color:var(--line-hi)}
+.media{aspect-ratio:4/3;background:#0a0b0e;overflow:hidden}
+.media img{width:100%;height:100%;object-fit:cover;display:block}
+.meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px}
+.meta-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.name{font:600 14px/1.2 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;color:var(--text);cursor:pointer}
+.name:hover{color:var(--accent)}
+.right-meta{display:flex;align-items:center;gap:8px}
+.tag{font-size:11px;color:var(--dim);letter-spacing:0.03em}
+.tag.lite{color:var(--ok)}
+.copy{border:1px solid var(--line);background:transparent;color:var(--sub);padding:2px 8px;border-radius:3px;font:11.5px inherit;cursor:pointer}
+.copy:hover{border-color:var(--line-hi);color:var(--text)}
+.copy.done{border-color:var(--ok);color:var(--ok)}
+.desc{margin:0;font-size:12.5px;color:var(--sub);line-height:1.42}
+
+.colors-note{margin-top:28px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;color:var(--sub)}
+.colors-note code{color:var(--text);font-family:ui-monospace,Consolas,monospace}
+.empty{padding:48px 0;text-align:center;color:var(--sub);display:none}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div>
+      <h1 id="u-title">Anime Slash &amp; Impact VFX Kit</h1>
+      <p id="u-sub">51 modular 3D effects for Godot 4. Click any short name to copy it for your AI coding assistant.</p>
+    </div>
+    <div class="top-right">
+      <a href="https://burnt-fish.itch.io/anime-hit-impact-vfx-lite" target="_blank" rel="noopener" id="u-lite">Free Lite Sample</a>
+      <a class="store" href="https://burnt-fish.itch.io/anime-slash-impact-vfx-kit" target="_blank" rel="noopener" id="u-full">Full Kit ($9.99) →</a>
+      <div class="lang">
+        <button id="b-en" onclick="setLang('en')">EN</button>
+        <button id="b-ja" onclick="setLang('ja')">JA</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="notes" id="showcase-root"></section>
+
+  <div class="controls">
+    <nav class="nav-tabs" id="tabs-root"></nav>
+    <div class="filters">
+      <div class="style-seg">
+        <button id="st-all" onclick="setStyle('all')">All</button>
+        <button id="st-mod" onclick="setStyle('Modern')">Modern</button>
+        <button id="st-cel" onclick="setStyle('Cel')">Cel</button>
+      </div>
+      <input class="search" type="search" id="q-in" oninput="render()" placeholder="Filter...">
+    </div>
+  </div>
+
+  <div id="root"></div>
+  <div class="empty" id="empty">No matching effects.</div>
+
+  <div class="colors-note" id="u-colors"></div>
+
+  <footer>
+    <span id="u-f1">Godot 4.x (Forward+ &amp; Compatibility) · 100% Procedural Meshes &amp; Shaders · Commercial License</span>
+    <span id="u-f2">AGENTS.md maps every short name directly to GDScript scenes and layer flags.</span>
+  </footer>
+</div>
+
+<script>
+const SHOWCASES = [{"clip": "angle_demo", "title_en": "360° Swing Angle & Flip", "title_ja": "360° 自由な角度・左右反転", "desc_en": "Rotating and mirroring a single slash node across horizontal, diagonal, rising, and vertical planes.", "desc_ja": "1つの斬撃ノードを回転・反転させて、横・斜め・斬り上げ・縦斬りを描画。"}, {"clip": "modern_combo_katana", "title_en": "3-Hit Combo Demonstration", "title_ja": "3連撃モーションでの組み合わせ例", "desc_en": "Sequential mid-air slashes and directional hit impacts aligned to a 3-swing katana animation.", "desc_ja": "剣の軌道に合わせた斬撃とヒットエフェクトの連続再生デモ。"}, {"clip": "modern_combo_greatsword", "title_en": "Air & Ground Slash Demonstration", "title_ja": "空中斬撃＋地面接触の組み合わせ例", "desc_en": "4-swing greatsword demonstration combining mid-air arcs with mod scrape and mod slam.", "desc_ja": "通常の斬撃に地面擦り（mod scrape）と叩きつけ（mod slam）を交えた4連撃デモ。"}];
+const ITEMS = [{"name": "mod slash", "tier": "core", "style": "Modern", "lite": true, "clip": "modern_slash_arc", "en": "180° brush-gradient arc with spatial air refraction and spark ribbons.", "ja": "筆致グラデーション・空間屈折・火花リボンを伴う180°斬撃。", "kw": "sword swing attack katana arc 180 剣 刀 基本 横斬り"}, {"name": "mod wide", "tier": "core", "style": "Modern", "lite": false, "clip": "mod_wide", "en": "270° wide brush-gradient arc with spatial air refraction and spark ribbons.", "ja": "筆致グラデーション・空間屈折・火花リボンを伴う270°広角斬撃。", "kw": "wide 270 cleave arc 広角 大振り 薙ぎ払い"}, {"name": "mod spin", "tier": "core", "style": "Modern", "lite": false, "clip": "modern_slash_spin", "en": "360° full-circle brush slash with spatial air refraction and spark ribbons.", "ja": "空間屈折と火花リボンを伴う360°回転斬撃。", "kw": "whirlwind spin 360 circle 回転斬り フルスピン"}, {"name": "mod thrust", "tier": "core", "style": "Modern", "lite": false, "clip": "mod_thrust", "en": "Piercing spearhead wrapped in a spinning double-helix spiral cone and two coaxial shockwave rings.", "ja": "回転する二重螺旋コーンと2連の同軸リングを突き抜ける直進の槍閃エフェクト。", "kw": "thrust spear lance spiral cone ring 突き 刺突 槍 螺旋 リング"}, {"name": "mod stab", "tier": "core", "style": "Modern", "lite": false, "clip": "mod_stab", "en": "Razor-thin needle gleam wrapped in a sleek supersonic air-shroud cone, hilt cross-flash, and ring.", "ja": "十字閃光と小口径リングの中心から細身の円錐マッハベールをまとって鋭く伸びる刺突エフェクト。", "kw": "stab rapier needle fencing pierce 刺突 細身 ニードル 閃光"}, {"name": "mod claw", "tier": "core", "style": "Modern", "lite": false, "clip": "mod_claw", "en": "Staggered straight 3-talon slash leaving thin glowing cut lines.", "ja": "時間差で直線に切り裂き、細い発光痕を残す3本爪エフェクト。", "kw": "claw scratch talon triple 3本 爪 引っ掻き"}, {"name": "mod wave", "tier": "core", "style": "Modern", "lite": false, "clip": "modern_slash_wave", "en": "Symmetric crescent slash wave flying forward with spatial air refraction.", "ja": "空間屈折をまといながら前方へ飛ぶ左右対称の三日月斬撃波。", "kw": "wave crescent flying projectile 飛ぶ斬撃 三日月 斬撃波"}, {"name": "mod light", "tier": "core", "style": "Modern", "lite": false, "clip": "mod_light", "en": "Camera-facing single-quad 180° brush slash without particles.", "ja": "カメラ正対の板ポリゴン1枚・パーティクル無しで描画する軽量180°斬撃。", "kw": "lightweight billboard quad 2d 軽量 板ポリ カメラ正対"}, {"name": "mod trail", "tier": "core", "style": "Modern", "lite": false, "clip": "mod_trail", "en": "Real-time brush-gradient and air-refraction ribbon following a moving node.", "ja": "任意のノードの移動軌跡にリアルタイム追従する空間屈折リボン。", "kw": "weapon ribbon trail motion 軌跡 トレイル リボン"}, {"name": "mod hit", "tier": "core", "style": "Modern", "lite": true, "clip": "modern_impact_hit", "en": "4-point needle glint, cut slit, air-refraction ring, and flying chips.", "ja": "十字閃光・切り傷スリット・空間屈折リング・破片チップの標準ヒット。", "kw": "impact hit glint ring chips 命中 ヒット 衝撃"}, {"name": "mod heavy", "tier": "core", "style": "Modern", "lite": false, "clip": "modern_impact_heavy", "en": "Heavy hit with wide prism air-refraction ring and dark debris shards.", "ja": "大口径の空間屈折リングと黒い破片が飛び散る強ヒット。", "kw": "heavy impact smash debris 強ヒット 重撃 破片"}, {"name": "blunt hit", "tier": "core", "style": "Modern", "lite": false, "clip": "blunt_hit", "en": "Cut-free impact combining an air-refraction ring with chips and dark shards.", "ja": "切り傷スリットを省き、衝撃波リングと破片のみが弾ける打撃ヒット。", "kw": "blunt impact no cut ring debris 打撃 衝撃 破片"}, {"name": "cel slash", "tier": "core", "style": "Cel", "lite": true, "clip": "slash_arc_180", "en": "Crisp 3-band cel-shaded 180° slash arc.", "ja": "明快な3段セル塗りの180°斬撃。", "kw": "sword swing classic cel 180 セル 基本 横斬り"}, {"name": "cel wide", "tier": "core", "style": "Cel", "lite": false, "clip": "slash_spin_270", "en": "270° wide 3-band cel-shaded slash arc.", "ja": "3段セル塗りの270°広角斬撃。", "kw": "wide 270 cleave cel 広角 薙ぎ払い"}, {"name": "cel spin", "tier": "core", "style": "Cel", "lite": false, "clip": "slash_spin_360", "en": "360° full-circle 3-band cel-shaded spin slash.", "ja": "3段セル塗りの360°回転斬撃。", "kw": "whirlwind spin 360 cel 回転斬り フルスピン"}, {"name": "cel thrust", "tier": "core", "style": "Cel", "lite": false, "clip": "slash_thrust", "en": "3-band cel piercing spearhead with a spinning double-helix spiral cone and two coaxial rings.", "ja": "回転する二重螺旋コーンと2連の同軸リングを突き抜ける3段セル調の槍閃エフェクト。", "kw": "thrust spear lance spiral cone ring cel 突き 刺突 槍 螺旋"}, {"name": "cel stab", "tier": "core", "style": "Cel", "lite": false, "clip": "cel_stab", "en": "3-band cel needle gleam wrapped in a symmetric supersonic cone shroud, 4-point cross flash, and ring.", "ja": "十字スター閃光と小口径リングの中心から細身の円錐ベールをまとって伸びる3段セル調の刺突エフェクト。", "kw": "stab rapier needle fencing pierce cel 刺突 細身 ニードル"}, {"name": "cel claw", "tier": "core", "style": "Cel", "lite": false, "clip": "slash_claw_triple", "en": "Staggered straight 3-talon slash tapering cleanly in 3-band cel shading.", "ja": "時間差で直線に切り裂き、細く収束する3段セル調の3本爪エフェクト。", "kw": "claw scratch talon triple cel 爪 3本"}, {"name": "cel wave", "tier": "core", "style": "Cel", "lite": false, "clip": "skill_slash_wave", "en": "Symmetric 3-band cel crescent wave flying forward with an outer wind sheath.", "ja": "外周の風鞘をまとって前方へ飛ぶ左右対称の3段セル三日月波。", "kw": "wave crescent flying projectile cel 飛ぶ斬撃 三日月"}, {"name": "cel light", "tier": "core", "style": "Cel", "lite": false, "clip": "slash_sprite_2d", "en": "Camera-facing single-quad (2-triangle) 180° 3-band cel slash.", "ja": "カメラ正対の板ポリゴン1枚（2ポリゴン）で描画する軽量3段セル斬撃。", "kw": "lightweight billboard quad 2d cel 軽量 板ポリ カメラ正対"}, {"name": "cel trail", "tier": "core", "style": "Cel", "lite": false, "clip": "weapon_trail", "en": "Real-time 3-band cel-shaded ribbon trail following a moving node.", "ja": "任意のノードの移動軌跡にリアルタイム追従する3段セルリボン。", "kw": "weapon ribbon trail cel 軌跡 トレイル"}, {"name": "cel hit", "tier": "core", "style": "Cel", "lite": true, "clip": "cel_hit_ring", "en": "Directional jagged hit star paired with an expanding 3D shockwave ring.", "ja": "方向性のあるヒットスターと3D衝撃波リングを組み合わせた標準セルヒット。", "kw": "impact hit star ring cel 命中 ヒット"}, {"name": "cel heavy", "tier": "core", "style": "Cel", "lite": false, "clip": "impact_heavy", "en": "Large directional hit star accented with radial speed lines.", "ja": "大型のヒットスターに放射状のスピードラインを加えた強セルヒット。", "kw": "heavy hit speed lines star cel 強ヒット 集中線"}, {"name": "cel burst", "tier": "core", "style": "Cel", "lite": false, "clip": "impact_kill", "en": "Full-layer 16-ray 3D starburst with core flash, sparks, speed lines, and ring.", "ja": "中心コア・16方向スパイク・火花・衝撃波リングが同時に炸裂する全方位バースト。", "kw": "burst explosion starburst nova バースト 爆発 放射"}, {"name": "mod scrape", "tier": "combined", "style": "Modern", "lite": false, "clip": "modern_slash_scrape", "en": "Rising slash combined with a glowing floor scar, spark fan, and 3D dust.", "ja": "斬り上げ斬撃に、地面の発光焼け跡・火花扇・立体砂煙を重ねた複合エフェクト。", "kw": "scrape uppercut ground floor sparks dust 斬り上げ 地面 火花 土煙"}, {"name": "mod slam", "tier": "combined", "style": "Modern", "lite": false, "clip": "modern_slash_slam", "en": "Overhead cleave combined with a branching ground fissure, V-plume, and rock shards.", "ja": "縦斬撃に、地面の分岐亀裂・V字噴煙・飛び散る岩片を重ねた叩きつけエフェクト。", "kw": "slam overhead fissure plume rock 叩きつけ 地割れ 噴煙"}, {"name": "mod vortex", "tier": "combined", "style": "Modern", "lite": false, "clip": "mod_vortex", "en": "Two tilted 360° brush-gradient spin slashes intersecting in 3D space.", "ja": "角度の異なる2枚の360°モダン回転斬撃が交差する複合スピン。", "kw": "spin dual cross vortex 渦 交差 回転"}, {"name": "mod x claw", "tier": "combined", "style": "Modern", "lite": false, "clip": "mod_x_claw", "en": "Two intersecting 3-talon slashes leaving a lingering X-shaped glowing scar.", "ja": "3本爪が2拍で十字に交差し、発光するX字の爪痕が余韻を残す複合エフェクト。", "kw": "cross claw x scar Xクロー 十字 爪"}, {"name": "cel tornado", "tier": "combined", "style": "Cel", "lite": false, "clip": "cel_tornado", "en": "Three expanding 360° cel spin rings rising in a helical sequence.", "ja": "下段から上段へ3層に広がりながら立ち上がる3段セル螺旋スピン。", "kw": "whirlwind cyclone tornado helical 竜巻 螺旋 回転"}, {"name": "cel x claw", "tier": "combined", "style": "Cel", "lite": false, "clip": "cel_x_claw", "en": "Two intersecting 3-band cel 3-talon slashes leaving a sharp X-shaped scar.", "ja": "3段セル調の3本爪が2拍で十字に交差し、鋭いX字の傷跡を残す複合エフェクト。", "kw": "cross claw x cel Xクロー 十字 爪"}, {"name": "charge bomb", "tier": "combined", "style": "Cel", "lite": false, "clip": "spark_gather_release", "en": "Inward-gathering spark implosion followed immediately by a radial burst.", "ja": "周囲の光が中心へ収束した直後に全方位へ破裂する2段階エフェクト。", "kw": "implode gather charge burst 収束 チャージ 破裂"}, {"name": "blast", "tier": "combined", "style": "Cel", "lite": false, "clip": "skill_blast", "en": "Central flash burst accompanied by three sequential floor shockwave rings.", "ja": "中心の閃光バーストから3段階の床衝撃波リングが順番に広がる爆発エフェクト。", "kw": "explosion blast shockwave rings 大爆発 爆発 衝撃波"}, {"name": "chain blast", "tier": "combined", "style": "Cel", "lite": false, "clip": "skill_chain", "en": "Forward-marching line of ground eruptions finishing with a larger blast.", "ja": "直線上に小爆発が順番に走り、終点で大きな爆発が起こる連鎖エフェクト。", "kw": "chain shockwave line eruption 連爆 連鎖 直線"}, {"name": "sky beam", "tier": "combined", "style": "Cel", "lite": false, "clip": "skill_falling_beam", "en": "Vertical pillar of light striking downward into a ground burst and shockwave.", "ja": "上空から垂直の光柱が落下し、着地地点に衝撃波と爆発が広がるエフェクト。", "kw": "beam pillar vertical strike 落雷 ビーム 光柱"}, {"name": "ground spikes", "tier": "combined", "style": "Cel", "lite": false, "clip": "skill_rising_crystals", "en": "Row of pointed pillars erupting sequentially forward from floor rings.", "ja": "地面のリングから鋭い結晶柱が前方へ順番に突き出すエフェクト。", "kw": "spikes pillars crystal row 結晶 柱 トゲ"}, {"name": "ring burst", "tier": "combined", "style": "Cel", "lite": false, "clip": "skill_ring_burst", "en": "Perimeter eruptions circling a zone before a central detonation.", "ja": "円周上を小爆発が一周したあと、中央が大爆発する時間差エフェクト。", "kw": "ring circle perimeter burst 円周 包囲 爆発"}, {"name": "blade flurry", "tier": "combined", "style": "Cel", "lite": false, "clip": "skill_flurry", "en": "Seven rapid intersecting slash gleams culminating in a full starburst.", "ja": "7本の鋭い閃光線が高速で空間を切り刻み、最後に全方位バーストで締める連続斬撃。", "kw": "flurry omnislash rapid cuts 乱舞 連続斬撃"}, {"name": "multi sparks", "tier": "combined", "style": "Cel", "lite": false, "clip": "spark_multi_hit", "en": "Cluster of crisp sparks popping rapidly in staggered positions.", "ja": "同一エリア内で小さなスパークが位置をずらしながら連続で弾けるエフェクト。", "kw": "multi sparks rapid cluster 多段 連続 火花 スパーク"}, {"name": "line sparks", "tier": "combined", "style": "Cel", "lite": false, "clip": "spark_line", "en": "Sequence of small sparks racing forward along a straight line.", "ja": "床面に沿って手前から奥へ一列にスパークが駆け抜けるエフェクト。", "kw": "line sparks row straight 一列 直線 火花 スパーク"}, {"name": "body sparks", "tier": "combined", "style": "Cel", "lite": false, "clip": "spark_scatter", "en": "Small sparks crackling intermittently throughout a 3D volume.", "ja": "立体空間のあちこちで断続的に小さなスパークが弾け続けるエフェクト。", "kw": "scatter volume crackle sparks 空間 断続 火花 スパーク"}, {"name": "glint", "tier": "parts", "style": "Modern", "lite": false, "clip": "part_glint", "en": "4-point needle cross flash paired with small twinkling stars.", "ja": "4方向に鋭く伸びる十字ニードル閃光ときらめき粒の単体パーツ。", "kw": "glint flash cross needle star 閃光 十字 キラッ"}, {"name": "lens ring", "tier": "parts", "style": "Modern", "lite": false, "clip": "part_lens_ring", "en": "Expanding air-refraction ring that bends the background with subtle prism dispersion.", "ja": "背景をプリズム状に歪ませながら広がる空間屈折リングの単体パーツ。", "kw": "lens ring refraction shockwave 屈折 歪み リング"}, {"name": "chips", "tier": "parts", "style": "Modern", "lite": false, "clip": "part_chips", "en": "Snappy cel-shaded slivers and dark polygonal shards bursting outward.", "ja": "放射状に勢いよく飛び散る発光チップと黒破片の単体パーツ。", "kw": "chips debris shards fragments 破片 チップ"}, {"name": "floor scar", "tier": "parts", "style": "Modern", "lite": false, "clip": "part_floor_scar", "en": "Glowing floor scorch line with a low spark fan and 3D dust plume (no blade).", "ja": "斬撃本体を含まない、地面の発光焼け跡・火花扇・立体砂煙の単体パーツ。", "kw": "floor scar scorch sparks dust 地面 焼け跡 火花 砂煙"}, {"name": "ring scar", "tier": "parts", "style": "Modern", "lite": false, "clip": "part_ring_scar", "en": "360° circular glowing ground scorch ring with low 3D dust (no blade).", "ja": "斬撃本体を含まない、360°円形の地面発光焼け跡と砂煙の単体パーツ。", "kw": "ring scar circle ground scorch 円形 地面 焼け跡"}, {"name": "slam crack", "tier": "parts", "style": "Modern", "lite": false, "clip": "part_slam_crack", "en": "Branching ground fissure with an upward V-plume and bouncing rock shards (no blade).", "ja": "斬撃本体を含まない、分岐する地面の亀裂・V字噴煙・岩片の単体パーツ。", "kw": "crack fissure plume rock ground 地割れ 亀裂 噴煙 岩片"}, {"name": "hit star", "tier": "parts", "style": "Cel", "lite": true, "clip": "impact_hit", "en": "Directional jagged 3-band cel hit star isolated on its own.", "ja": "指定方向へ鋭く伸びる3段セル調ヒットスターの単体パーツ。", "kw": "star hit flash cel 星 ヒットスター"}, {"name": "sparks", "tier": "parts", "style": "Cel", "lite": false, "clip": "spark_single", "en": "Compact 3-band cel star flash and broken-ring pop.", "ja": "小さな星と欠けたリングが軽快に弾ける3段セル調スパークの単体パーツ。", "kw": "sparks pop star cel 火花 スパーク 単発"}, {"name": "floor ring", "tier": "parts", "style": "Cel", "lite": true, "clip": "impact_dash", "en": "Flat 3-band cel 3D ring expanding horizontally across the floor.", "ja": "床面に水平に広がって消える3段セル調3Dリングの単体パーツ。", "kw": "floor ring ground flat cel 床 リング 水平"}, {"name": "air ring", "tier": "parts", "style": "Cel", "lite": false, "clip": "impact_buff", "en": "Camera-facing 3-band cel 3D ring expanding cleanly outward.", "ja": "カメラに正対して広がる3段セル調3Dリングの単体パーツ。", "kw": "air ring billboard cel 空中 リング 正対"}, {"name": "dash streak", "tier": "parts", "style": "Cel", "lite": false, "clip": "slash_trail_straight", "en": "Straight 3-band cel speed ribbon streaking along its forward axis.", "ja": "手前から奥へ真っ直ぐ伸びて抜ける3段セル調スピード帯の単体パーツ。", "kw": "streak ribbon straight speed cel 直線 スピード線 帯"}];
+const COLOR_STRIPS = [{"clip": "modern_slash_presets", "style": "Modern Slash — 7 Presets", "en": "physical · fire · ice · thunder · wind · guard · dark (+ custom colors)", "ja": "physical / fire / ice / thunder / wind / guard / dark（＋自由色指定）"}, {"clip": "modern_impact_presets", "style": "Modern Hit — 7 Presets", "en": "Modern Hit across all 7 color presets", "ja": "モダンヒット 7色比較"}, {"clip": "slash_presets", "style": "Cel Slash — 7 Presets", "en": "Classic 3-Band Cel Slash across all 7 color presets", "ja": "クラシック3段セル斬撃 7色比較"}, {"clip": "impact_presets", "style": "Cel Hit — 7 Presets", "en": "Classic 3-Band Cel Hit across all 7 color presets", "ja": "クラシック3段セルヒット 7色比較"}];
+
+const TEXT = {
+  en: {
+    title: "Anime Slash & Impact VFX Kit — Catalog",
+    sub: "51 modular 3D effects for Godot 4 · Click a short name to copy it for Cursor, Claude Code, or Antigravity",
+    lite: "Free Lite Starter",
+    full: "Full Kit ($9.99) →",
+    ph: "Filter effects (slash, ring, spark...)",
+    copy: "Copy",
+    done: "Copied",
+    liteTag: "Lite",
+    empty: "No effects match your filter.",
+    colorsBar: "<strong>Color presets (all effects):</strong> <code>physical</code> · <code>fire</code> · <code>ice</code> · <code>thunder</code> · <code>wind</code> · <code>guard</code> · <code>dark</code> — or ask your AI assistant for any custom color (e.g. \"red\", \"pink\", <code>#ff2255</code>).",
+    f1: "Godot 4.x (Forward+ & Compatibility) · 100% Procedural VFX · Commercial Use Allowed",
+    f2: "Included AGENTS.md resolves every short name above into clean Godot 4 code.",
+    subMod: "Modern 3D Action Style",
+    subCel: "Classic 3-Band Cel Style",
+    tabs: [
+      ["all", "All (51)"],
+      ["core", "1. Core Slashes & Hits (24)"],
+      ["combined", "2. Combined Skills (16)"],
+      ["parts", "3. Single Parts (11)"],
+      ["lite", "Free in Lite (6)"],
+      ["colors", "7 Colors"]
+    ],
+    tiers: {
+      core: ["1. Core Slashes, Trails & Hits", "Single-swing slash shapes, real-time weapon trails, and single-hit impacts"],
+      combined: ["2. Combined Finishers & Area Skills", "Ground-contact slashes, cross tears, explosions, beams, and multi-sparks"],
+      parts: ["3. Decomposed Single Parts", "Individual visual elements isolated into single-layer effects"],
+      colors: ["7 Element Color Reference", "Every effect supports all 7 built-in presets plus custom RGB colors"]
+    }
+  },
+  ja: {
+    title: "Anime Slash & Impact VFX Kit — 収録エフェクト一覧",
+    sub: "Godot 4用 3Dエフェクト全51種 · 短縮名をクリックでコピーし、AIアシスタントにそのまま指示できます",
+    lite: "無料Lite版",
+    full: "製品版 ($9.99) →",
+    ph: "エフェクトを検索 (slash, ring, spark...)",
+    copy: "コピー",
+    done: "完了",
+    liteTag: "Lite収録",
+    empty: "該当するエフェクトがありません。",
+    colorsBar: "<strong>全エフェクト共通カラー：</strong> <code>physical</code> · <code>fire</code> · <code>ice</code> · <code>thunder</code> · <code>wind</code> · <code>guard</code> · <code>dark</code>（または「赤色で」「<code>#ff2255</code>」など自由な色指定に対応）",
+    f1: "Godot 4.x (Forward+ / Compatibility対応) · 100%プロシージャルVFX · 商用利用可",
+    f2: "同梱の AGENTS.md が各短縮名（カタカナ呼びも可）を正確なGDScriptへ変換します。",
+    subMod: "Modern 3D Action（モダン調）",
+    subCel: "Classic 3-Band Cel（3段セル調）",
+    tabs: [
+      ["all", "すべて (51)"],
+      ["core", "1. 基本の斬撃・ヒット (24)"],
+      ["combined", "2. 複合技・範囲スキル (16)"],
+      ["parts", "3. 分解シングルパーツ (11)"],
+      ["lite", "無料Lite収録 (6)"],
+      ["colors", "7色見本"]
+    ],
+    tiers: {
+      core: ["1. 基本の単発斬撃・軌跡・ヒット", "単発の斬撃シェイプ、リアルタイム軌跡リボン、単発ヒット"],
+      combined: ["2. 組み合わせ済みの複合エフェクト・範囲エフェクト", "地面接触つきの斬撃、交差斬り、爆発、光柱、連続スパーク"],
+      parts: ["3. 分解シングルパーツ（1要素のみ）", "閃光・リング・破片・地面痕などを1要素ずつ取り出した単体パーツ"],
+      colors: ["7属性カラープリセット見本", "すべてのエフェクトで7属性＋自由なカスタムカラーを指定できます"]
+    }
+  }
+};
+
+let lang = "en";
+const params = new URLSearchParams(location.search);
+if (params.get("lang") === "ja" || params.get("lang") === "en") {
+  lang = params.get("lang");
+} else if ("1" === "1") {
+  lang = (navigator.language || "").toLowerCase().startsWith("ja") ? "ja" : "en";
+}
+let tab = "all";
+let styleFilter = "all";
+
+function setLang(l) {
+  lang = l;
+  document.documentElement.lang = l;
+  document.getElementById("b-en").classList.toggle("on", l === "en");
+  document.getElementById("b-ja").classList.toggle("on", l === "ja");
+  const t = TEXT[l];
+  document.getElementById("u-title").textContent = t.title;
+  document.getElementById("u-sub").textContent = t.sub;
+  document.getElementById("u-lite").textContent = t.lite;
+  document.getElementById("u-full").textContent = t.full;
+  document.getElementById("q-in").placeholder = t.ph;
+  document.getElementById("empty").textContent = t.empty;
+  document.getElementById("u-colors").innerHTML = t.colorsBar;
+  document.getElementById("u-f1").textContent = t.f1;
+  document.getElementById("u-f2").textContent = t.f2;
+  document.getElementById("showcase-root").innerHTML = SHOWCASES.map(s => `
+    <div class="note">
+      <img src="clips/x1/${s.clip}.webp" alt="${s.title_en}">
+      <div>
+        <h3>${l === "ja" ? s.title_ja : s.title_en}</h3>
+        <p>${l === "ja" ? s.desc_ja : s.desc_en}</p>
+      </div>
+    </div>
+  `).join("");
+  renderTabs();
+  render();
+}
+
+function renderTabs() {
+  document.getElementById("tabs-root").innerHTML = TEXT[lang].tabs.map(([id, label]) =>
+    `<button class="nav-tab ${tab === id ? 'on' : ''}" onclick="setTab('${id}')">${label}</button>`
+  ).join("");
+}
+
+function setTab(id) { tab = id; renderTabs(); render(); }
+
+function setStyle(s) {
+  styleFilter = s;
+  document.getElementById("st-all").classList.toggle("on", s === "all");
+  document.getElementById("st-mod").classList.toggle("on", s === "Modern");
+  document.getElementById("st-cel").classList.toggle("on", s === "Cel");
+  render();
+}
+
+function copyText(txt, btn) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(txt);
+  } else {
+    const ta = document.createElement("textarea");
+    ta.value = txt; document.body.appendChild(ta); ta.select();
+    document.execCommand("copy"); ta.remove();
+  }
+  btn.textContent = TEXT[lang].done;
+  btn.classList.add("done");
+  setTimeout(() => { btn.textContent = TEXT[lang].copy; btn.classList.remove("done"); }, 1000);
+}
+
+function itemCard(it) {
+  const t = TEXT[lang];
+  const safe = it.name.replace(/'/g, "\\'");
+  const liteHtml = it.lite ? `<span class="tag lite">${t.liteTag}</span>` : "";
+  return `
+    <article class="item">
+      <div class="media"><img loading="lazy" src="clips/x1/${it.clip}.webp" alt="${it.name}"></div>
+      <div class="meta">
+        <div class="meta-top">
+          <span class="name" onclick="copyText('${safe}', this.parentElement.querySelector('.copy'))">${it.name}</span>
+          <div class="right-meta">
+            ${liteHtml}
+            <span class="tag">${it.style}</span>
+            <button class="copy" onclick="copyText('${safe}', this)">${t.copy}</button>
+          </div>
+        </div>
+        <p class="desc">${lang === "ja" ? it.ja : it.en}</p>
+      </div>
+    </article>`;
+}
+
+function render() {
+  const q = (document.getElementById("q-in").value || "").trim().toLowerCase();
+  const t = TEXT[lang];
+  const root = document.getElementById("root");
+  let out = "";
+  let count = 0;
+
+  if (tab === "colors") {
+    const [h, s] = t.tiers.colors;
+    out += `<section class="tier"><div class="tier-head"><h2>${h}</h2><span>${s}</span></div><div class="grid">`;
+    for (const cs of COLOR_STRIPS) {
+      out += `<article class="item"><div class="media"><img loading="lazy" src="clips/x1/${cs.clip}.webp" alt="${cs.style}"></div>
+        <div class="meta"><div class="meta-top"><span class="name">${cs.style}</span></div>
+        <p class="desc">${lang === "ja" ? cs.ja : cs.en}</p></div></article>`;
+      count++;
+    }
+    out += `</div></section>`;
+  } else {
+    for (const tierKey of ["core", "combined", "parts"]) {
+      if (tab !== "all" && tab !== "lite" && tab !== tierKey) continue;
+      const tierItems = ITEMS.filter(it => {
+        if (it.tier !== tierKey) return false;
+        if (tab === "lite" && !it.lite) return false;
+        if (styleFilter !== "all" && it.style !== styleFilter) return false;
+        if (!q) return true;
+        const hay = `${it.name} ${it.style} ${it.en} ${it.ja} ${it.kw} ${it.lite ? 'lite free 無料' : ''}`.toLowerCase();
+        return q.split(/\s+/).every(w => hay.includes(w));
+      });
+      if (!tierItems.length) continue;
+      count += tierItems.length;
+      const [h, s] = t.tiers[tierKey];
+      out += `<section class="tier"><div class="tier-head"><h2>${h}</h2><span>${s}</span></div>`;
+
+      const mods = tierItems.filter(i => i.style === "Modern");
+      const cels = tierItems.filter(i => i.style === "Cel");
+      if (mods.length && cels.length) {
+        out += `<div class="sub-label">${t.subMod} (${mods.length})</div><div class="grid">${mods.map(itemCard).join("")}</div>`;
+        out += `<div class="sub-label">${t.subCel} (${cels.length})</div><div class="grid">${cels.map(itemCard).join("")}</div>`;
+      } else {
+        out += `<div class="grid">${tierItems.map(itemCard).join("")}</div>`;
+      }
+      out += `</section>`;
+    }
+  }
+  root.innerHTML = out;
+  document.getElementById("empty").style.display = count === 0 ? "block" : "none";
+}
+
+setStyle("all");
+setLang(lang);
+</script>
+</body>
+</html>
