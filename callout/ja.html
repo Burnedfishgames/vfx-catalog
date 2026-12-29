@@ -46,8 +46,8 @@ body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system
 .custom-banner-body{margin:0;font-size:13.5px;color:#cfd4e0;line-height:1.5}
 
 .controls{position:sticky;top:0;z-index:10;background:rgba(17,18,21,0.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.nav-tabs{display:flex;gap:16px;flex-wrap:wrap}
-.nav-tab{border:0;background:none;color:var(--sub);padding:6px 0;font:13.5px inherit;cursor:pointer;border-bottom:2px solid transparent}
+.nav-tabs{display:flex;gap:12px;flex-wrap:wrap}
+.nav-tab{border:0;background:none;color:var(--sub);padding:6px 0;font:13px inherit;cursor:pointer;border-bottom:2px solid transparent}
 .nav-tab:hover{color:var(--text)}
 .nav-tab.on{color:var(--text);font-weight:600;border-bottom-color:var(--accent)}
 
@@ -144,7 +144,7 @@ const TEXT = {
     fire: "Fire Catalog",
     lite: "Free Quest Marker Lite",
     full: "Full Kit ($9.99) →",
-    ph: "Filter presets (damage, weak, arrow, quest, heart...)",
+    ph: "Filter (damage, arrow, heart...)",
     copy: "Copy",
     done: "Copied",
     liteTag: "Free in Lite",
@@ -208,7 +208,7 @@ const TEXT = {
     fire: "炎キット一覧",
     lite: "無料クエストマーカーLite版",
     full: "製品版 ($9.99) →",
-    ph: "エフェクトを検索 (damage, weak, arrow, quest, heart...)",
+    ph: "検索 (damage, arrow, heart...)",
     copy: "コピー",
     done: "完了",
     liteTag: "Lite収録",
@@ -219,15 +219,15 @@ const TEXT = {
     f2: "同梱の AGENTS.md により、上記の短縮名からそのまま Godot 4 コードへ配線できます。",
     tabs: [
       ["all", "すべて (49)"],
-      ["combat", "1. ダメージ・文字 (8)"],
+      ["combat", "1. 文字・数値 (8)"],
       ["banners", "2. 評価・バナー (7)"],
-      ["lockon", "3. ロックオン・誘導 (8)"],
+      ["lockon", "3. ロック・誘導 (8)"],
       ["quest", "4. クエスト・報酬 (6)"],
-      ["emotes", "5. 感情・状態異常 (8)"],
+      ["emotes", "5. 感情・状態 (8)"],
       ["accents", "6. 飾り単体 (12)"],
       ["motions", "7. 動き比較 (12)"],
-      ["lite", "無料Lite収録 (9)"],
-      ["fonts", "フォントガイド"]
+      ["lite", "Lite収録 (9)"],
+      ["fonts", "フォント"]
     ],
     tiers: {
       combat: ["1. コンバット文字 ＆ ダメージ数値", "表示中の文字・数値はすべてリアルタイムに書き換え可能（任意テキスト＆フォント対応） · 座標指定 SCREEN_TRACK_3D でボスや壁に埋もれない"],
