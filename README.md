@@ -1,5 +1,6 @@
 # Burnt Fish 焼魚工房 — Godot 4 3D VFX Interactive Visual Catalogs
 
+- **Anime 3D Lightning VFX Kit (22 VFX, EN / JA):** https://burnedfishgames.github.io/vfx-catalog/lightning/
 - **3D Combat Text, Lock-On & Emote VFX Kit (37 Presets, EN / JA):** https://burnedfishgames.github.io/vfx-catalog/callout/
 - **3D Fire VFX Kit (23 Modular Effects & Skills, EN / JA):** https://burnedfishgames.github.io/vfx-catalog/fire/
 - **Anime Slash & Impact VFX Kit (63 Modular Effects, EN / JA):** https://burnedfishgames.github.io/vfx-catalog/slash/
