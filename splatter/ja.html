@@ -272,19 +272,19 @@ const TEXT = {
         num: "HELPER 01 · PHYSICS",
         title: "One-Line Raycast & Behind-Hit Wall Spray",
         desc: "Pass Godot's intersect_ray() Dictionary or a RayCast3D directly, or automatically spray walls & floors behind an enemy hit using your own collision_mask, distance, and ray count.",
-        code: `Splat.from_raycast(world, hit_dict, ray_dir, -2, 1.15, 0, 2.0, false)\nSplat.splash_behind(world, hit_pos, attack_dir, 4.5, 3, 18.0, my_mask, -1, 1.05, 1, 0.0, true, null, true, 25)`
+        code: `Splat.from_raycast(world, hit_dict, ray_dir, -2, 1.15, 0, 2.0, false)\nSplat.splash_behind(world, hit_pos, attack_dir, 4.5, 3, 18.0, my_mask, -1, 1.05, 1, 2.0, true, null, true, 25, "surface", [enemy])`
       },
       {
         num: "HELPER 02 · 2D CAMERA",
         title: "Reticle-Safe 2D Screen Edge Spatter",
         desc: "Randomly places splatters on the outer ring of the viewport while keeping your chosen safe_center_radius completely unobstructed for crosshairs or characters.",
-        code: `Splat.screen_edge(get_viewport(), 0.28, -1, 0.54, 1, 1.50, true, null, false, 6)`
+        code: `Splat.screen_edge(self, 0.28, -1, 0.54, 1, 1.50, true, null, false, 6)`
       },
       {
         num: "HELPER 03 · PERSISTENCE & 0..1 DRIVER",
         title: "Persistent Stains & Real-Time 0..1 Intensity Frame",
         desc: "Set persistent = true (or duration <= 0) to keep wall/floor stains indefinitely until fade_out(). Drive the 16:9 trauma frame smoothly from ANY 0..1 value (low HP, fear, poison, rain).",
-        code: `var frame = Splat.screen_frame(get_viewport(), 1, true, true, 0.0)\nframe.set_intensity_smooth(1.0 - hp_ratio, 4.0)\n# Later: stain.fade_out(0.45)`
+        code: `var frame = Splat.screen_frame(self, 1, true, true, 0.0)\nframe.set_intensity_smooth(1.0 - hp_ratio, 4.0)\n# Later: stain.fade_out(0.45)`
       },
       {
         num: "HELPER 04 · LEVEL DESIGN",
@@ -320,7 +320,7 @@ const TEXT = {
     copy: "Copy",
     copied: "Copied!",
     disc: "<strong>License &amp; AI Disclosure:</strong> Free for unlimited commercial and personal games or videos, no attribution required (asset redistribution prohibited). Code and shaders were written with AI coding assistance and tuned by a human; the three packed splatter texture sheets (&lt; 1 MB total) were extracted from AI-generated reference images. Separated from our 100%-procedural flagship Slash &amp; Impact kit for full transparency.",
-    foot: "Godot 4.x · Forward+ (3D) &amp; Forward+/Compatibility (2D) · Includes AGENTS.md"
+    foot: "Godot 4.x · Forward+, Mobile &amp; Compatibility (2D &amp; 3D) · Includes AGENTS.md"
   },
   ja: {
     title: "2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX",
@@ -363,19 +363,19 @@ const TEXT = {
         num: "機能 01 · 物理連携",
         title: "ワンライン・レイキャスト＆背後壁への自動飛散",
         desc: "Godot 標準の intersect_ray() 結果辞書や RayCast3D をそのまま渡して3D付着。さらに splash_behind() で敵への命中点から背後の壁や床へ、任意の collision_mask・距離・本数で飛ばせます。",
-        code: `Splat.from_raycast(world, hit_dict, ray_dir, -2, 1.15, 0, 2.0, false)\nSplat.splash_behind(world, hit_pos, attack_dir, 4.5, 3, 18.0, my_mask, -1, 1.05, 1, 0.0, true, null, true, 25)`
+        code: `Splat.from_raycast(world, hit_dict, ray_dir, -2, 1.15, 0, 2.0, false)\nSplat.splash_behind(world, hit_pos, attack_dir, 4.5, 3, 18.0, my_mask, -1, 1.05, 1, 2.0, true, null, true, 25, "surface", [enemy])`
       },
       {
         num: "機能 02 · 2Dカメラ",
         title: "照準を避ける 2D 画面外周ランダム貼付",
         desc: "中央の安全圏半径（safe_center_radius）を避け、画面外周リングにランダム位置・角度で飛沫を配置。FPSの照準やTPSの自キャラを隠しません。",
-        code: `Splat.screen_edge(get_viewport(), 0.28, -1, 0.54, 1, 1.50, true, null, false, 6)`
+        code: `Splat.screen_edge(self, 0.28, -1, 0.54, 1, 1.50, true, null, false, 6)`
       },
       {
         num: "機能 03 · 永続維持＆0..1制御",
         title: "壁への永続残存 ＆ 外部 0〜1 数値でのリアルタイム強度制御",
         desc: "persistent = true（または duration <= 0）で自動消滅せず壁や床に残し続け、任意のタイミングで fade_out()。16:9 画面枠は HP・恐怖度・毒など任意の 0〜1 数値で連続制御できます。",
-        code: `var frame = Splat.screen_frame(get_viewport(), 1, true, true, 0.0)\nframe.set_intensity_smooth(1.0 - hp_ratio, 4.0)\n# 任意消去: stain.fade_out(0.45)`
+        code: `var frame = Splat.screen_frame(self, 1, true, true, 0.0)\nframe.set_intensity_smooth(1.0 - hp_ratio, 4.0)\n# 任意消去: stain.fade_out(0.45)`
       },
       {
         num: "機能 04 · レベルデザイン",
@@ -411,7 +411,7 @@ const TEXT = {
     copy: "コピー",
     copied: "コピー済",
     disc: "<strong>利用条件・AI開示：</strong>商用・非商用のゲームや映像作品に無料・クレジット任意で利用可（素材自体の再配布・再販売は禁止）。コード・シェーダーはAIコーディング補助を併用して人間が調整し、飛沫の濃度マスクテクスチャ3枚（合計1MB未満）はAI生成リファレンス画像から抽出・パッキングしています。100%プロシージャル製の本編斬撃パックとはページ・配布ZIPを分離して明示しています。",
-    foot: "Godot 4.x 対応（3D: Forward+ / 2D: Forward+・Compatibility） · AGENTS.md 同梱"
+    foot: "Godot 4.x 対応（2D・3Dともに Forward+ / Mobile / Compatibility 対応） · AGENTS.md 同梱"
   }
 };
 
