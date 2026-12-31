@@ -67,7 +67,19 @@ a.panels:hover img{filter:brightness(1.12)}
 .dock .get{flex-wrap:nowrap}
 .dock .btn{min-height:46px;padding:0 24px;font-size:15px;font-weight:700;border-radius:6px;justify-content:center}
 .page:has(+.dock){padding-bottom:104px}   /* room for the bar, so that it never covers the last lines */
-.hint{margin:22px 0 4px;color:var(--sub);font-size:13px}
+
+/* what the page is for, before and after buying */
+.guide{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border-bottom:1px solid var(--line)}
+.guide.single{grid-template-columns:1fr}
+.guide>div{padding:20px 32px 20px 0}
+.guide>div+div{padding:20px 0 20px 32px;border-left:1px solid var(--line)}
+.guide h2{margin:0;font-size:16px;line-height:1.4;font-weight:650;word-break:auto-phrase}
+.guide p{margin:6px 0 0;color:#c3c8d3;font-size:13.5px}
+.guide .only{color:var(--sub);font-size:12.5px}
+.guide .say{margin-top:12px;padding:10px 14px;background:#0c0d10;border:1px solid var(--line-hi);border-radius:var(--radius);color:var(--text);overflow-wrap:anywhere}
+.guide mark{background:rgba(245,172,42,.2);color:#ffd58a;border-radius:3px;padding:1px 3px}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);z-index:30;width:max-content;max-width:min(560px,calc(100vw - 32px));padding:11px 16px;background:#252831;border:1px solid var(--line-hi);border-radius:var(--radius);box-shadow:0 8px 28px rgba(0,0,0,.5);font-size:13.5px}
+.toast b{display:block;font-weight:600;color:#ffd58a;overflow-wrap:anywhere}
 
 /* highlights under the title */
 .notes{display:grid;grid-template-columns:repeat(var(--cols,3),1fr);gap:16px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -161,7 +173,9 @@ footer a{color:var(--sub);text-decoration:none;margin-left:14px}
 footer a:hover{color:var(--text)}
 
 @media(max-width:860px){
-  .notes{grid-template-columns:1fr}
+  .notes,.guide{grid-template-columns:1fr}
+  .guide>div,.guide>div+div{padding:16px 0;border-left:0}
+  .guide>div+div{border-top:1px solid var(--line)}
   .offer,.closing{--cut:26px;grid-template-columns:1fr}
   .hero .panels{order:-1}
   .panels,.closing .panels{min-height:0;height:190px}

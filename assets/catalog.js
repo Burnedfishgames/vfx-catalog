@@ -8,7 +8,24 @@
     if (!from) return;
     var box = from.closest(".item") || from.parentElement;
     copy(from.dataset.copy, box.querySelector("button[data-copy]") || from);
+    tell(from.dataset.copy);
   });
+
+  // shows what was copied and where it goes: it is a sentence for an AI, more than the label on the card
+  var toast, away;
+  function tell(text) {
+    if (!toast) {
+      toast = document.createElement("div");
+      toast.className = "toast"; toast.setAttribute("role", "status");
+      document.body.appendChild(toast);
+    }
+    var said = document.createElement("b");
+    said.textContent = text;
+    toast.replaceChildren(said, document.body.dataset.next || "");
+    toast.hidden = false;
+    clearTimeout(away);
+    away = setTimeout(function () { toast.hidden = true; }, 4500);
+  }
 
   function copy(text, button) {
     var before = button.dataset.label || button.textContent;
