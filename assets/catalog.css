@@ -53,10 +53,9 @@ code{color:#9cc4e4;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;fo
 .panels img+img{margin-left:calc(6px - var(--cut))}
 .panels img:last-child{clip-path:polygon(var(--cut) 0,100% 0,100% 100%,0 100%)}
 a.panels:hover img{filter:brightness(1.12)}
-.closing{margin-top:56px;grid-template-columns:minmax(0,5fr) minmax(0,8fr)}
-.closing .panels{min-height:230px}
-.closing .panels img{clip-path:polygon(0 0,100% 0,calc(100% - var(--cut)) 100%,0 100%)}
-.closing .offer-text{padding:28px 32px 28px 16px}
+.closing{margin-top:56px;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.closing .panels{min-height:230px;order:2}
+.closing .panels img{object-position:bottom}   /* the shop's name is there */
 
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(23,25,30,.97);border-top:2px solid var(--accent);backdrop-filter:blur(6px)}
 .dock-in{max-width:1380px;margin:0 auto;padding:9px 24px;display:flex;align-items:center;gap:16px}
@@ -167,9 +166,19 @@ a.panels:hover img{filter:brightness(1.12)}
 .more .kits{gap:16px}
 .more .kit-body{padding:10px 12px 12px}
 
+/* plain text pages */
+.prose{max-width:760px}
+.prose h1{margin:0;font-size:24px;line-height:1.35}
+.prose h2{margin:32px 0 8px;font-size:17px}
+.prose p,.prose li{font-size:15px;line-height:1.75;color:#d5d9e2}
+.prose ul{margin:0;padding-left:1.3em}
+.prose main a,.prose li a,.prose>p a{color:var(--accent)}
+
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 24px}
 footer p{margin:0}
-footer a{color:var(--sub);text-decoration:none;margin-left:14px}
+footer a{color:var(--sub);text-decoration:none}
+footer .shops a+a{margin-left:14px}
+footer .terms-link{text-decoration:underline;margin-left:6px}
 footer a:hover{color:var(--text)}
 
 @media(max-width:860px){
@@ -177,10 +186,10 @@ footer a:hover{color:var(--text)}
   .guide>div,.guide>div+div{padding:16px 0;border-left:0}
   .guide>div+div{border-top:1px solid var(--line)}
   .offer,.closing{--cut:26px;grid-template-columns:1fr}
-  .hero .panels{order:-1}
+  .hero .panels,.closing .panels{order:-1}
   .panels,.closing .panels{min-height:0;height:190px}
   .closing .panels img{clip-path:none}
-  .offer-text,.closing .offer-text{padding:20px 18px 22px;align-items:stretch}
+  .offer-text{padding:20px 18px 22px;align-items:stretch}
   .offer h1{font-size:24px}
   .offer h2{font-size:21px}
   .offer .get{margin-top:16px}
