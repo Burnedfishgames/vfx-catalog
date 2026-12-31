@@ -3,392 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>3D Combat Text, Lock-On &amp; Emote VFX Kit — Visual Catalog (Godot 4)</title>
-<meta name="description" content="Interactive visual catalog of all 37 combat text, boss banner, target lock-on, quest marker and character emote presets for Godot 4 (EN / JA).">
+<title>3D Combat Text, Lock-On &amp; Emote VFX Kit — 収録VFX一覧（Godot 4）</title>
+<meta name="description" content="Godot 4用のコンバット文字、ボスバナー、ロックオン照準、クエストマーカー、感情エモート全37種。">
+<link rel="canonical" href="https://burnedfishgames.github.io/vfx-catalog/callout/ja.html">
+<link rel="alternate" hreflang="en" href="https://burnedfishgames.github.io/vfx-catalog/callout/">
+<link rel="alternate" hreflang="ja" href="https://burnedfishgames.github.io/vfx-catalog/callout/ja.html">
+<link rel="alternate" hreflang="x-default" href="https://burnedfishgames.github.io/vfx-catalog/callout/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="3D Combat Text, Lock-On &amp; Emote VFX Kit — 37 Presets for Godot 4">
-<meta property="og:description" content="12 combat text &amp; damage number styles, 5 lock-on &amp; guide markers, and 12 procedural 3D icons &amp; emotes for Godot 4. Click any short name to copy.">
+<meta property="og:site_name" content="Burnt Fish 焼魚工房">
+<meta property="og:title" content="3D Combat Text, Lock-On &amp; Emote VFX Kit — 収録VFX一覧（Godot 4）">
+<meta property="og:description" content="Godot 4用のコンバット文字、ボスバナー、ロックオン照準、クエストマーカー、感情エモート全37種。">
+<meta property="og:url" content="https://burnedfishgames.github.io/vfx-catalog/callout/ja.html">
 <meta property="og:image" content="https://burnedfishgames.github.io/vfx-catalog/callout/og_preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="3D Combat Text, Lock-On &amp; Emote VFX Kit — 37 Presets for Godot 4">
-<meta name="twitter:description" content="Browse all 37 animated 3D combat text, lock-on, quest &amp; emote presets for Godot 4 &amp; copy short names in 1 click.">
-<meta name="twitter:image" content="https://burnedfishgames.github.io/vfx-catalog/callout/og_preview.png">
-<style>
-:root{
-  --bg:#111215; --surface:#17191e; --line:#262932; --line-hi:#3a3f4d;
-  --text:#f0f2f5; --sub:#9096a4; --dim:#646a78; --accent:#f5ac2a; --ok:#4cc38a;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;-webkit-font-smoothing:antialiased}
-.page{max-width:1380px;margin:0 auto;padding:28px 24px 72px}
-
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.top h1{margin:0;font-size:20px;font-weight:600;letter-spacing:-0.2px}
-.top p{margin:4px 0 0;color:var(--sub);font-size:13px}
-.top-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}
-.top-right a{color:var(--sub);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
-.top-right a:hover{color:var(--text);border-bottom-color:var(--sub)}
-.top-right a.store{color:var(--accent);font-weight:600}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.lang button{border:0;background:transparent;color:var(--sub);padding:4px 10px;font:12px inherit;cursor:pointer}
-.lang button.on{background:#252831;color:var(--text);font-weight:600}
-
-.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
-@media(max-width:860px){.notes{grid-template-columns:1fr}}
-.note{display:flex;gap:12px;align-items:center}
-.note img{width:116px;height:66px;object-fit:cover;background:#0a0b0d;border:1px solid var(--line);flex-shrink:0}
-.note h3{margin:0 0 3px;font-size:13px;font-weight:600;color:var(--text)}
-.note p{margin:0;font-size:12.5px;color:var(--sub);line-height:1.4}
-
-.custom-banner{margin:16px 0 6px;padding:14px 18px;background:rgba(245,172,42,0.08);border:1px solid rgba(245,172,42,0.38);border-left:4px solid var(--accent);border-radius:4px}
-.custom-banner-title{margin:0 0 5px;font-size:15.5px;font-weight:700;color:var(--text);line-height:1.35}
-.custom-banner-title span{color:var(--accent)}
-.custom-banner-body{margin:0;font-size:13.5px;color:#cfd4e0;line-height:1.5}
-
-.controls{position:sticky;top:0;z-index:10;background:rgba(17,18,21,0.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.nav-tabs{display:flex;gap:12px;flex-wrap:wrap}
-.nav-tab{border:0;background:none;color:var(--sub);padding:6px 0;font:13px inherit;cursor:pointer;border-bottom:2px solid transparent}
-.nav-tab:hover{color:var(--text)}
-.nav-tab.on{color:var(--text);font-weight:600;border-bottom-color:var(--accent)}
-
-.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.search{width:250px;padding:6px 10px;background:var(--surface);border:1px solid var(--line);border-radius:4px;color:var(--text);font:13px inherit;outline:none}
-.search:focus{border-color:var(--line-hi)}
-
-.tier{margin-top:34px}
-.tier-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.tier-head h2{margin:0;font-size:16px;font-weight:600;letter-spacing:-0.1px}
-.tier-head span{font-size:12.5px;color:var(--sub)}
-
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(295px,1fr));gap:16px}
-.item{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}
-.item:hover{border-color:var(--line-hi)}
-.media{aspect-ratio:16/9;background:#0a0b0e;overflow:hidden}
-.media img{width:100%;height:100%;object-fit:cover;display:block}
-.meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px}
-.meta-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.name{font:600 13.5px/1.2 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;color:var(--text);cursor:pointer}
-.name:hover{color:var(--accent)}
-.right-meta{display:flex;align-items:center;gap:8px;flex-shrink:0}
-.tag{font-size:11px;color:var(--dim);letter-spacing:0.03em}
-.tag.lite{color:var(--ok);font-weight:600}
-.copy{border:1px solid var(--line);background:transparent;color:var(--sub);padding:2px 8px;border-radius:3px;font:11.5px inherit;cursor:pointer}
-.copy:hover{border-color:var(--line-hi);color:var(--text)}
-.copy.done{border-color:var(--ok);color:var(--ok)}
-.desc{margin:0;font-size:12.5px;color:var(--sub);line-height:1.42}
-
-.font-box{background:var(--surface);border:1px solid var(--line);padding:16px 18px;margin-top:12px}
-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:13px}
-th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}
-th{color:var(--accent);font-weight:600}
-code{color:#9cc4e4;font-family:ui-monospace,Consolas,monospace;font-size:12px}
-.prompt-box{background:#0f1116;border:1px solid var(--line-hi);border-radius:6px;padding:10px 12px;color:#dbe6ff;font:12.5px/1.5 ui-monospace,Consolas,monospace}
-
-.colors-note{margin-top:28px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;color:var(--sub)}
-.empty{padding:48px 0;text-align:center;color:var(--sub);display:none}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-</style>
+<script>(function(){var q=new URLSearchParams(location.search).get("lang");if(!q)return;try{localStorage.setItem("vfx-catalog-lang",q)}catch(e){}if(q==="en")location.replace("./?lang=en"+location.hash)})()</script>
+<link rel="stylesheet" href="../assets/catalog.css?v=95704588">
 </head>
-<body>
-<div class="page">
-  <header class="top">
-    <div>
-      <h1 id="u-title">3D Combat Text, Lock-On &amp; Emote VFX Kit — Catalog</h1>
-      <p id="u-sub">37 animated presets for Godot 4 · Click a short name to copy it for your AI coding assistant.</p>
-    </div>
-    <div class="top-right">
-      <a href="../" id="u-portal">All Kits</a>
-      <a href="../slash/" id="u-slash">Slash Catalog</a>
-      <a href="../fire/" id="u-fire">Fire Catalog</a>
-      <a href="https://burnt-fish.itch.io/free-godot-3d-quest-marker-vfx" target="_blank" rel="noopener" id="u-lite">Free Quest Marker Lite</a>
-      <a class="store" href="https://burnt-fish.itch.io/godot-3d-combat-text-lockon-emote-vfx" target="_blank" rel="noopener" id="u-full">Full Kit ($9.99) →</a>
-      <div class="lang">
-        <button id="b-en" onclick="setLang('en')">EN</button>
-        <button id="b-ja" onclick="setLang('ja')">JA</button>
-      </div>
-    </div>
-  </header>
-
-  <section class="notes" id="showcase-root"></section>
-
-  <section class="custom-banner" id="u-custom-banner"></section>
-
-  <div class="controls">
-    <nav class="nav-tabs" id="tabs-root"></nav>
-    <div class="filters">
-      <input class="search" type="search" id="q-in" oninput="render()" placeholder="Filter...">
-    </div>
-  </div>
-
-  <div id="root"></div>
-  <div class="empty" id="empty">No matching effects.</div>
-
-  <div class="colors-note" id="u-colors"></div>
-
-  <footer>
-    <span id="u-f1">Burnt Fish 焼魚工房 · Godot 4.x (Forward+ &amp; Compatibility) · 100% Procedural VFX · Commercial License</span>
-    <span id="u-f2">Included AGENTS.md maps every preset and recipe directly to clean Godot 4 code.</span>
-  </footer>
+<body data-copied="完了">
+<header class="site"><div class="site-in">
+<a class="brand" href="../ja.html"><svg viewBox="0 -18 78 36" aria-hidden="true"><path fill-rule="evenodd" d="M0-16 23-.6 51-18 78 0 51 18 23 .6 0 16ZM55-2a4 4 0 1 0 8 0 4 4 0 1 0-8 0Z"/></svg>Burnt Fish 焼魚工房 <span>VFXカタログ</span></a>
+<nav class="packs"><a href="../lightning/ja.html">雷</a><a href="../slash/ja.html">斬撃</a><a href="../fire/ja.html">炎</a><a href="../callout/ja.html" aria-current="page">文字・エモート</a><a href="../splatter/ja.html">墨・血しぶき</a></nav>
+<div class="lang"><a href="./" data-lang="en" lang="en">EN</a><a href="ja.html" data-lang="ja" lang="ja" aria-current="true">JA</a></div>
+</div></header>
+<main class="page" style="--ratio:16/9">
+<section class="offer hero">
+<div class="offer-text"><h1>3D Combat Text, <span class="nb">Lock-On</span> &amp; Emote VFX Kit</h1><p>Godot 4用 コンバット文字・ロックオン照準・クエスト・感情エモート全37種</p>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/godot-3d-combat-text-lockon-emote-vfx" target="_blank" rel="noopener">itch.ioで購入</a><a class="btn" href="https://burnt-fish.itch.io/free-godot-3d-quest-marker-vfx" target="_blank" rel="noopener">無料版（クエスト記号）</a></div><p class="terms">商用利用できます</p></div>
+<a class="panels" href="https://burnt-fish.itch.io/godot-3d-combat-text-lockon-emote-vfx" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="clips/in_game.webp" alt=""></a>
+</section>
+<section class="notes" style="--cols:3"><div class="note"><img src="clips/arcade_burst_gold.webp" alt=""><div><h3>動的コンバット文字 ＆ ダメージ数値</h3><p>任意の文字列・数値・フォントから実行時に動的生成する15種の演出。固定画像ではなく、表示する文章を自由に書き換えられます。</p></div></div>
+<div class="note"><img src="clips/target_arrow_lock.webp" alt=""><div><h3>5種のロックオン ＆ ガイド誘導マーカー</h3><p>本命三角錐・サブ枠・候補ピップ・通常色/ロック色切替＆3Dコンパス矢印・体中央4三角照準を収録。</p></div></div>
+<div class="note"><img src="clips/emote_heart_charm.webp" alt=""><div><h3>12種のプロシージャル3Dアイコン＆感情</h3><p>形・動き・色・サブエフェクトを自由に組替え可能。充填ゲージ付き ! / ? は無料Lite版でもお試しいただけます。</p></div></div>
+</section>
+<section class="notice"><p class="custom-banner-title"><span>表示する文字・数値はすべて自由に書き換え可能：</span>下の動画内の文言はサンプルです（固定画像ではありません）</p><p class="custom-banner-body"><code>BREAK!!</code>・<code>24850</code>・<code>WEAK</code>・<code>AWESOME!</code>・<code>BOSS VANQUISHED</code> などの文字・数値は実行時に動的生成されます。お好みの文章・ダメージ値・日本語へ自由に書き換えでき、任意の <code>.ttf</code> / <code>.otf</code> フォントも適用可能。アイコンの形・動き・色・飾りも自在に組み替えられます。</p></section>
+<p class="hint">短縮名をクリックでコピーし、AIアシスタントにそのまま指示できます</p>
+<div class="controls" data-filter><nav class="tabs"><button type="button" data-tab="all" aria-pressed="true">すべて (49)</button><button type="button" data-tab="combat" aria-pressed="false">1. 文字・数値 (8)</button><button type="button" data-tab="banners" aria-pressed="false">2. 評価・バナー (7)</button><button type="button" data-tab="lockon" aria-pressed="false">3. ロック・誘導 (8)</button><button type="button" data-tab="quest" aria-pressed="false">4. クエスト・報酬 (6)</button><button type="button" data-tab="emotes" aria-pressed="false">5. 感情・状態 (8)</button><button type="button" data-tab="accents" aria-pressed="false">6. 飾り単体 (12)</button><button type="button" data-tab="motions" aria-pressed="false">7. 動き比較 (12)</button><button type="button" data-tab="lite" aria-pressed="false">無料版に収録 (9)</button><button type="button" data-tab="fonts" aria-pressed="false">フォント</button></nav><div class="filters"><input class="search" type="search" placeholder="検索 (damage, arrow, heart...)" aria-label="VFXを検索"></div></div>
+<section class="tier" id="section-combat" data-id="combat">
+<div class="tier-head"><h2>1. コンバット文字 ＆ ダメージ数値</h2><span>表示中の文字・数値はすべてリアルタイムに書き換え可能（任意テキスト＆フォント対応） · 座標指定 SCREEN_TRACK_3D でボスや壁に埋もれない</span></div>
+<div class="grid">
+<article class="item" id="arcade-burst-gold" data-find="arcade burst gold screen_track_3d shingled 2-deck arcade damage burst (break!! / 24850) with sequential digit stamp, rapid word slam and domino shrink exit. 後ろの桁が前面に重なり順次刻印される2段アーケードバースト（break!! / 24850）。 arcade burst damage number shingled break slam gold ダメージ 数値 アーケード"><div class="media"><img loading="lazy" src="clips/arcade_burst_gold.webp" alt="arcade burst gold"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="arcade burst gold">arcade burst gold</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="arcade burst gold">コピー</button></div></div><p class="desc">後ろの桁が前面に重なり順次刻印される2段アーケードバースト（BREAK!! / 24850）。</p></div></article>
+<article class="item" id="arcade-burst-magenta" data-find="arcade burst magenta screen_track_3d magenta metallic gradient shingled burst (overload!! / 38400) for anomaly triggers and status detonations. マゼンタ金属グラデの密着重なり連番スラム（overload!! / 38400）。状態異常起爆や大技に。 arcade magenta overload anomaly burst damage マゼンタ 状態異常 ダメージ"><div class="media"><img loading="lazy" src="clips/arcade_burst_magenta.webp" alt="arcade burst magenta"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="arcade burst magenta">arcade burst magenta</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="arcade burst magenta">コピー</button></div></div><p class="desc">マゼンタ金属グラデの密着重なり連番スラム（OVERLOAD!! / 38400）。状態異常起爆や大技に。</p></div></article>
+<article class="item" id="neon-damage" data-find="neon damage screen_track_3d slender italic-serif damage numeral (4820!) with additive hdr cyan bloom and golden horizontal needle-slash flare. 繊細なイタリックセリフ数値（4820!）＋hdrシアン発光オーラ＆水平黄金ニードル一閃。 neon cyan serif italic damage glow bloom flare ネオン 発光 セリフ 数値"><div class="media"><img loading="lazy" src="clips/neon_damage_cap.webp" alt="neon damage"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="neon damage">neon damage</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="neon damage">コピー</button></div></div><p class="desc">繊細なイタリックセリフ数値（4820!）＋HDRシアン発光オーラ＆水平黄金ニードル一閃。</p></div></article>
+<article class="item" id="stagger-break" data-find="stagger break screen_track_3d sleek stagger callout (stagger) with collapsing 2.45x outer ghost and drifting warm amber ember cloud. 外周ゴーストが中心へ収束し下部アンバー炎粒が漂う洗練スタガー表示（stagger）。 stagger break ember amber ghost wipe スタガー ブレイク 炎粒"><div class="media"><img loading="lazy" src="clips/stagger_ember_break.webp" alt="stagger break"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="stagger break">stagger break</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="stagger break">コピー</button></div></div><p class="desc">外周ゴーストが中心へ収束し下部アンバー炎粒が漂う洗練スタガー表示（STAGGER）。</p></div></article>
+<article class="item" id="weakness-cutout" data-find="weakness cutout screen_track_3d graphic angular scissor-cut weakness stamp (weak + 540) with 21° white diagonal razor slash. 切り抜き風の赤太縁弱点スタンプ（weak + 540）＋21°白スラッシュ一閃。 weak weakness cutout stamp red slash rpg 弱点 カットアウト スタンプ"><div class="media"><img loading="lazy" src="clips/cutout_weakness_pair.webp" alt="weakness cutout"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="weakness cutout">weakness cutout</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="weakness cutout">コピー</button></div></div><p class="desc">切り抜き風の赤太縁弱点スタンプ（WEAK + 540）＋21°白スラッシュ一閃。</p></div></article>
+<article class="item" id="ink-serif-weakness" data-find="ink serif weakness screen_track_3d high-contrast didone serif weakness callout (weak + 385) paired with crimson ink splatter and diagonal slash. ハイコントラスト装飾セリフの弱点スタンプ（weak + 385）＋緋色インク飛沫＆スラッシュ。 weak serif didone ink splatter crimson fantasy 弱点 セリフ インク飛沫"><div class="media"><img loading="lazy" src="clips/ink_serif_weakness.webp" alt="ink serif weakness"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="ink serif weakness">ink serif weakness</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="ink serif weakness">コピー</button></div></div><p class="desc">ハイコントラスト装飾セリフの弱点スタンプ（Weak + 385）＋緋色インク飛沫＆スラッシュ。</p></div></article>
+<article class="item" id="elemental-reaction" data-find="elemental reaction screen_track_3d diagonal impulse pop stopping cleanly at a low apex (overcharge) for elemental reactions and buff triggers. 斜め初速で飛び出し低頂点でピタッと止まる属性リアクション表示（overcharge）。 elemental reaction overcharge impulse apex coral 属性 リアクション 反応"><div class="media"><img loading="lazy" src="clips/elemental_reaction_pop.webp" alt="elemental reaction"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="elemental reaction">elemental reaction</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="elemental reaction">コピー</button></div></div><p class="desc">斜め初速で飛び出し低頂点でピタッと止まる属性リアクション表示（Overcharge）。</p></div></article>
+<article class="item" id="critical-skid" data-find="critical skid screen_track_3d high-speed slanted critical hit callout (critical!) with lateral whip-in brake, starlight glints and slip-out. 横方向から高速突入ブレーキし同方向へスリップ退場する会心表示（critical!）。 critical crit skid kinetic speed gold glints 会心 クリティカル 高速"><div class="media"><img loading="lazy" src="clips/kinetic_skid_crit.webp" alt="critical skid"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="critical skid">critical skid</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="critical skid">コピー</button></div></div><p class="desc">横方向から高速突入ブレーキし同方向へスリップ退場する会心表示（CRITICAL!）。</p></div></article>
 </div>
-
-<script>
-const SHOWCASES = [{"clip": "clips/arcade_burst_gold.webp", "title_en": "Dynamic Text & Damage Numbers", "title_ja": "動的コンバット文字 ＆ ダメージ数値", "desc_en": "15 animated text & banner styles generated at runtime from any custom string, number, or .ttf/.otf font — never baked sprite sheets.", "desc_ja": "任意の文字列・数値・フォントから実行時に動的生成する15種の演出。固定画像ではなく、表示する文章を自由に書き換えられます。"}, {"clip": "clips/target_arrow_lock.webp", "title_en": "5 Lock-On & Waypoint Markers", "title_ja": "5種のロックオン ＆ ガイド誘導マーカー", "desc_en": "Main pyramid, sub-target frame, candidate pip, color-swapping target arrow with 3D compass tracking, and 4-triangle torso reticle.", "desc_ja": "本命三角錐・サブ枠・候補ピップ・通常色/ロック色切替＆3Dコンパス矢印・体中央4三角照準を収録。"}, {"clip": "clips/emote_heart_charm.webp", "title_en": "12 Procedural 3D Icons & Emotes", "title_ja": "12種のプロシージャル3Dアイコン＆感情", "desc_en": "Mix icon shapes, motions, color palettes and toggleable accents freely. Includes free Quest Marker Lite (! & ?) with fill gauge.", "desc_ja": "形・動き・色・サブエフェクトを自由に組替え可能。充填ゲージ付き ! / ? は無料Lite版でもお試しいただけます。"}];
-const ITEMS = [{"name": "arcade burst gold", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "arcade_burst_gold", "en": "Shingled 2-deck arcade damage burst (BREAK!! / 24850) with sequential digit stamp, rapid word slam and domino shrink exit.", "ja": "後ろの桁が前面に重なり順次刻印される2段アーケードバースト（BREAK!! / 24850）。", "kw": "arcade burst damage number shingled break slam gold ダメージ 数値 アーケード"}, {"name": "arcade burst magenta", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "arcade_burst_magenta", "en": "Magenta metallic gradient shingled burst (OVERLOAD!! / 38400) for anomaly triggers and status detonations.", "ja": "マゼンタ金属グラデの密着重なり連番スラム（OVERLOAD!! / 38400）。状態異常起爆や大技に。", "kw": "arcade magenta overload anomaly burst damage マゼンタ 状態異常 ダメージ"}, {"name": "neon damage", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "neon_damage_cap", "en": "Slender italic-serif damage numeral (4820!) with additive HDR cyan bloom and golden horizontal needle-slash flare.", "ja": "繊細なイタリックセリフ数値（4820!）＋HDRシアン発光オーラ＆水平黄金ニードル一閃。", "kw": "neon cyan serif italic damage glow bloom flare ネオン 発光 セリフ 数値"}, {"name": "stagger break", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "stagger_ember_break", "en": "Sleek stagger callout (STAGGER) with collapsing 2.45x outer ghost and drifting warm amber ember cloud.", "ja": "外周ゴーストが中心へ収束し下部アンバー炎粒が漂う洗練スタガー表示（STAGGER）。", "kw": "stagger break ember amber ghost wipe スタガー ブレイク 炎粒"}, {"name": "weakness cutout", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "cutout_weakness_pair", "en": "Graphic angular scissor-cut weakness stamp (WEAK + 540) with 21° white diagonal razor slash.", "ja": "切り抜き風の赤太縁弱点スタンプ（WEAK + 540）＋21°白スラッシュ一閃。", "kw": "weak weakness cutout stamp red slash rpg 弱点 カットアウト スタンプ"}, {"name": "ink serif weakness", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "ink_serif_weakness", "en": "High-contrast Didone serif weakness callout (Weak + 385) paired with crimson ink splatter and diagonal slash.", "ja": "ハイコントラスト装飾セリフの弱点スタンプ（Weak + 385）＋緋色インク飛沫＆スラッシュ。", "kw": "weak serif didone ink splatter crimson fantasy 弱点 セリフ インク飛沫"}, {"name": "elemental reaction", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "elemental_reaction_pop", "en": "Diagonal impulse pop stopping cleanly at a low apex (Overcharge) for elemental reactions and buff triggers.", "ja": "斜め初速で飛び出し低頂点でピタッと止まる属性リアクション表示（Overcharge）。", "kw": "elemental reaction overcharge impulse apex coral 属性 リアクション 反応"}, {"name": "critical skid", "tier": "combat", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "kinetic_skid_crit", "en": "High-speed slanted critical hit callout (CRITICAL!) with lateral whip-in brake, starlight glints and slip-out.", "ja": "横方向から高速突入ブレーキし同方向へスリップ退場する会心表示（CRITICAL!）。", "kw": "critical crit skid kinetic speed gold glints 会心 クリティカル 高速"}, {"name": "comic drop-cap rating", "tier": "banners", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "comic_tumble_perfect", "en": "Drop-cap ascending comic block rating (PERFECT!) on a +5.8° ramp with metallic gold sheen and domino exit.", "ja": "頭文字拡大＆右上がり回転整列＋黄金メタリック帯のアクション評価ロゴ（PERFECT!）。", "kw": "perfect rating comic drop cap gold ascending 評価 ドロップキャップ パーフェクト"}, {"name": "double sticker rating", "tier": "banners", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "sticker_pop_awesome", "en": "Double-rimmed die-cut comic sticker pop (AWESOME!) with crisp white outer border and elastic zip exit.", "ja": "白外縁ダイカット2重フチのポップステッカー評価（AWESOME!）＋ジップ縮小退場。", "kw": "awesome great sticker double rim comic pink pop ステッカー 評価 ポップ"}, {"name": "toy bounce bonus", "tier": "banners", "tag": "SCREEN_TRACK_3D", "lite": false, "clip": "toy_bounce_bonus", "en": "Parabolic hop with tabletop squash, mini-rebound and gravity drop (BONUS +500) for score and loot callouts.", "ja": "放物線ホップ＋着地スクワッシュ＆重力ドロップのボーナス表示（BONUS +500）。", "kw": "bonus score toy bounce hop blue comic ボーナス スコア バウンス"}, {"name": "boss victory banner", "tier": "banners", "tag": "SCREEN_BANNER", "lite": false, "clip": "boss_victory_banner", "en": "Camera-invariant full-screen victory banner (BOSS VANQUISHED) with 100% screen-width dark vignette band and outward gold echo.", "ja": "カメラ回転に一切ぶれない画面幅100%黒帯＋外側へ広がる黄金残像のボス撃破バナー。", "kw": "boss vanquished victory banner roman gold full screen ボス 撃破 勝利 バナー"}, {"name": "finisher dual banner", "tier": "banners", "tag": "SCREEN_BANNER", "lite": false, "clip": "finisher_dual_banner", "en": "Dignified left-to-right sheen wipe dual banner (FINISHER + wide-tracked LETHAL BLOW subtitle) over a soft center vignette.", "ja": "左→右の光沢ワイプで厳かに現れるフィニッシュ2段バナー（FINISHER / LETHAL BLOW）。", "kw": "finisher lethal blow dual banner wipe white roman フィニッシュ トドメ バナー"}, {"name": "danger warning banner", "tier": "banners", "tag": "SCREEN_BANNER", "lite": false, "clip": "perilous_warning_stamp", "en": "Instant crimson shock warning stamp (DANGER) with radial afterimage and mist dissolve. Supports brush kanji with optional CJK font.", "ja": "瞬時158%ショック刻印＋放射残像＆煙散フェードの危険攻撃警告（DANGER／日本語毛筆対応）。", "kw": "danger warning crimson shock banner brush kanji 危険 警告 バナー 毛筆"}, {"name": "vertical column text", "tier": "banners", "tag": "vertical = true", "lite": false, "clip": "vertical_callout_slash", "en": "Native top-to-bottom vertical typography layout (SLASH!) supporting multi-column text and Japanese vertical punctuation.", "ja": "ネイティブ縦書きカラム組版（SLASH!）。複数列・長音回転・小書き右上寄せに標準対応。", "kw": "vertical column japanese cjk sfx slash 縦書き 日本語 カラム"}, {"name": "target pyramid", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "target_pyramid", "en": "Main target inverted 3D pyramid (▼) with 120° step rotation and floating diamond crown pip.", "ja": "120°ステップ回転＋浮遊ダイヤ冠付きの本命ターゲット逆三角錐（▼）。", "kw": "target pyramid main enemy lock crimson ターゲット 三角錐 本命 ロックオン"}, {"name": "sub-target frame", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "target_sub_frame", "en": "Hollow 3D triangle frame (▽) with magnetic snap-in convergence for secondary or switchable targets.", "ja": "マグネット収束で現れるサブ敵・切替候補用の中抜き3D三角枠（▽）。", "kw": "sub target frame hollow triangle secondary azure サブ敵 枠 三角 ターゲット"}, {"name": "candidate pip", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "target_candidate_pip", "en": "Compact 3D octahedron diamond pip (◆) for nearby lock candidates or interactable objects.", "ja": "周囲の候補敵やインタラクト対象を示すコンパクトな3Dダイヤピップ（◆）。", "kw": "candidate pip diamond octahedron gold interact 候補 ピップ ダイヤ ターゲット"}, {"name": "target arrow lock", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "target_arrow_lock", "en": "Crisp flat unoutlined target arrow with matching top cap bar; instant unlocked-to-locked color swap and scale kick via set_locked().", "ja": "フラット無輪郭＋同色トップバーのロックオン矢印。set_locked()で通常色⇔ロック色を瞬時切替。", "kw": "target arrow lock flat orange white hover 矢印 ロックオン ターゲット"}, {"name": "custom color target arrow", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "target_arrow_custom", "en": "Manage unlocked normal_color and locked_color independently with any Color (shown: cyan unlocked to crimson locked).", "ja": "通常色（normal_color）とロック色（locked_color）を任意のColorで個別管理可能。", "kw": "target arrow custom color cyan crimson locked カスタム色 矢印 ロック"}, {"name": "lock reticle 4-triangle", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "lock_reticle_4tri", "en": "Four inward triangles fly in from wide with ghost trail and orbit the target's body center cleanly (always_on_top supported).", "ja": "4枚の三角が外周から残像を引いて飛び込み、敵の体中央を周回するロックオン照準。", "kw": "lock reticle 4 triangle converging torso orbit always_on_top 照準 レティクル ロックオン"}, {"name": "waypoint guide arrow", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "waypoint_guide_arrow", "en": "Directional bouncing guide arrow along any arrow_angle_deg for waypoints, switches and tutorial prompts.", "ja": "任意角度へ方向バウンスして目的地やギミックを示すガイド誘導矢印。", "kw": "waypoint guide arrow bounce tutorial objective ガイド 誘導 矢印 チュートリアル"}, {"name": "3d compass arrow", "tier": "lockon", "tag": "WORLD_3D", "lite": false, "clip": "compass_arrow_3d", "en": "Live 3D compass arrow (WORLD_3D facing) that automatically aims its tip toward any moving guide_target node.", "ja": "動く3D目的地ノード（guide_target）の方向へ立体的に先端を向け続ける3Dコンパス矢印。", "kw": "compass 3d arrow guide_target tracking destination コンパス 追尾 矢印 目的地"}, {"name": "quest exclaim !", "tier": "quest", "tag": "WORLD_3D", "lite": true, "clip": "quest_exclaim", "en": "Plump beveled 3D exclamation mark (!) with calm persistent hover for quest givers and interactable objects.", "ja": "丸ベベル3Dの常駐エクスクラメーション（!）。クエスト受注可能NPCや注目オブジェに。", "kw": "quest exclaim exclamation mark npc persistent lite クエスト びっくり マーク"}, {"name": "quest question ?", "tier": "quest", "tag": "WORLD_3D", "lite": true, "clip": "quest_question", "en": "Unified beveled 3D question mark (?) matching ! in size and style for quest turn-ins and curious NPC states.", "ja": "! とサイズ・画風を統一した丸ベベル3Dクエスチョン（?）。クエスト報告可能や疑問状態に。", "kw": "quest question mark turn in npc persistent lite クエスト はてな マーク"}, {"name": "aggro discovery alert", "tier": "quest", "tag": "WORLD_3D", "lite": true, "clip": "aggro_discovery_pop", "en": "Snappy enemy discovery alert (!) with delayed dot snap plus modular burst spikes and concentric 3D shockwave ring.", "ja": "ドット遅延スナップ＋着脱可能な放射スパイク＆3Dショックリングを重ねた敵発見アラート（!）。", "kw": "aggro alert discovery exclaim spikes ring lite 発見 アラート 敵 驚き スパイク"}, {"name": "stealth fill gauge", "tier": "quest", "tag": "WORLD_3D", "lite": true, "clip": "suspicion_fill_gauge", "en": "Dynamic bottom-to-top fill gauge (fill = 0.0..1.0) on ? or ! for stealth detection meters or hold-to-interact prompts.", "ja": "下から上へ滑らかに満ちる充填ゲージ（fill 0..1）。ステルス警戒度や長押しインタラクトにそのまま活用可能。", "kw": "stealth suspicion fill gauge meter question exclaim lite ステルス 警戒 ゲージ 充填"}, {"name": "treasure coin pop", "tier": "quest", "tag": "WORLD_3D", "lite": false, "clip": "treasure_coin_pop", "en": "Beveled rimmed 3D star coin with high-speed spin hop, magnetic brake and starlight glints for loot and rewards.", "ja": "立体リム＆星刻印3Dコインの高速スピン跳躍＆ブレーキ＋キラリ粒。報酬・獲得演出に。", "kw": "coin treasure loot reward gold spin glints コイン 報酬 お金 トレジャー"}, {"name": "denied cross shake", "tier": "quest", "tag": "WORLD_3D", "lite": false, "clip": "denied_cross_shake", "en": "Tapered beveled 3D cross (×) with damped horizontal refusal shake and modular prohibit halo circle.", "ja": "横イヤイヤ減衰シェイク＋禁止リング付きの侵入不可・拒絶クロス（×）。", "kw": "cross denied blocked no shake prohibit circle 侵入不可 拒絶 バツ 禁止"}, {"name": "heart emote", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "emote_heart_charm", "en": "Glossy beveled 3D heart (♡) with buoyant 3D sway and toggleable orbiting 3D mini-hearts for charm, heal or affection.", "ja": "艶やかな丸ベベル3Dハート（♡）の浮遊スウェイ＋周回3D小ハート。好意・回復・魅了に。", "kw": "heart love charm heal affection mini hearts sakura ハート 感情 回復 魅了"}, {"name": "happy music note", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "emote_happy_melody", "en": "Cheerful beveled eighth note (♪) with rhythmic left-right metronome hop, squash and sparkles for happy moods or bard buffs.", "ja": "左右メトロノームスイング＆ホップする上機嫌な3D音符（♪）。ご機嫌エモートや歌バフに。", "kw": "music note melody happy mood bard buff swing 音符 上機嫌 メロディ バフ"}, {"name": "angry eyes", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "emote_angry_eyes", "en": "Fierce crescent white eyes (FACE_FRONT) with slit-to-wide glare snap, micro-tremor and berserk flares.", "ja": "顔前面（FACE_FRONT）に出る三日月怒り白目。睨み開きスナップ＆狂暴化フレア付き。", "kw": "angry eyes glare berserk rage white face front 怒り目 怒り 狂暴化 白目"}, {"name": "anger vein", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "emote_anger_vein", "en": "Four-quadrant beveled 3D anime anger vein (HEAD_SIDE) with double-beat inward throb deformation.", "ja": "側頭部（HEAD_SIDE）で4パーツが内向きに2連拍動する立体アニメ怒り皺マーク。", "kw": "anger vein throb crimson anime mad head side 怒り皺 怒りマーク 青筋"}, {"name": "dizzy orbiting stars", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "status_dizzy_stars", "en": "Three 3D five-point stars orbiting cleanly in XZ with a twin-fork cel swoosh ribbon for stun and dizzy status.", "ja": "3つの立体星がXZ公転し3Dセル軌道リボンが追従する気絶・スタン状態エフェクト（☆=☆）。", "kw": "dizzy stun stars orbit ribbon status 気絶 スタン ピヨリ 星 回転"}, {"name": "single 3d star", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "emote_single_star", "en": "Single crisp beveled 3D five-point star (☆) with snappy pop and sparkles for favorites, rank-ups or pickups.", "ja": "お気に入り・ランクアップ・獲得演出に使える単体の丸ベベル3Dスター（☆）。", "kw": "star single gold favorite rank sparkle 星 単体 スター 獲得"}, {"name": "poison bubbles", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "status_poison_bubbles", "en": "Four staggered rising & popping 3D status bubbles for poison, venom, acid or sleep status effects.", "ja": "4粒の立体泡が湧き上がって弾け続ける毒・酸・状態異常バブル。", "kw": "poison bubbles toxic venom acid status purple 毒 バブル 泡 状態異常"}, {"name": "water droplet", "tier": "emotes", "tag": "WORLD_3D", "lite": false, "clip": "status_water_drop", "en": "Glossy beveled 3D water/sweat droplet with smooth downward slide and squish for wet, thirst or sweat-drop emotes.", "ja": "水濡れ・渇き状態や側頭部の冷や汗エモートに兼用できる3D雫（ドロップ）。", "kw": "water drop droplet sweat wet thirst azure emote 雫 水濡れ 冷や汗 渇き"}, {"name": "burst spikes", "tier": "accents", "tag": "accent_spikes", "lite": true, "clip": "accent_spikes", "en": "Radial tapered comic burst spikes shooting outward on discovery, alert or heavy impact moments.", "ja": "発見・驚き・強調の瞬間に放射状に弾けるコミック調トゲパーツ（accent_spikes）。", "kw": "accent spikes burst radial comic alert lite トゲ スパイク 放射 集中線"}, {"name": "shockwave ring", "tier": "accents", "tag": "accent_ring", "lite": true, "clip": "accent_ring", "en": "Crisp 3-band cel concentric shockwave ring expanding smoothly beneath an icon pop.", "ja": "アイコンの出現に合わせて広がる3段セル調の丸いショックリング（accent_ring）。", "kw": "accent ring shockwave circle ripple expand lite リング 円 波紋 ショックリング"}, {"name": "starlight glints", "tier": "accents", "tag": "accent_glints", "lite": true, "clip": "accent_glints", "en": "Asymmetric 4-point starlight cross-glints twinkling around coins, notes, stars or critical callouts.", "ja": "コイン・音符・星・会心表示の周囲で瞬く4芒星キラキラ粒（accent_glints）。", "kw": "accent glints sparkle starlight twinkle shine lite キラキラ 輝き 閃光"}, {"name": "prohibit circle", "tier": "accents", "tag": "accent_prohibit_circle", "lite": false, "clip": "accent_prohibit_circle", "en": "Bold circular prohibit halo ring designed to frame denied, locked or blocked icons.", "ja": "侵入不可・拒絶・ロック表示の周囲を囲む禁止サークルリング（accent_prohibit_circle）。", "kw": "accent prohibit circle ring halo denied blocked 禁止 円 リング サークル"}, {"name": "orbit ribbon", "tier": "accents", "tag": "accent_ribbon", "lite": false, "clip": "accent_ribbon", "en": "3D cel swoosh orbit ribbon with twin-fork comet tail for orbiting stars or spinning status loops.", "ja": "気絶スターや回転演出の軌跡を描く3Dセル軌道リボン（accent_ribbon）。", "kw": "accent ribbon swoosh orbit trail dizzy リボン 軌道 軌跡 回転"}, {"name": "mini hearts", "tier": "accents", "tag": "accent_mini_hearts", "lite": false, "clip": "accent_mini_hearts", "en": "Three glossy 3D mini-hearts orbiting and rising gently around affectionate or healing emotes.", "ja": "好意・回復・魅了アイコンの周囲を漂う立体小ハート（accent_mini_hearts）。", "kw": "accent mini hearts love charm heal 小ハート ハート 感情"}, {"name": "berserk flares", "tier": "accents", "tag": "accent_berserk_flares", "lite": false, "clip": "accent_berserk_flares", "en": "Razor-sharp crimson/white glare flares flickering beside fierce eyes or rage callouts.", "ja": "怒り目や狂暴化演出の横で鋭く明滅する狂暴化フレア（accent_berserk_flares）。", "kw": "accent berserk flares rage glare angry eye フレア 怒り 狂暴化 閃光"}, {"name": "horizon needle flare", "tier": "accents", "tag": "horizon_flare = 1", "lite": false, "clip": "accent_horizon_needle", "en": "Golden horizontal needle-slash glint layered behind high-impact damage numbers.", "ja": "ダメージ数値の背後を一閃する水平黄金ニードル閃光（accent_horizon_flare = 1）。", "kw": "accent horizon needle flare slash glint damage 閃光 ニードル 水平"}, {"name": "ember glow cloud", "tier": "accents", "tag": "horizon_flare = 2", "lite": false, "clip": "accent_ember_cloud", "en": "Warm amber horizon glow band with drifting ember sparks for stagger or break callouts.", "ja": "スタガーやブレイク文字の足元で揺らぐアンバー発光雲＆炎粒（accent_horizon_flare = 2）。", "kw": "accent ember cloud glow sparks stagger amber 炎粒 発光雲 エンバー"}, {"name": "diagonal white slash", "tier": "accents", "tag": "horizon_flare = 3", "lite": false, "clip": "accent_diagonal_slash", "en": "Crisp 21° diagonal white razor slash cut layered behind graphic weakness stamps.", "ja": "弱点カットアウト文字の背後を鋭く切り裂く21°白スラッシュ（accent_horizon_flare = 3）。", "kw": "accent diagonal white slash cut weak razor スラッシュ 一閃 斬撃"}, {"name": "banner dark band", "tier": "accents", "tag": "horizon_flare = 4", "lite": false, "clip": "accent_dark_band", "en": "Full-width dark vignette backing band that spans 100% of the screen behind boss banners.", "ja": "ボス撃破バナーの背後に画面幅100%で広がる暗色ビネット帯（accent_horizon_flare = 4）。", "kw": "accent dark band vignette banner backing 黒帯 ビネット バナー"}, {"name": "crimson ink splatter", "tier": "accents", "tag": "horizon_flare = 6", "lite": false, "clip": "accent_ink_splatter", "en": "Dramatic crimson paint splatter burst paired with a razor slash for fantasy weakness hits.", "ja": "装飾セリフ弱点などに重ねる緋色インク飛沫＋スラッシュ（accent_horizon_flare = 6）。", "kw": "accent ink splatter paint crimson splash weak インク 飛沫 絵の具"}, {"name": "calm idle", "tier": "motions", "tag": "CALM_IDLE", "lite": true, "clip": "motion_calm_idle", "en": "Gentle floating hover and subtle yaw sway for persistent quest markers, objectives and lock-on indicators.", "ja": "常駐クエストマーカーや目的地向けの穏やかな上下浮遊＆緩やかな揺れ（CALM_IDLE）。", "kw": "motion calm idle float hover persistent lite 浮遊 待機 モーション"}, {"name": "anime pop", "tier": "motions", "tag": "ANIME_POP", "lite": true, "clip": "motion_anime_pop", "en": "Snappy stretch-and-squash pop-in with bright entry flash for alerts, pickups and quick reactions.", "ja": "鋭い伸縮スナップ＋閃光で勢いよく飛び出す汎用ポップモーション（ANIME_POP）。", "kw": "motion anime pop snap squash stretch alert lite ポップ 飛び出し モーション"}, {"name": "float sway", "tier": "motions", "tag": "FLOAT_SWAY", "lite": false, "clip": "motion_float_sway", "en": "Buoyant 3D bobbing and gentle rhythmic tilt — great for hearts, heals, charms and cheerful bubbles.", "ja": "ふわりと浮き沈みしながら立体的に揺れる愛嬌のあるスウェイ（FLOAT_SWAY）。", "kw": "motion float sway buoyant heart emote 浮遊 スウェイ 揺れ モーション"}, {"name": "coin spin", "tier": "motions", "tag": "COIN_SPIN", "lite": false, "clip": "motion_coin_spin", "en": "High-speed vertical hop paired with a rapid Y-axis spin that brakes cleanly to face the camera.", "ja": "垂直ホップしながら高速Y軸回転し、正面へピタッと急ブレーキする回転モーション（COIN_SPIN）。", "kw": "motion coin spin hop rotate brake loot 回転 スピン 跳躍 モーション"}, {"name": "denied shake", "tier": "motions", "tag": "DENIED_SHAKE", "lite": false, "clip": "motion_denied_shake", "en": "Damped high-frequency horizontal refusal shake for blocked paths, invalid actions or misses.", "ja": "横にイヤイヤと素早く減衰振動する拒絶・エラー向けシェイク（DENIED_SHAKE）。", "kw": "motion denied shake no horizontal refuse error シェイク 横揺れ 拒絶 モーション"}, {"name": "angry glare", "tier": "motions", "tag": "ANGRY_GLARE", "lite": false, "clip": "motion_angry_glare", "en": "Slit-to-wide snap open followed by a tense seething micro-tremor for aggro and rage states.", "ja": "細目から一瞬でカッと見開き、小刻みに震え続ける睨み・激昂モーション（ANGRY_GLARE）。", "kw": "motion angry glare tremor rage snap 睨み 震え 怒り モーション"}, {"name": "vein throb", "tier": "motions", "tag": "VEIN_THROB", "lite": false, "clip": "motion_vein_throb", "en": "Rhythmic double-beat pulse throb (lub-dub) for anger veins, warning signs or heartbeat cues.", "ja": "ドクン・ドクンと2連リズムで脈打つ拍動モーション（VEIN_THROB）。", "kw": "motion vein throb pulse heartbeat beat 拍動 脈打ち パルス モーション"}, {"name": "magnet lock", "tier": "motions", "tag": "MAGNET_LOCK", "lite": false, "clip": "motion_magnet_lock", "en": "Wide-to-tight magnetic convergence snap that locks cleanly into a steady hover.", "ja": "大きい状態からキュッと磁力収束してロック位置へピタッと収まるモーション（MAGNET_LOCK）。", "kw": "motion magnet lock snap converge target 収束 ロック 磁力 モーション"}, {"name": "drop drip", "tier": "motions", "tag": "DROP_DRIP", "lite": false, "clip": "motion_drop_drip", "en": "Smooth downward slide with vertical stretch and soft surface-tension squish.", "ja": "上からスッと滑り落ち、表面張力でぷにっと弾む滴りモーション（DROP_DRIP）。", "kw": "motion drop drip slide squish sweat water 滴り スライド 雫 モーション"}, {"name": "happy swing", "tier": "motions", "tag": "HAPPY_SWING", "lite": false, "clip": "motion_happy_swing", "en": "Cheerful left-right metronome hop with playful tilt and landing squash.", "ja": "左右へメトロノームのように傾きながらリズミカルに跳ねる上機嫌スイング（HAPPY_SWING）。", "kw": "motion happy swing hop metronome cheerful music スイング ホップ 上機嫌 モーション"}, {"name": "arrow hover", "tier": "motions", "tag": "ARROW_HOVER", "lite": false, "clip": "motion_arrow_hover", "en": "Crisp fast pop into a tight, steady hover with instant lock-on scale kick support.", "ja": "素早い出現から控えめに揺れ続け、ロック時にキック反応する照準ホバー（ARROW_HOVER）。", "kw": "motion arrow hover lock steady target ホバー 照準 ロック モーション"}, {"name": "guide bounce", "tier": "motions", "tag": "GUIDE_BOUNCE", "lite": false, "clip": "motion_guide_bounce", "en": "Rhythmic directional pointing bounce along the marker's facing axis for guides and waypoints.", "ja": "指し示す方向へリズミカルにトントンと促すガイド誘導バウンス（GUIDE_BOUNCE）。", "kw": "motion guide bounce pointing waypoint arrow バウンス 誘導 ガイド モーション"}];
-
-const TEXT = {
-  en: {
-    title: "3D Combat Text, Lock-On & Emote VFX Kit — Catalog",
-    sub: "37 animated presets for Godot 4 · Click a short name to copy it for Cursor, Claude Code, or Antigravity",
-    portal: "All Kits",
-    slash: "Slash Catalog",
-    fire: "Fire Catalog",
-    lite: "Free Quest Marker Lite",
-    full: "Full Kit ($9.99) →",
-    ph: "Filter (damage, arrow, heart...)",
-    copy: "Copy",
-    done: "Copied",
-    liteTag: "Free in Lite",
-    empty: "No presets match your filter.",
-    customBanner: `<p class="custom-banner-title"><span>100% Editable Text &amp; Numbers:</span> All wording shown below is just a sample — rewrite any text freely at runtime.</p><p class="custom-banner-body">Replace <code>BREAK!!</code>, <code>24850</code>, <code>WEAK</code>, <code>AWESOME!</code>, or <code>BOSS VANQUISHED</code> with any custom string, live damage value, or language (including Japanese / CJK), and pass any <code>.ttf</code> / <code>.otf</code> font. Icons, motions, colors, and accents can also be mixed freely.</p>`,
-    colorsBar: "<strong>Mix &amp; customize:</strong> Icons combine any shape, motion (12 motions), color palette or custom RGB, and 7 toggleable accents. Text and numbers work with any dynamic string and any <code>.ttf</code> / <code>.otf</code> font.",
-    f1: "Burnt Fish 焼魚工房 · Godot 4.x (Forward+ & Compatibility) · 100% Procedural VFX · Commercial Use Allowed",
-    f2: "Included AGENTS.md wires every preset, coordinate layer and recipe into Godot 4 automatically.",
-    tabs: [
-      ["all", "All (49)"],
-      ["combat", "1. Combat Text (8)"],
-      ["banners", "2. Ratings & Banners (7)"],
-      ["lockon", "3. Lock-On & Guide (8)"],
-      ["quest", "4. Quest & Loot (6)"],
-      ["emotes", "5. Emotes & Status (8)"],
-      ["accents", "6. Accents (12)"],
-      ["motions", "7. Icon Motions (12)"],
-      ["lite", "Free in Lite (9)"],
-      ["fonts", "Font Guide"]
-    ],
-    tiers: {
-      combat: ["1. Floating Combat Text & Damage Numbers", "All text & numbers are freely editable at runtime (any string / font) · Position-based SCREEN_TRACK_3D never clips into bosses or walls"],
-      banners: ["2. Action Ratings, Vertical Layout & Full-Screen Banners", "Every title, subtitle, rating & vertical word can be freely rewritten in any language · Camera-invariant SCREEN_BANNER overlays"],
-      lockon: ["3. Target Lock-On & Waypoint Guide Markers", "Spatial WORLD_3D markers that track targets cleanly, swap normal/locked colors, and point toward 3D destinations"],
-      quest: ["4. Quest Markers, Stealth Gauge, Loot & System Signs", "Unified beveled ! & ? with fill 0..1 progress gauge, spinning star coin, and denied cross"],
-      emotes: ["5. Character Emotes & Combat Status Icons", "3D heart, happy music note, angry crescent eyes, pulsing anger vein, orbiting dizzy stars, single star, poison bubbles and droplet"],
-      accents: ["6. Modular Sub-VFX Accents (Standalone Parts)", "Toggleable burst spikes, shockwave ring, starlight glints, prohibit halo, orbit ribbon, mini-hearts, berserk flares & text backdrops"],
-      motions: ["7. Mixable Icon Motions (Compared on Same 3D Star)", "All 12 mixable motions shown on the exact same Gold 3D Star so you can compare pure motion curves and mix them onto any icon"],
-      fonts: ["Bundled SIL OFL Latin Fonts & Optional Japanese / CJK Setup", "9 Latin display font families (~0.9 MB) are pre-bundled; optional free Google Fonts CJK files auto-detect when dropped into fonts/"]
-    },
-    fontsHtml: `
-      <div class="font-box">
-        <p style="margin-top:0;color:var(--sub)">All 9 Latin display font families below (commercial-safe <b>SIL Open Font License 1.1</b>) are bundled in <code>universal_vfx_callout/fonts/</code>, or pass any project font via <code>custom_font</code>.</p>
-        <table>
-          <tr><th>FontStyle Enum</th><th>Bundled Font (SIL OFL)</th><th>Best Used For</th></tr>
-          <tr><td><code>STANDARD</code> / <code>ITALIC_SPEED</code></td><td>Barlow Condensed Black</td><td>High-speed critical hits &amp; general combat text</td></tr>
-          <tr><td><code>ITALIC_SERIF</code></td><td>Crimson Text Italic</td><td>Glowing neon lining-numeral damage (<code>4820!</code>)</td></tr>
-          <tr><td><code>COMIC_STICKER</code></td><td>Lilita One</td><td>Double-rimmed die-cut stickers (<code>AWESOME!</code>, <code>GREAT!</code>)</td></tr>
-          <tr><td><code>ROMAN_WIDE</code> / <code>ROMAN_SUBTITLE</code></td><td>Cinzel</td><td>Boss victory banners (<code>BOSS VANQUISHED</code>) &amp; subtitles</td></tr>
-          <tr><td><code>ARCADE_TIGHT</code> / <code>RANSOM_CUTOUT</code></td><td>Anton</td><td>Shingled arcade bursts (<code>BREAK!! / 24850</code>) &amp; angular cutouts (<code>WEAK</code>)</td></tr>
-          <tr><td><code>CLEAN_SANS</code></td><td>Barlow Regular</td><td>Sleek stagger &amp; status callouts (<code>STAGGER</code>)</td></tr>
-          <tr><td><code>HUMANIST_BOLD</code></td><td>Philosopher Bold</td><td>Elemental reaction callouts (<code>Overcharge</code>)</td></tr>
-          <tr><td><code>HIGH_CONTRAST_SERIF</code></td><td>Abril Fatface</td><td>Dramatic Didone serif weakness stamps (<code>Weak 385</code>)</td></tr>
-          <tr><td><code>WIDE_COMIC_BLOCK</code></td><td>Archivo Black</td><td>Drop-cap ascending comic ratings (<code>PERFECT!</code>)</td></tr>
-        </table>
-        <p style="color:var(--sub)"><b>Optional Japanese / CJK Fonts (Auto-Detected in <code>fonts/</code>):</b> Drop these free Google Fonts (SIL OFL) into <code>universal_vfx_callout/fonts/</code> to enable brush, mincho, and pop Japanese callouts automatically:</p>
-        <table>
-          <tr><th>Filename</th><th>Google Font</th><th>Used Automatically By</th></tr>
-          <tr><td><code>YujiSyuku-Regular.ttf</code></td><td>Yuji Syuku</td><td><code>FontStyle.BRUSH_CALLIGRAPHY</code> (Brush banners &amp; vertical kanji)</td></tr>
-          <tr><td><code>ShipporiMinchoB1-Bold.ttf</code></td><td>Shippori Mincho B1 Bold</td><td>CJK fallback for Roman, Serif &amp; Sleek Action styles</td></tr>
-          <tr><td><code>MochiyPopOne-Regular.ttf</code></td><td>Mochiy Pop One</td><td>CJK fallback for Comic Sticker, Cutout &amp; Drop-Cap styles</td></tr>
-        </table>
-        <div class="prompt-box">"Download YujiSyuku-Regular.ttf, ShipporiMinchoB1-Bold.ttf, and MochiyPopOne-Regular.ttf (with their OFL.txt files) from Google Fonts into res://vfx/universal_vfx_callout/fonts/."</div>
-      </div>`
-  },
-  ja: {
-    title: "3D Combat Text, Lock-On & Emote VFX Kit — 収録一覧",
-    sub: "Godot 4用 コンバット文字・ロックオン照準・クエスト・感情エモート全37種 · 短縮名をクリックしてAIアシスタントへそのまま指示可能",
-    portal: "全パック一覧",
-    slash: "斬撃キット一覧",
-    fire: "炎キット一覧",
-    lite: "無料クエストマーカーLite版",
-    full: "製品版 ($9.99) →",
-    ph: "検索 (damage, arrow, heart...)",
-    copy: "コピー",
-    done: "完了",
-    liteTag: "Lite収録",
-    empty: "該当するプリセットがありません。",
-    customBanner: `<p class="custom-banner-title"><span>表示する文字・数値はすべて自由に書き換え可能：</span>下の動画内の文言はサンプルです（固定画像ではありません）</p><p class="custom-banner-body"><code>BREAK!!</code>・<code>24850</code>・<code>WEAK</code>・<code>AWESOME!</code>・<code>BOSS VANQUISHED</code> などの文字・数値は実行時に動的生成されます。お好みの文章・ダメージ値・日本語へ自由に書き換えでき、任意の <code>.ttf</code> / <code>.otf</code> フォントも適用可能。アイコンの形・動き・色・飾りも自在に組み替えられます。</p>`,
-    colorsBar: "<strong>自在なカスタマイズ：</strong> アイコンは形・動き（12種）・色・着脱可能なサブエフェクト（7種）を自由に組替え可能。文字・数値は任意の文字列と <code>.ttf</code> / <code>.otf</code> フォントに対応。",
-    f1: "Burnt Fish 焼魚工房 · Godot 4.x（Forward+ / Compatibility）· 100%プロシージャルVFX · 商用利用可",
-    f2: "同梱の AGENTS.md により、上記の短縮名からそのまま Godot 4 コードへ配線できます。",
-    tabs: [
-      ["all", "すべて (49)"],
-      ["combat", "1. 文字・数値 (8)"],
-      ["banners", "2. 評価・バナー (7)"],
-      ["lockon", "3. ロック・誘導 (8)"],
-      ["quest", "4. クエスト・報酬 (6)"],
-      ["emotes", "5. 感情・状態 (8)"],
-      ["accents", "6. 飾り単体 (12)"],
-      ["motions", "7. 動き比較 (12)"],
-      ["lite", "Lite収録 (9)"],
-      ["fonts", "フォント"]
-    ],
-    tiers: {
-      combat: ["1. コンバット文字 ＆ ダメージ数値", "表示中の文字・数値はすべてリアルタイムに書き換え可能（任意テキスト＆フォント対応） · 座標指定 SCREEN_TRACK_3D でボスや壁に埋もれない"],
-      banners: ["2. アクション評価・縦書き組版 ＆ 全画面バナー", "評価文言・ボス撃破タイトル・副題・縦書き文字はすべて自由に書き換え可能（日本語対応） · カメラ回転にぶれない全画面 SCREEN_BANNER"],
-      lockon: ["3. ターゲットロックオン ＆ ガイド誘導マーカー", "敵や目的地を明確に示す WORLD_3D マーカー。通常色/ロック色切替・3Dコンパス追尾・体中央4三角照準"],
-      quest: ["4. クエストマーカー・ステルス警戒ゲージ・報酬＆システム記号", "サイズ・画風統一の丸ベベル ! / ?（fill 0..1 充填ゲージ付き）、回転コイン、拒絶クロス"],
-      emotes: ["5. キャラクター感情エモート ＆ 状態異常アイコン", "3Dハート、上機嫌音符、三日月怒り白目、4パーツ拍動怒り皺、3連気絶スター、単体スター、毒バブル、3D雫"],
-      accents: ["6. 着脱可能な飾りパーツ単体（Sub-VFX Accents）", "放射トゲ・ショックリング・キラキラ・禁止円・軌道リボン・小ハート・怒りフレア＆文字バック演出を単体表示"],
-      motions: ["7. アイコン共通モーション比較（同じ3Dスターで12種の動きを比較）", "すべてのアイコンへ自在に適用できる12種の動きを同じ金色3Dスターで比較・1クリックコピー可能"],
-      fonts: ["同梱欧文 SIL OFL フォント ＆ おすすめ日本語フォント導入ガイド", "欧文ディスプレイ9書体（約0.9MB）を標準同梱。無料の日本語 Google Fonts を fonts/ に入れるだけで自動適用されます"]
-    },
-    fontsHtml: `
-      <div class="font-box">
-        <p style="margin-top:0;color:var(--sub)">欧文ディスプレイ9書体（商用利用・再配布OKの <b>SIL Open Font License 1.1</b>）を <code>universal_vfx_callout/fonts/</code> に標準同梱。任意のフォントを <code>custom_font</code> に指定することも可能です。</p>
-        <table>
-          <tr><th>FontStyle Enum</th><th>同梱フォント (SIL OFL)</th><th>主な用途</th></tr>
-          <tr><td><code>STANDARD</code> / <code>ITALIC_SPEED</code></td><td>Barlow Condensed Black</td><td>スピード感のある会心・汎用コンバット文字</td></tr>
-          <tr><td><code>ITALIC_SERIF</code></td><td>Crimson Text Italic</td><td>ネオン発光イタリックセリフ数値（<code>4820!</code>）</td></tr>
-          <tr><td><code>COMIC_STICKER</code></td><td>Lilita One</td><td>2重ダイカットステッカー評価（<code>AWESOME!</code>, <code>GREAT!</code>）</td></tr>
-          <tr><td><code>ROMAN_WIDE</code> / <code>ROMAN_SUBTITLE</code></td><td>Cinzel</td><td>ボス撃破バナー（<code>BOSS VANQUISHED</code>）＆ワイド副題</td></tr>
-          <tr><td><code>ARCADE_TIGHT</code> / <code>RANSOM_CUTOUT</code></td><td>Anton</td><td>密着重なりアーケード数字（<code>BREAK!! / 24850</code>）＆切り抜き弱点（<code>WEAK</code>）</td></tr>
-          <tr><td><code>CLEAN_SANS</code></td><td>Barlow Regular</td><td>洗練サンセリフのブレイク表示（<code>STAGGER</code>）</td></tr>
-          <tr><td><code>HUMANIST_BOLD</code></td><td>Philosopher Bold</td><td>属性リアクション呼称（<code>Overcharge</code>）</td></tr>
-          <tr><td><code>HIGH_CONTRAST_SERIF</code></td><td>Abril Fatface</td><td>ハイコントラスト装飾セリフ弱点（<code>Weak 385</code>）</td></tr>
-          <tr><td><code>WIDE_COMIC_BLOCK</code></td><td>Archivo Black</td><td>頭文字拡大コミックブロック評価（<code>PERFECT!</code>）</td></tr>
-        </table>
-        <p style="color:var(--sub)"><b>おすすめ日本語フォント（<code>fonts/</code> に置くだけで自動認識）：</b> 大容量の日本語フォントは配布ZIPから分離しています。以下の無料 Google Fonts（SIL OFL）を <code>universal_vfx_callout/fonts/</code> に配置するだけで自動適用されます：</p>
-        <table>
-          <tr><th>配置ファイル名</th><th>Google Fonts 書体名</th><th>自動適用されるスタイル</th></tr>
-          <tr><td><code>YujiSyuku-Regular.ttf</code></td><td>Yuji Syuku（佑字 粛）</td><td><code>FontStyle.BRUSH_CALLIGRAPHY</code>（毛筆バナー・危険警告・和風縦書き）</td></tr>
-          <tr><td><code>ShipporiMinchoB1-Bold.ttf</code></td><td>Shippori Mincho B1 Bold（しっぽり明朝）</td><td>ローマン・セリフ・アクション系の日本語フォールバック</td></tr>
-          <tr><td><code>MochiyPopOne-Regular.ttf</code></td><td>Mochiy Pop One（モッチーポップ）</td><td>ステッカー・カットアウト・コミック系の日本語フォールバック</td></tr>
-        </table>
-        <div class="prompt-box">「Google Fonts から YujiSyuku-Regular.ttf、ShipporiMinchoB1-Bold.ttf、MochiyPopOne-Regular.ttf（と各 OFL.txt）をダウンロードして res://vfx/universal_vfx_callout/fonts/ に配置して」</div>
-      </div>`
-  }
-};
-
-let lang = new URLSearchParams(location.search).get("lang") === "ja" ? "ja" : "ja";
-let tab = "all";
-
-function setLang(l){
-  lang = l;
-  document.documentElement.lang = l;
-  document.getElementById("b-en").classList.toggle("on", l === "en");
-  document.getElementById("b-ja").classList.toggle("on", l === "ja");
-  const t = TEXT[l];
-  document.getElementById("u-title").textContent = t.title;
-  document.getElementById("u-sub").textContent = t.sub;
-  document.getElementById("u-portal").textContent = t.portal;
-  document.getElementById("u-slash").textContent = t.slash;
-  document.getElementById("u-fire").textContent = t.fire;
-  document.getElementById("u-lite").textContent = t.lite;
-  document.getElementById("u-full").textContent = t.full;
-  document.getElementById("q-in").placeholder = t.ph;
-  document.getElementById("empty").textContent = t.empty;
-  document.getElementById("u-custom-banner").innerHTML = t.customBanner;
-  document.getElementById("u-colors").innerHTML = t.colorsBar;
-  document.getElementById("u-f1").textContent = t.f1;
-  document.getElementById("u-f2").textContent = t.f2;
-
-  document.getElementById("showcase-root").innerHTML = SHOWCASES.map(s => `
-    <div class="note">
-      <img src="${s.clip}" alt="${l === 'ja' ? s.title_ja : s.title_en}">
-      <div>
-        <h3>${l === 'ja' ? s.title_ja : s.title_en}</h3>
-        <p>${l === 'ja' ? s.desc_ja : s.desc_en}</p>
-      </div>
-    </div>`).join("");
-
-  renderTabs();
-  render();
-}
-
-function renderTabs(){
-  const t = TEXT[lang];
-  document.getElementById("tabs-root").innerHTML = t.tabs.map(([id, lbl]) =>
-    `<button class="nav-tab ${tab === id ? 'on' : ''}" onclick="setTab('${id}')">${lbl}</button>`
-  ).join("");
-}
-
-function setTab(id){ tab = id; renderTabs(); render(); }
-
-function copyName(name, btn){
-  navigator.clipboard.writeText(name).then(() => {
-    const t = TEXT[lang];
-    btn.textContent = t.done;
-    btn.classList.add("done");
-    setTimeout(() => { btn.textContent = t.copy; btn.classList.remove("done"); }, 1200);
-  });
-}
-
-function cardHtml(it){
-  const t = TEXT[lang];
-  const desc = lang === "ja" ? it.ja : it.en;
-  const liteBadge = it.lite ? `<span class="tag lite">${t.liteTag}</span>` : `<span class="tag">${it.tag}</span>`;
-  return `
-    <article class="item">
-      <div class="media"><img loading="lazy" src="clips/${it.clip}.webp" alt="${it.name}"></div>
-      <div class="meta">
-        <div class="meta-top">
-          <span class="name" onclick="copyName('${it.name}', this.parentElement.querySelector('.copy'))">${it.name}</span>
-          <div class="right-meta">
-            ${liteBadge}
-            <button class="copy" onclick="copyName('${it.name}', this)">${t.copy}</button>
-          </div>
-        </div>
-        <p class="desc">${desc}</p>
-      </div>
-    </article>`;
-}
-
-function render(){
-  const root = document.getElementById("root");
-  const q = document.getElementById("q-in").value.trim().toLowerCase();
-  const t = TEXT[lang];
-
-  if (tab === "fonts"){
-    document.getElementById("empty").style.display = "none";
-    root.innerHTML = `
-      <section class="tier">
-        <div class="tier-head"><h2>${t.tiers.fonts[0]}</h2><span>${t.tiers.fonts[1]}</span></div>
-        ${t.fontsHtml}
-      </section>`;
-    return;
-  }
-
-  const list = ITEMS.filter(it => {
-    if (tab === "lite" && !it.lite) return false;
-    if (tab === "all" && !q && it.tier === "motions") return false;
-    if (tab !== "all" && tab !== "lite" && it.tier !== tab) return false;
-    if (q){
-      const hay = (it.name + " " + it.en + " " + it.ja + " " + it.kw).toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-
-  if (!list.length){
-    root.innerHTML = "";
-    document.getElementById("empty").style.display = "block";
-    return;
-  }
-  document.getElementById("empty").style.display = "none";
-
-  const allOrder = ["combat", "banners", "lockon", "quest", "emotes", "accents", "motions"];
-  const order = (tab === "all" || tab === "lite") ? allOrder : [tab];
-  let html = "";
-  for (const tid of order){
-    const sub = list.filter(i => i.tier === tid);
-    if (!sub.length) continue;
-    html += `
-      <section class="tier">
-        <div class="tier-head"><h2>${t.tiers[tid][0]}</h2><span>${t.tiers[tid][1]}</span></div>
-        <div class="grid">${sub.map(cardHtml).join("")}</div>
-      </section>`;
-  }
-  root.innerHTML = html;
-}
-
-setLang(lang);
-</script>
+</section>
+<section class="tier" id="section-banners" data-id="banners">
+<div class="tier-head"><h2>2. アクション評価・縦書き組版 ＆ 全画面バナー</h2><span>評価文言・ボス撃破タイトル・副題・縦書き文字はすべて自由に書き換え可能（日本語対応） · カメラ回転にぶれない全画面 SCREEN_BANNER</span></div>
+<div class="grid">
+<article class="item" id="comic-drop-cap-rating" data-find="comic drop-cap rating screen_track_3d drop-cap ascending comic block rating (perfect!) on a +5.8° ramp with metallic gold sheen and domino exit. 頭文字拡大＆右上がり回転整列＋黄金メタリック帯のアクション評価ロゴ（perfect!）。 perfect rating comic drop cap gold ascending 評価 ドロップキャップ パーフェクト"><div class="media"><img loading="lazy" src="clips/comic_tumble_perfect.webp" alt="comic drop-cap rating"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="comic drop-cap rating">comic drop-cap rating</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="comic drop-cap rating">コピー</button></div></div><p class="desc">頭文字拡大＆右上がり回転整列＋黄金メタリック帯のアクション評価ロゴ（PERFECT!）。</p></div></article>
+<article class="item" id="double-sticker-rating" data-find="double sticker rating screen_track_3d double-rimmed die-cut comic sticker pop (awesome!) with crisp white outer border and elastic zip exit. 白外縁ダイカット2重フチのポップステッカー評価（awesome!）＋ジップ縮小退場。 awesome great sticker double rim comic pink pop ステッカー 評価 ポップ"><div class="media"><img loading="lazy" src="clips/sticker_pop_awesome.webp" alt="double sticker rating"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="double sticker rating">double sticker rating</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="double sticker rating">コピー</button></div></div><p class="desc">白外縁ダイカット2重フチのポップステッカー評価（AWESOME!）＋ジップ縮小退場。</p></div></article>
+<article class="item" id="toy-bounce-bonus" data-find="toy bounce bonus screen_track_3d parabolic hop with tabletop squash, mini-rebound and gravity drop (bonus +500) for score and loot callouts. 放物線ホップ＋着地スクワッシュ＆重力ドロップのボーナス表示（bonus +500）。 bonus score toy bounce hop blue comic ボーナス スコア バウンス"><div class="media"><img loading="lazy" src="clips/toy_bounce_bonus.webp" alt="toy bounce bonus"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="toy bounce bonus">toy bounce bonus</span><div class="right"><span class="tag">SCREEN_TRACK_3D</span><button class="copy" type="button" data-copy="toy bounce bonus">コピー</button></div></div><p class="desc">放物線ホップ＋着地スクワッシュ＆重力ドロップのボーナス表示（BONUS +500）。</p></div></article>
+<article class="item" id="boss-victory-banner" data-find="boss victory banner screen_banner camera-invariant full-screen victory banner (boss vanquished) with 100% screen-width dark vignette band and outward gold echo. カメラ回転に一切ぶれない画面幅100%黒帯＋外側へ広がる黄金残像のボス撃破バナー。 boss vanquished victory banner roman gold full screen ボス 撃破 勝利 バナー"><div class="media"><img loading="lazy" src="clips/boss_victory_banner.webp" alt="boss victory banner"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="boss victory banner">boss victory banner</span><div class="right"><span class="tag">SCREEN_BANNER</span><button class="copy" type="button" data-copy="boss victory banner">コピー</button></div></div><p class="desc">カメラ回転に一切ぶれない画面幅100%黒帯＋外側へ広がる黄金残像のボス撃破バナー。</p></div></article>
+<article class="item" id="finisher-dual-banner" data-find="finisher dual banner screen_banner dignified left-to-right sheen wipe dual banner (finisher + wide-tracked lethal blow subtitle) over a soft center vignette. 左→右の光沢ワイプで厳かに現れるフィニッシュ2段バナー（finisher / lethal blow）。 finisher lethal blow dual banner wipe white roman フィニッシュ トドメ バナー"><div class="media"><img loading="lazy" src="clips/finisher_dual_banner.webp" alt="finisher dual banner"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="finisher dual banner">finisher dual banner</span><div class="right"><span class="tag">SCREEN_BANNER</span><button class="copy" type="button" data-copy="finisher dual banner">コピー</button></div></div><p class="desc">左→右の光沢ワイプで厳かに現れるフィニッシュ2段バナー（FINISHER / LETHAL BLOW）。</p></div></article>
+<article class="item" id="danger-warning-banner" data-find="danger warning banner screen_banner instant crimson shock warning stamp (danger) with radial afterimage and mist dissolve. supports brush kanji with optional cjk font. 瞬時158%ショック刻印＋放射残像＆煙散フェードの危険攻撃警告（danger／日本語毛筆対応）。 danger warning crimson shock banner brush kanji 危険 警告 バナー 毛筆"><div class="media"><img loading="lazy" src="clips/perilous_warning_stamp.webp" alt="danger warning banner"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="danger warning banner">danger warning banner</span><div class="right"><span class="tag">SCREEN_BANNER</span><button class="copy" type="button" data-copy="danger warning banner">コピー</button></div></div><p class="desc">瞬時158%ショック刻印＋放射残像＆煙散フェードの危険攻撃警告（DANGER／日本語毛筆対応）。</p></div></article>
+<article class="item" id="vertical-column-text" data-find="vertical column text vertical = true native top-to-bottom vertical typography layout (slash!) supporting multi-column text and japanese vertical punctuation. ネイティブ縦書きカラム組版（slash!）。複数列・長音回転・小書き右上寄せに標準対応。 vertical column japanese cjk sfx slash 縦書き 日本語 カラム"><div class="media"><img loading="lazy" src="clips/vertical_callout_slash.webp" alt="vertical column text"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="vertical column text">vertical column text</span><div class="right"><span class="tag">vertical = true</span><button class="copy" type="button" data-copy="vertical column text">コピー</button></div></div><p class="desc">ネイティブ縦書きカラム組版（SLASH!）。複数列・長音回転・小書き右上寄せに標準対応。</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-lockon" data-id="lockon">
+<div class="tier-head"><h2>3. ターゲットロックオン ＆ ガイド誘導マーカー</h2><span>敵や目的地を明確に示す WORLD_3D マーカー。通常色/ロック色切替・3Dコンパス追尾・体中央4三角照準</span></div>
+<div class="grid">
+<article class="item" id="target-pyramid" data-find="target pyramid world_3d main target inverted 3d pyramid (▼) with 120° step rotation and floating diamond crown pip. 120°ステップ回転＋浮遊ダイヤ冠付きの本命ターゲット逆三角錐（▼）。 target pyramid main enemy lock crimson ターゲット 三角錐 本命 ロックオン"><div class="media"><img loading="lazy" src="clips/target_pyramid.webp" alt="target pyramid"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="target pyramid">target pyramid</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="target pyramid">コピー</button></div></div><p class="desc">120°ステップ回転＋浮遊ダイヤ冠付きの本命ターゲット逆三角錐（▼）。</p></div></article>
+<article class="item" id="sub-target-frame" data-find="sub-target frame world_3d hollow 3d triangle frame (▽) with magnetic snap-in convergence for secondary or switchable targets. マグネット収束で現れるサブ敵・切替候補用の中抜き3d三角枠（▽）。 sub target frame hollow triangle secondary azure サブ敵 枠 三角 ターゲット"><div class="media"><img loading="lazy" src="clips/target_sub_frame.webp" alt="sub-target frame"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="sub-target frame">sub-target frame</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="sub-target frame">コピー</button></div></div><p class="desc">マグネット収束で現れるサブ敵・切替候補用の中抜き3D三角枠（▽）。</p></div></article>
+<article class="item" id="candidate-pip" data-find="candidate pip world_3d compact 3d octahedron diamond pip (◆) for nearby lock candidates or interactable objects. 周囲の候補敵やインタラクト対象を示すコンパクトな3dダイヤピップ（◆）。 candidate pip diamond octahedron gold interact 候補 ピップ ダイヤ ターゲット"><div class="media"><img loading="lazy" src="clips/target_candidate_pip.webp" alt="candidate pip"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="candidate pip">candidate pip</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="candidate pip">コピー</button></div></div><p class="desc">周囲の候補敵やインタラクト対象を示すコンパクトな3Dダイヤピップ（◆）。</p></div></article>
+<article class="item" id="target-arrow-lock" data-find="target arrow lock world_3d crisp flat unoutlined target arrow with matching top cap bar; instant unlocked-to-locked color swap and scale kick via set_locked(). フラット無輪郭＋同色トップバーのロックオン矢印。set_locked()で通常色⇔ロック色を瞬時切替。 target arrow lock flat orange white hover 矢印 ロックオン ターゲット"><div class="media"><img loading="lazy" src="clips/target_arrow_lock.webp" alt="target arrow lock"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="target arrow lock">target arrow lock</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="target arrow lock">コピー</button></div></div><p class="desc">フラット無輪郭＋同色トップバーのロックオン矢印。set_locked()で通常色⇔ロック色を瞬時切替。</p></div></article>
+<article class="item" id="custom-color-target-arrow" data-find="custom color target arrow world_3d manage unlocked normal_color and locked_color independently with any color (shown: cyan unlocked to crimson locked). 通常色（normal_color）とロック色（locked_color）を任意のcolorで個別管理可能。 target arrow custom color cyan crimson locked カスタム色 矢印 ロック"><div class="media"><img loading="lazy" src="clips/target_arrow_custom.webp" alt="custom color target arrow"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="custom color target arrow">custom color target arrow</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="custom color target arrow">コピー</button></div></div><p class="desc">通常色（normal_color）とロック色（locked_color）を任意のColorで個別管理可能。</p></div></article>
+<article class="item" id="lock-reticle-4-triangle" data-find="lock reticle 4-triangle world_3d four inward triangles fly in from wide with ghost trail and orbit the target&#x27;s body center cleanly (always_on_top supported). 4枚の三角が外周から残像を引いて飛び込み、敵の体中央を周回するロックオン照準。 lock reticle 4 triangle converging torso orbit always_on_top 照準 レティクル ロックオン"><div class="media"><img loading="lazy" src="clips/lock_reticle_4tri.webp" alt="lock reticle 4-triangle"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lock reticle 4-triangle">lock reticle 4-triangle</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="lock reticle 4-triangle">コピー</button></div></div><p class="desc">4枚の三角が外周から残像を引いて飛び込み、敵の体中央を周回するロックオン照準。</p></div></article>
+<article class="item" id="waypoint-guide-arrow" data-find="waypoint guide arrow world_3d directional bouncing guide arrow along any arrow_angle_deg for waypoints, switches and tutorial prompts. 任意角度へ方向バウンスして目的地やギミックを示すガイド誘導矢印。 waypoint guide arrow bounce tutorial objective ガイド 誘導 矢印 チュートリアル"><div class="media"><img loading="lazy" src="clips/waypoint_guide_arrow.webp" alt="waypoint guide arrow"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="waypoint guide arrow">waypoint guide arrow</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="waypoint guide arrow">コピー</button></div></div><p class="desc">任意角度へ方向バウンスして目的地やギミックを示すガイド誘導矢印。</p></div></article>
+<article class="item" id="3d-compass-arrow" data-find="3d compass arrow world_3d live 3d compass arrow (world_3d facing) that automatically aims its tip toward any moving guide_target node. 動く3d目的地ノード（guide_target）の方向へ立体的に先端を向け続ける3dコンパス矢印。 compass 3d arrow guide_target tracking destination コンパス 追尾 矢印 目的地"><div class="media"><img loading="lazy" src="clips/compass_arrow_3d.webp" alt="3d compass arrow"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="3d compass arrow">3d compass arrow</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="3d compass arrow">コピー</button></div></div><p class="desc">動く3D目的地ノード（guide_target）の方向へ立体的に先端を向け続ける3Dコンパス矢印。</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-quest" data-id="quest">
+<div class="tier-head"><h2>4. クエストマーカー・ステルス警戒ゲージ・報酬＆システム記号</h2><span>サイズ・画風統一の丸ベベル ! / ?（fill 0..1 充填ゲージ付き）、回転コイン、拒絶クロス</span></div>
+<div class="grid">
+<article class="item" id="quest-exclaim" data-find="quest exclaim ! world_3d plump beveled 3d exclamation mark (!) with calm persistent hover for quest givers and interactable objects. 丸ベベル3dの常駐エクスクラメーション（!）。クエスト受注可能npcや注目オブジェに。 quest exclaim exclamation mark npc persistent lite クエスト びっくり マーク lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/quest_exclaim.webp" alt="quest exclaim !"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="quest exclaim !">quest exclaim !</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="quest exclaim !">コピー</button></div></div><p class="desc">丸ベベル3Dの常駐エクスクラメーション（!）。クエスト受注可能NPCや注目オブジェに。</p></div></article>
+<article class="item" id="quest-question" data-find="quest question ? world_3d unified beveled 3d question mark (?) matching ! in size and style for quest turn-ins and curious npc states. ! とサイズ・画風を統一した丸ベベル3dクエスチョン（?）。クエスト報告可能や疑問状態に。 quest question mark turn in npc persistent lite クエスト はてな マーク lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/quest_question.webp" alt="quest question ?"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="quest question ?">quest question ?</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="quest question ?">コピー</button></div></div><p class="desc">! とサイズ・画風を統一した丸ベベル3Dクエスチョン（?）。クエスト報告可能や疑問状態に。</p></div></article>
+<article class="item" id="aggro-discovery-alert" data-find="aggro discovery alert world_3d snappy enemy discovery alert (!) with delayed dot snap plus modular burst spikes and concentric 3d shockwave ring. ドット遅延スナップ＋着脱可能な放射スパイク＆3dショックリングを重ねた敵発見アラート（!）。 aggro alert discovery exclaim spikes ring lite 発見 アラート 敵 驚き スパイク lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/aggro_discovery_pop.webp" alt="aggro discovery alert"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="aggro discovery alert">aggro discovery alert</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="aggro discovery alert">コピー</button></div></div><p class="desc">ドット遅延スナップ＋着脱可能な放射スパイク＆3Dショックリングを重ねた敵発見アラート（!）。</p></div></article>
+<article class="item" id="stealth-fill-gauge" data-find="stealth fill gauge world_3d dynamic bottom-to-top fill gauge (fill = 0.0..1.0) on ? or ! for stealth detection meters or hold-to-interact prompts. 下から上へ滑らかに満ちる充填ゲージ（fill 0..1）。ステルス警戒度や長押しインタラクトにそのまま活用可能。 stealth suspicion fill gauge meter question exclaim lite ステルス 警戒 ゲージ 充填 lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/suspicion_fill_gauge.webp" alt="stealth fill gauge"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="stealth fill gauge">stealth fill gauge</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="stealth fill gauge">コピー</button></div></div><p class="desc">下から上へ滑らかに満ちる充填ゲージ（fill 0..1）。ステルス警戒度や長押しインタラクトにそのまま活用可能。</p></div></article>
+<article class="item" id="treasure-coin-pop" data-find="treasure coin pop world_3d beveled rimmed 3d star coin with high-speed spin hop, magnetic brake and starlight glints for loot and rewards. 立体リム＆星刻印3dコインの高速スピン跳躍＆ブレーキ＋キラリ粒。報酬・獲得演出に。 coin treasure loot reward gold spin glints コイン 報酬 お金 トレジャー"><div class="media"><img loading="lazy" src="clips/treasure_coin_pop.webp" alt="treasure coin pop"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="treasure coin pop">treasure coin pop</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="treasure coin pop">コピー</button></div></div><p class="desc">立体リム＆星刻印3Dコインの高速スピン跳躍＆ブレーキ＋キラリ粒。報酬・獲得演出に。</p></div></article>
+<article class="item" id="denied-cross-shake" data-find="denied cross shake world_3d tapered beveled 3d cross (×) with damped horizontal refusal shake and modular prohibit halo circle. 横イヤイヤ減衰シェイク＋禁止リング付きの侵入不可・拒絶クロス（×）。 cross denied blocked no shake prohibit circle 侵入不可 拒絶 バツ 禁止"><div class="media"><img loading="lazy" src="clips/denied_cross_shake.webp" alt="denied cross shake"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="denied cross shake">denied cross shake</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="denied cross shake">コピー</button></div></div><p class="desc">横イヤイヤ減衰シェイク＋禁止リング付きの侵入不可・拒絶クロス（×）。</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-emotes" data-id="emotes">
+<div class="tier-head"><h2>5. キャラクター感情エモート ＆ 状態異常アイコン</h2><span>3Dハート、上機嫌音符、三日月怒り白目、4パーツ拍動怒り皺、3連気絶スター、単体スター、毒バブル、3D雫</span></div>
+<div class="grid">
+<article class="item" id="heart-emote" data-find="heart emote world_3d glossy beveled 3d heart (♡) with buoyant 3d sway and toggleable orbiting 3d mini-hearts for charm, heal or affection. 艶やかな丸ベベル3dハート（♡）の浮遊スウェイ＋周回3d小ハート。好意・回復・魅了に。 heart love charm heal affection mini hearts sakura ハート 感情 回復 魅了"><div class="media"><img loading="lazy" src="clips/emote_heart_charm.webp" alt="heart emote"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="heart emote">heart emote</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="heart emote">コピー</button></div></div><p class="desc">艶やかな丸ベベル3Dハート（♡）の浮遊スウェイ＋周回3D小ハート。好意・回復・魅了に。</p></div></article>
+<article class="item" id="happy-music-note" data-find="happy music note world_3d cheerful beveled eighth note (♪) with rhythmic left-right metronome hop, squash and sparkles for happy moods or bard buffs. 左右メトロノームスイング＆ホップする上機嫌な3d音符（♪）。ご機嫌エモートや歌バフに。 music note melody happy mood bard buff swing 音符 上機嫌 メロディ バフ"><div class="media"><img loading="lazy" src="clips/emote_happy_melody.webp" alt="happy music note"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="happy music note">happy music note</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="happy music note">コピー</button></div></div><p class="desc">左右メトロノームスイング＆ホップする上機嫌な3D音符（♪）。ご機嫌エモートや歌バフに。</p></div></article>
+<article class="item" id="angry-eyes" data-find="angry eyes world_3d fierce crescent white eyes (face_front) with slit-to-wide glare snap, micro-tremor and berserk flares. 顔前面（face_front）に出る三日月怒り白目。睨み開きスナップ＆狂暴化フレア付き。 angry eyes glare berserk rage white face front 怒り目 怒り 狂暴化 白目"><div class="media"><img loading="lazy" src="clips/emote_angry_eyes.webp" alt="angry eyes"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="angry eyes">angry eyes</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="angry eyes">コピー</button></div></div><p class="desc">顔前面（FACE_FRONT）に出る三日月怒り白目。睨み開きスナップ＆狂暴化フレア付き。</p></div></article>
+<article class="item" id="anger-vein" data-find="anger vein world_3d four-quadrant beveled 3d anime anger vein (head_side) with double-beat inward throb deformation. 側頭部（head_side）で4パーツが内向きに2連拍動する立体アニメ怒り皺マーク。 anger vein throb crimson anime mad head side 怒り皺 怒りマーク 青筋"><div class="media"><img loading="lazy" src="clips/emote_anger_vein.webp" alt="anger vein"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="anger vein">anger vein</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="anger vein">コピー</button></div></div><p class="desc">側頭部（HEAD_SIDE）で4パーツが内向きに2連拍動する立体アニメ怒り皺マーク。</p></div></article>
+<article class="item" id="dizzy-orbiting-stars" data-find="dizzy orbiting stars world_3d three 3d five-point stars orbiting cleanly in xz with a twin-fork cel swoosh ribbon for stun and dizzy status. 3つの立体星がxz公転し3dセル軌道リボンが追従する気絶・スタン状態エフェクト（☆=☆）。 dizzy stun stars orbit ribbon status 気絶 スタン ピヨリ 星 回転"><div class="media"><img loading="lazy" src="clips/status_dizzy_stars.webp" alt="dizzy orbiting stars"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="dizzy orbiting stars">dizzy orbiting stars</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="dizzy orbiting stars">コピー</button></div></div><p class="desc">3つの立体星がXZ公転し3Dセル軌道リボンが追従する気絶・スタン状態エフェクト（☆=☆）。</p></div></article>
+<article class="item" id="single-3d-star" data-find="single 3d star world_3d single crisp beveled 3d five-point star (☆) with snappy pop and sparkles for favorites, rank-ups or pickups. お気に入り・ランクアップ・獲得演出に使える単体の丸ベベル3dスター（☆）。 star single gold favorite rank sparkle 星 単体 スター 獲得"><div class="media"><img loading="lazy" src="clips/emote_single_star.webp" alt="single 3d star"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="single 3d star">single 3d star</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="single 3d star">コピー</button></div></div><p class="desc">お気に入り・ランクアップ・獲得演出に使える単体の丸ベベル3Dスター（☆）。</p></div></article>
+<article class="item" id="poison-bubbles" data-find="poison bubbles world_3d four staggered rising &amp; popping 3d status bubbles for poison, venom, acid or sleep status effects. 4粒の立体泡が湧き上がって弾け続ける毒・酸・状態異常バブル。 poison bubbles toxic venom acid status purple 毒 バブル 泡 状態異常"><div class="media"><img loading="lazy" src="clips/status_poison_bubbles.webp" alt="poison bubbles"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="poison bubbles">poison bubbles</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="poison bubbles">コピー</button></div></div><p class="desc">4粒の立体泡が湧き上がって弾け続ける毒・酸・状態異常バブル。</p></div></article>
+<article class="item" id="water-droplet" data-find="water droplet world_3d glossy beveled 3d water/sweat droplet with smooth downward slide and squish for wet, thirst or sweat-drop emotes. 水濡れ・渇き状態や側頭部の冷や汗エモートに兼用できる3d雫（ドロップ）。 water drop droplet sweat wet thirst azure emote 雫 水濡れ 冷や汗 渇き"><div class="media"><img loading="lazy" src="clips/status_water_drop.webp" alt="water droplet"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="water droplet">water droplet</span><div class="right"><span class="tag">WORLD_3D</span><button class="copy" type="button" data-copy="water droplet">コピー</button></div></div><p class="desc">水濡れ・渇き状態や側頭部の冷や汗エモートに兼用できる3D雫（ドロップ）。</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-accents" data-id="accents">
+<div class="tier-head"><h2>6. 着脱可能な飾りパーツ単体（Sub-VFX Accents）</h2><span>放射トゲ・ショックリング・キラキラ・禁止円・軌道リボン・小ハート・怒りフレア＆文字バック演出を単体表示</span></div>
+<div class="grid">
+<article class="item" id="burst-spikes" data-find="burst spikes accent_spikes radial tapered comic burst spikes shooting outward on discovery, alert or heavy impact moments. 発見・驚き・強調の瞬間に放射状に弾けるコミック調トゲパーツ（accent_spikes）。 accent spikes burst radial comic alert lite トゲ スパイク 放射 集中線 lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/accent_spikes.webp" alt="burst spikes"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="burst spikes">burst spikes</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">accent_spikes</span><button class="copy" type="button" data-copy="burst spikes">コピー</button></div></div><p class="desc">発見・驚き・強調の瞬間に放射状に弾けるコミック調トゲパーツ（accent_spikes）。</p></div></article>
+<article class="item" id="shockwave-ring" data-find="shockwave ring accent_ring crisp 3-band cel concentric shockwave ring expanding smoothly beneath an icon pop. アイコンの出現に合わせて広がる3段セル調の丸いショックリング（accent_ring）。 accent ring shockwave circle ripple expand lite リング 円 波紋 ショックリング lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/accent_ring.webp" alt="shockwave ring"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="shockwave ring">shockwave ring</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">accent_ring</span><button class="copy" type="button" data-copy="shockwave ring">コピー</button></div></div><p class="desc">アイコンの出現に合わせて広がる3段セル調の丸いショックリング（accent_ring）。</p></div></article>
+<article class="item" id="starlight-glints" data-find="starlight glints accent_glints asymmetric 4-point starlight cross-glints twinkling around coins, notes, stars or critical callouts. コイン・音符・星・会心表示の周囲で瞬く4芒星キラキラ粒（accent_glints）。 accent glints sparkle starlight twinkle shine lite キラキラ 輝き 閃光 lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/accent_glints.webp" alt="starlight glints"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="starlight glints">starlight glints</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">accent_glints</span><button class="copy" type="button" data-copy="starlight glints">コピー</button></div></div><p class="desc">コイン・音符・星・会心表示の周囲で瞬く4芒星キラキラ粒（accent_glints）。</p></div></article>
+<article class="item" id="prohibit-circle" data-find="prohibit circle accent_prohibit_circle bold circular prohibit halo ring designed to frame denied, locked or blocked icons. 侵入不可・拒絶・ロック表示の周囲を囲む禁止サークルリング（accent_prohibit_circle）。 accent prohibit circle ring halo denied blocked 禁止 円 リング サークル"><div class="media"><img loading="lazy" src="clips/accent_prohibit_circle.webp" alt="prohibit circle"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="prohibit circle">prohibit circle</span><div class="right"><span class="tag">accent_prohibit_circle</span><button class="copy" type="button" data-copy="prohibit circle">コピー</button></div></div><p class="desc">侵入不可・拒絶・ロック表示の周囲を囲む禁止サークルリング（accent_prohibit_circle）。</p></div></article>
+<article class="item" id="orbit-ribbon" data-find="orbit ribbon accent_ribbon 3d cel swoosh orbit ribbon with twin-fork comet tail for orbiting stars or spinning status loops. 気絶スターや回転演出の軌跡を描く3dセル軌道リボン（accent_ribbon）。 accent ribbon swoosh orbit trail dizzy リボン 軌道 軌跡 回転"><div class="media"><img loading="lazy" src="clips/accent_ribbon.webp" alt="orbit ribbon"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="orbit ribbon">orbit ribbon</span><div class="right"><span class="tag">accent_ribbon</span><button class="copy" type="button" data-copy="orbit ribbon">コピー</button></div></div><p class="desc">気絶スターや回転演出の軌跡を描く3Dセル軌道リボン（accent_ribbon）。</p></div></article>
+<article class="item" id="mini-hearts" data-find="mini hearts accent_mini_hearts three glossy 3d mini-hearts orbiting and rising gently around affectionate or healing emotes. 好意・回復・魅了アイコンの周囲を漂う立体小ハート（accent_mini_hearts）。 accent mini hearts love charm heal 小ハート ハート 感情"><div class="media"><img loading="lazy" src="clips/accent_mini_hearts.webp" alt="mini hearts"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="mini hearts">mini hearts</span><div class="right"><span class="tag">accent_mini_hearts</span><button class="copy" type="button" data-copy="mini hearts">コピー</button></div></div><p class="desc">好意・回復・魅了アイコンの周囲を漂う立体小ハート（accent_mini_hearts）。</p></div></article>
+<article class="item" id="berserk-flares" data-find="berserk flares accent_berserk_flares razor-sharp crimson/white glare flares flickering beside fierce eyes or rage callouts. 怒り目や狂暴化演出の横で鋭く明滅する狂暴化フレア（accent_berserk_flares）。 accent berserk flares rage glare angry eye フレア 怒り 狂暴化 閃光"><div class="media"><img loading="lazy" src="clips/accent_berserk_flares.webp" alt="berserk flares"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="berserk flares">berserk flares</span><div class="right"><span class="tag">accent_berserk_flares</span><button class="copy" type="button" data-copy="berserk flares">コピー</button></div></div><p class="desc">怒り目や狂暴化演出の横で鋭く明滅する狂暴化フレア（accent_berserk_flares）。</p></div></article>
+<article class="item" id="horizon-needle-flare" data-find="horizon needle flare horizon_flare = 1 golden horizontal needle-slash glint layered behind high-impact damage numbers. ダメージ数値の背後を一閃する水平黄金ニードル閃光（accent_horizon_flare = 1）。 accent horizon needle flare slash glint damage 閃光 ニードル 水平"><div class="media"><img loading="lazy" src="clips/accent_horizon_needle.webp" alt="horizon needle flare"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="horizon needle flare">horizon needle flare</span><div class="right"><span class="tag">horizon_flare = 1</span><button class="copy" type="button" data-copy="horizon needle flare">コピー</button></div></div><p class="desc">ダメージ数値の背後を一閃する水平黄金ニードル閃光（accent_horizon_flare = 1）。</p></div></article>
+<article class="item" id="ember-glow-cloud" data-find="ember glow cloud horizon_flare = 2 warm amber horizon glow band with drifting ember sparks for stagger or break callouts. スタガーやブレイク文字の足元で揺らぐアンバー発光雲＆炎粒（accent_horizon_flare = 2）。 accent ember cloud glow sparks stagger amber 炎粒 発光雲 エンバー"><div class="media"><img loading="lazy" src="clips/accent_ember_cloud.webp" alt="ember glow cloud"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="ember glow cloud">ember glow cloud</span><div class="right"><span class="tag">horizon_flare = 2</span><button class="copy" type="button" data-copy="ember glow cloud">コピー</button></div></div><p class="desc">スタガーやブレイク文字の足元で揺らぐアンバー発光雲＆炎粒（accent_horizon_flare = 2）。</p></div></article>
+<article class="item" id="diagonal-white-slash" data-find="diagonal white slash horizon_flare = 3 crisp 21° diagonal white razor slash cut layered behind graphic weakness stamps. 弱点カットアウト文字の背後を鋭く切り裂く21°白スラッシュ（accent_horizon_flare = 3）。 accent diagonal white slash cut weak razor スラッシュ 一閃 斬撃"><div class="media"><img loading="lazy" src="clips/accent_diagonal_slash.webp" alt="diagonal white slash"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="diagonal white slash">diagonal white slash</span><div class="right"><span class="tag">horizon_flare = 3</span><button class="copy" type="button" data-copy="diagonal white slash">コピー</button></div></div><p class="desc">弱点カットアウト文字の背後を鋭く切り裂く21°白スラッシュ（accent_horizon_flare = 3）。</p></div></article>
+<article class="item" id="banner-dark-band" data-find="banner dark band horizon_flare = 4 full-width dark vignette backing band that spans 100% of the screen behind boss banners. ボス撃破バナーの背後に画面幅100%で広がる暗色ビネット帯（accent_horizon_flare = 4）。 accent dark band vignette banner backing 黒帯 ビネット バナー"><div class="media"><img loading="lazy" src="clips/accent_dark_band.webp" alt="banner dark band"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="banner dark band">banner dark band</span><div class="right"><span class="tag">horizon_flare = 4</span><button class="copy" type="button" data-copy="banner dark band">コピー</button></div></div><p class="desc">ボス撃破バナーの背後に画面幅100%で広がる暗色ビネット帯（accent_horizon_flare = 4）。</p></div></article>
+<article class="item" id="crimson-ink-splatter" data-find="crimson ink splatter horizon_flare = 6 dramatic crimson paint splatter burst paired with a razor slash for fantasy weakness hits. 装飾セリフ弱点などに重ねる緋色インク飛沫＋スラッシュ（accent_horizon_flare = 6）。 accent ink splatter paint crimson splash weak インク 飛沫 絵の具"><div class="media"><img loading="lazy" src="clips/accent_ink_splatter.webp" alt="crimson ink splatter"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="crimson ink splatter">crimson ink splatter</span><div class="right"><span class="tag">horizon_flare = 6</span><button class="copy" type="button" data-copy="crimson ink splatter">コピー</button></div></div><p class="desc">装飾セリフ弱点などに重ねる緋色インク飛沫＋スラッシュ（accent_horizon_flare = 6）。</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-motions" data-id="motions" data-aside="1" hidden>
+<div class="tier-head"><h2>7. アイコン共通モーション比較（同じ3Dスターで12種の動きを比較）</h2><span>すべてのアイコンへ自在に適用できる12種の動きを同じ金色3Dスターで比較・1クリックコピー可能</span></div>
+<div class="grid">
+<article class="item" id="calm-idle" data-find="calm idle calm_idle gentle floating hover and subtle yaw sway for persistent quest markers, objectives and lock-on indicators. 常駐クエストマーカーや目的地向けの穏やかな上下浮遊＆緩やかな揺れ（calm_idle）。 motion calm idle float hover persistent lite 浮遊 待機 モーション lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/motion_calm_idle.webp" alt="calm idle"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="calm idle">calm idle</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">CALM_IDLE</span><button class="copy" type="button" data-copy="calm idle">コピー</button></div></div><p class="desc">常駐クエストマーカーや目的地向けの穏やかな上下浮遊＆緩やかな揺れ（CALM_IDLE）。</p></div></article>
+<article class="item" id="anime-pop" data-find="anime pop anime_pop snappy stretch-and-squash pop-in with bright entry flash for alerts, pickups and quick reactions. 鋭い伸縮スナップ＋閃光で勢いよく飛び出す汎用ポップモーション（anime_pop）。 motion anime pop snap squash stretch alert lite ポップ 飛び出し モーション lite free 無料" data-lite="1"><div class="media"><img loading="lazy" src="clips/motion_anime_pop.webp" alt="anime pop"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="anime pop">anime pop</span><div class="right"><span class="tag lite">無料版に収録</span><span class="tag">ANIME_POP</span><button class="copy" type="button" data-copy="anime pop">コピー</button></div></div><p class="desc">鋭い伸縮スナップ＋閃光で勢いよく飛び出す汎用ポップモーション（ANIME_POP）。</p></div></article>
+<article class="item" id="float-sway" data-find="float sway float_sway buoyant 3d bobbing and gentle rhythmic tilt — great for hearts, heals, charms and cheerful bubbles. ふわりと浮き沈みしながら立体的に揺れる愛嬌のあるスウェイ（float_sway）。 motion float sway buoyant heart emote 浮遊 スウェイ 揺れ モーション"><div class="media"><img loading="lazy" src="clips/motion_float_sway.webp" alt="float sway"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="float sway">float sway</span><div class="right"><span class="tag">FLOAT_SWAY</span><button class="copy" type="button" data-copy="float sway">コピー</button></div></div><p class="desc">ふわりと浮き沈みしながら立体的に揺れる愛嬌のあるスウェイ（FLOAT_SWAY）。</p></div></article>
+<article class="item" id="coin-spin" data-find="coin spin coin_spin high-speed vertical hop paired with a rapid y-axis spin that brakes cleanly to face the camera. 垂直ホップしながら高速y軸回転し、正面へピタッと急ブレーキする回転モーション（coin_spin）。 motion coin spin hop rotate brake loot 回転 スピン 跳躍 モーション"><div class="media"><img loading="lazy" src="clips/motion_coin_spin.webp" alt="coin spin"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="coin spin">coin spin</span><div class="right"><span class="tag">COIN_SPIN</span><button class="copy" type="button" data-copy="coin spin">コピー</button></div></div><p class="desc">垂直ホップしながら高速Y軸回転し、正面へピタッと急ブレーキする回転モーション（COIN_SPIN）。</p></div></article>
+<article class="item" id="denied-shake" data-find="denied shake denied_shake damped high-frequency horizontal refusal shake for blocked paths, invalid actions or misses. 横にイヤイヤと素早く減衰振動する拒絶・エラー向けシェイク（denied_shake）。 motion denied shake no horizontal refuse error シェイク 横揺れ 拒絶 モーション"><div class="media"><img loading="lazy" src="clips/motion_denied_shake.webp" alt="denied shake"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="denied shake">denied shake</span><div class="right"><span class="tag">DENIED_SHAKE</span><button class="copy" type="button" data-copy="denied shake">コピー</button></div></div><p class="desc">横にイヤイヤと素早く減衰振動する拒絶・エラー向けシェイク（DENIED_SHAKE）。</p></div></article>
+<article class="item" id="angry-glare" data-find="angry glare angry_glare slit-to-wide snap open followed by a tense seething micro-tremor for aggro and rage states. 細目から一瞬でカッと見開き、小刻みに震え続ける睨み・激昂モーション（angry_glare）。 motion angry glare tremor rage snap 睨み 震え 怒り モーション"><div class="media"><img loading="lazy" src="clips/motion_angry_glare.webp" alt="angry glare"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="angry glare">angry glare</span><div class="right"><span class="tag">ANGRY_GLARE</span><button class="copy" type="button" data-copy="angry glare">コピー</button></div></div><p class="desc">細目から一瞬でカッと見開き、小刻みに震え続ける睨み・激昂モーション（ANGRY_GLARE）。</p></div></article>
+<article class="item" id="vein-throb" data-find="vein throb vein_throb rhythmic double-beat pulse throb (lub-dub) for anger veins, warning signs or heartbeat cues. ドクン・ドクンと2連リズムで脈打つ拍動モーション（vein_throb）。 motion vein throb pulse heartbeat beat 拍動 脈打ち パルス モーション"><div class="media"><img loading="lazy" src="clips/motion_vein_throb.webp" alt="vein throb"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="vein throb">vein throb</span><div class="right"><span class="tag">VEIN_THROB</span><button class="copy" type="button" data-copy="vein throb">コピー</button></div></div><p class="desc">ドクン・ドクンと2連リズムで脈打つ拍動モーション（VEIN_THROB）。</p></div></article>
+<article class="item" id="magnet-lock" data-find="magnet lock magnet_lock wide-to-tight magnetic convergence snap that locks cleanly into a steady hover. 大きい状態からキュッと磁力収束してロック位置へピタッと収まるモーション（magnet_lock）。 motion magnet lock snap converge target 収束 ロック 磁力 モーション"><div class="media"><img loading="lazy" src="clips/motion_magnet_lock.webp" alt="magnet lock"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="magnet lock">magnet lock</span><div class="right"><span class="tag">MAGNET_LOCK</span><button class="copy" type="button" data-copy="magnet lock">コピー</button></div></div><p class="desc">大きい状態からキュッと磁力収束してロック位置へピタッと収まるモーション（MAGNET_LOCK）。</p></div></article>
+<article class="item" id="drop-drip" data-find="drop drip drop_drip smooth downward slide with vertical stretch and soft surface-tension squish. 上からスッと滑り落ち、表面張力でぷにっと弾む滴りモーション（drop_drip）。 motion drop drip slide squish sweat water 滴り スライド 雫 モーション"><div class="media"><img loading="lazy" src="clips/motion_drop_drip.webp" alt="drop drip"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="drop drip">drop drip</span><div class="right"><span class="tag">DROP_DRIP</span><button class="copy" type="button" data-copy="drop drip">コピー</button></div></div><p class="desc">上からスッと滑り落ち、表面張力でぷにっと弾む滴りモーション（DROP_DRIP）。</p></div></article>
+<article class="item" id="happy-swing" data-find="happy swing happy_swing cheerful left-right metronome hop with playful tilt and landing squash. 左右へメトロノームのように傾きながらリズミカルに跳ねる上機嫌スイング（happy_swing）。 motion happy swing hop metronome cheerful music スイング ホップ 上機嫌 モーション"><div class="media"><img loading="lazy" src="clips/motion_happy_swing.webp" alt="happy swing"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="happy swing">happy swing</span><div class="right"><span class="tag">HAPPY_SWING</span><button class="copy" type="button" data-copy="happy swing">コピー</button></div></div><p class="desc">左右へメトロノームのように傾きながらリズミカルに跳ねる上機嫌スイング（HAPPY_SWING）。</p></div></article>
+<article class="item" id="arrow-hover" data-find="arrow hover arrow_hover crisp fast pop into a tight, steady hover with instant lock-on scale kick support. 素早い出現から控えめに揺れ続け、ロック時にキック反応する照準ホバー（arrow_hover）。 motion arrow hover lock steady target ホバー 照準 ロック モーション"><div class="media"><img loading="lazy" src="clips/motion_arrow_hover.webp" alt="arrow hover"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="arrow hover">arrow hover</span><div class="right"><span class="tag">ARROW_HOVER</span><button class="copy" type="button" data-copy="arrow hover">コピー</button></div></div><p class="desc">素早い出現から控えめに揺れ続け、ロック時にキック反応する照準ホバー（ARROW_HOVER）。</p></div></article>
+<article class="item" id="guide-bounce" data-find="guide bounce guide_bounce rhythmic directional pointing bounce along the marker&#x27;s facing axis for guides and waypoints. 指し示す方向へリズミカルにトントンと促すガイド誘導バウンス（guide_bounce）。 motion guide bounce pointing waypoint arrow バウンス 誘導 ガイド モーション"><div class="media"><img loading="lazy" src="clips/motion_guide_bounce.webp" alt="guide bounce"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="guide bounce">guide bounce</span><div class="right"><span class="tag">GUIDE_BOUNCE</span><button class="copy" type="button" data-copy="guide bounce">コピー</button></div></div><p class="desc">指し示す方向へリズミカルにトントンと促すガイド誘導バウンス（GUIDE_BOUNCE）。</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-fonts" data-id="fonts" data-extra="1" hidden>
+<div class="tier-head"><h2>同梱欧文 SIL OFL フォント ＆ おすすめ日本語フォント導入ガイド</h2><span>欧文ディスプレイ9書体（約0.9MB）を標準同梱。無料の日本語 Google Fonts を fonts/ に入れるだけで自動適用されます</span></div>
+<div class="html-box">
+<div class="font-box">
+  <p style="margin-top:0;color:var(--sub)">欧文ディスプレイ9書体（商用利用・再配布OKの <b>SIL Open Font License 1.1</b>）を <code>universal_vfx_callout/fonts/</code> に標準同梱。任意のフォントを <code>custom_font</code> に指定することも可能です。</p>
+  <table>
+    <tr><th>FontStyle Enum</th><th>同梱フォント (SIL OFL)</th><th>主な用途</th></tr>
+    <tr><td><code>STANDARD</code> / <code>ITALIC_SPEED</code></td><td>Barlow Condensed Black</td><td>スピード感のある会心・汎用コンバット文字</td></tr>
+    <tr><td><code>ITALIC_SERIF</code></td><td>Crimson Text Italic</td><td>ネオン発光イタリックセリフ数値（<code>4820!</code>）</td></tr>
+    <tr><td><code>COMIC_STICKER</code></td><td>Lilita One</td><td>2重ダイカットステッカー評価（<code>AWESOME!</code>, <code>GREAT!</code>）</td></tr>
+    <tr><td><code>ROMAN_WIDE</code> / <code>ROMAN_SUBTITLE</code></td><td>Cinzel</td><td>ボス撃破バナー（<code>BOSS VANQUISHED</code>）＆ワイド副題</td></tr>
+    <tr><td><code>ARCADE_TIGHT</code> / <code>RANSOM_CUTOUT</code></td><td>Anton</td><td>密着重なりアーケード数字（<code>BREAK!! / 24850</code>）＆切り抜き弱点（<code>WEAK</code>）</td></tr>
+    <tr><td><code>CLEAN_SANS</code></td><td>Barlow Regular</td><td>洗練サンセリフのブレイク表示（<code>STAGGER</code>）</td></tr>
+    <tr><td><code>HUMANIST_BOLD</code></td><td>Philosopher Bold</td><td>属性リアクション呼称（<code>Overcharge</code>）</td></tr>
+    <tr><td><code>HIGH_CONTRAST_SERIF</code></td><td>Abril Fatface</td><td>ハイコントラスト装飾セリフ弱点（<code>Weak 385</code>）</td></tr>
+    <tr><td><code>WIDE_COMIC_BLOCK</code></td><td>Archivo Black</td><td>頭文字拡大コミックブロック評価（<code>PERFECT!</code>）</td></tr>
+  </table>
+  <p style="color:var(--sub)"><b>おすすめ日本語フォント（<code>fonts/</code> に置くだけで自動認識）：</b> 大容量の日本語フォントは配布ZIPから分離しています。以下の無料 Google Fonts（SIL OFL）を <code>universal_vfx_callout/fonts/</code> に配置するだけで自動適用されます：</p>
+  <table>
+    <tr><th>配置ファイル名</th><th>Google Fonts 書体名</th><th>自動適用されるスタイル</th></tr>
+    <tr><td><code>YujiSyuku-Regular.ttf</code></td><td>Yuji Syuku（佑字 粛）</td><td><code>FontStyle.BRUSH_CALLIGRAPHY</code>（毛筆バナー・危険警告・和風縦書き）</td></tr>
+    <tr><td><code>ShipporiMinchoB1-Bold.ttf</code></td><td>Shippori Mincho B1 Bold（しっぽり明朝）</td><td>ローマン・セリフ・アクション系の日本語フォールバック</td></tr>
+    <tr><td><code>MochiyPopOne-Regular.ttf</code></td><td>Mochiy Pop One（モッチーポップ）</td><td>ステッカー・カットアウト・コミック系の日本語フォールバック</td></tr>
+  </table>
+  <div class="prompt-box">「Google Fonts から YujiSyuku-Regular.ttf、ShipporiMinchoB1-Bold.ttf、MochiyPopOne-Regular.ttf（と各 OFL.txt）をダウンロードして res://vfx/universal_vfx_callout/fonts/ に配置して」</div>
+</div>
+</div>
+</section>
+<p class="empty" hidden>該当するVFXがありません。</p>
+<div class="pack-note"><strong>自在なカスタマイズ：</strong> アイコンは形・動き（12種）・色・着脱可能なサブエフェクト（7種）を自由に組替え可能。文字・数値は任意の文字列と <code>.ttf</code> / <code>.otf</code> フォントに対応。</div>
+<section class="offer closing">
+<div class="panels"><img loading="lazy" src="../callout/cover.webp" alt="" width="640" height="360"></div>
+<div class="offer-text"><h2>全37種を、あなたのゲームに</h2><p>自由に書き換えられる戦闘文字とバナー、ロックオン照準、クエスト記号、3Dの感情エモート。</p>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/godot-3d-combat-text-lockon-emote-vfx" target="_blank" rel="noopener">itch.ioで購入</a><a class="btn" href="https://burnt-fish.itch.io/free-godot-3d-quest-marker-vfx" target="_blank" rel="noopener">無料版（クエスト記号）</a></div></div>
+</section>
+<section class="more">
+<div class="more-head"><h2>ほかの作品</h2><a href="../ja.html">すべての作品</a></div>
+<div class="kits"><a class="kit" href="../splatter/ja.html"><img loading="lazy" src="../splatter/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX</h3><div class="facts"><b>無料</b></div></div></a><a class="kit" href="../lightning/ja.html"><img loading="lazy" src="../lightning/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>Anime 3D Lightning VFX Kit</h3><div class="facts"><span>全22種</span></div></div></a><a class="kit" href="../slash/ja.html"><img loading="lazy" src="../slash/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>Anime Slash &amp; Impact VFX Kit</h3><div class="facts"><span>全63種</span></div></div></a><a class="kit" href="../fire/ja.html"><img loading="lazy" src="../fire/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>3D Fire VFX Kit</h3><div class="facts"><span>全23種</span></div></div></a></div>
+</section>
+<footer><div><p>Godot 4.x（Forward+ / Compatibility）· 100%プロシージャルVFX · 商用利用可</p><p>同梱の AGENTS.md により、上記の短縮名からそのまま Godot 4 コードへ配線できます。</p></div><p>Burnt Fish 焼魚工房<a href="https://burnt-fish.itch.io/" target="_blank" rel="noopener">itch.io</a><a href="https://burntfish.booth.pm/" target="_blank" rel="noopener">BOOTH</a><a href="https://www.youtube.com/@Burnt_Fish_Games" target="_blank" rel="noopener">YouTube</a></p></footer>
+</main>
+<aside class="dock" hidden><div class="dock-in">
+<img src="../callout/cover.webp" alt="" width="640" height="360"><div class="dock-name"><b>3D Combat Text, Lock-On &amp; Emote VFX Kit</b><div class="facts"><span>全37種</span></div></div>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/godot-3d-combat-text-lockon-emote-vfx" target="_blank" rel="noopener">itch.ioで購入</a></div>
+</div></aside>
+<script src="../assets/catalog.js?v=95704588"></script>
 </body>
 </html>

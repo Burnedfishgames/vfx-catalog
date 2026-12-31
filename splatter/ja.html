@@ -1,55 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2D &amp; 3D Ink &amp; Gore Blood Splatter VFX — Free Godot 4 Catalog</title>
-<meta name="description" content="Interactive EN/JA catalog for Free 2D Camera-Lens &amp; 3D Surface Ink and Horror Gore Blood Splatter VFX for Godot 4. Zero Autoloads, 5 drop-in workflow helpers, and live SUMI combat pairings.">
+<title>2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX — 収録VFX一覧（Godot 4）</title>
+<meta name="description" content="Godot 4用の無料の墨しぶき・血飛沫VFX。2D画面に付くしぶきと、3Dの壁や床に付くデカール、5つの導入サポート機能。">
+<link rel="canonical" href="https://burnedfishgames.github.io/vfx-catalog/splatter/ja.html">
+<link rel="alternate" hreflang="en" href="https://burnedfishgames.github.io/vfx-catalog/splatter/">
+<link rel="alternate" hreflang="ja" href="https://burnedfishgames.github.io/vfx-catalog/splatter/ja.html">
+<link rel="alternate" hreflang="x-default" href="https://burnedfishgames.github.io/vfx-catalog/splatter/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="2D &amp; 3D Ink &amp; Gore Blood Splatter VFX for Godot 4 (Free)">
-<meta property="og:description" content="Compare 2D Camera-Lens Overlays vs 3D Corner-Wrapping Decals across Simple Calligraphy Sumi and Survival-Horror Gore Blood, plus 5 zero-spec-lock-in Godot 4 helpers.">
+<meta property="og:site_name" content="Burnt Fish 焼魚工房">
+<meta property="og:title" content="2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX — 収録VFX一覧（Godot 4）">
+<meta property="og:description" content="Godot 4用の無料の墨しぶき・血飛沫VFX。2D画面に付くしぶきと、3Dの壁や床に付くデカール、5つの導入サポート機能。">
+<meta property="og:url" content="https://burnedfishgames.github.io/vfx-catalog/splatter/ja.html">
 <meta property="og:image" content="https://burnedfishgames.github.io/vfx-catalog/splatter/og_preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="2D &amp; 3D Ink &amp; Gore Blood Splatter VFX for Godot 4 (Free)">
-<meta name="twitter:description" content="Free 2D screen &amp; 3D surface splatter VFX for Godot 4 with raycast, persistent stains, 0..1 intensity &amp; @tool editor helpers.">
-<meta name="twitter:image" content="https://burnedfishgames.github.io/vfx-catalog/splatter/og_preview.png">
+<script>(function(){var q=new URLSearchParams(location.search).get("lang");if(!q)return;try{localStorage.setItem("vfx-catalog-lang",q)}catch(e){}if(q==="en")location.replace("./?lang=en"+location.hash)})()</script>
+<link rel="stylesheet" href="../assets/catalog.css?v=95704588">
 <style>
-:root{
-  --bg:#111215; --surface:#17191e; --surface2:#1d2028; --line:#262932; --line-hi:#3a3f4d;
-  --text:#f0f2f5; --sub:#9ca3b2; --dim:#6c7382; --accent:#e5b968; --ok:#4cc38a;
-  --cyan:#48b8e6; --cyan-bg:rgba(20,90,126,0.32); --amber:#f5ac2a; --amber-bg:rgba(164,98,18,0.30);
-  --crimson:#e05260;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;-webkit-font-smoothing:antialiased}
-.page{max-width:1320px;margin:0 auto;padding:28px 24px 72px}
-
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.top h1{margin:0;font-size:21px;font-weight:700;letter-spacing:-0.2px}
-.top p{margin:5px 0 0;color:var(--sub);font-size:13px}
-.top-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}
-.top-right a{color:var(--sub);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
-.top-right a:hover{color:var(--text);border-bottom-color:var(--sub)}
-.top-right a.store{color:var(--accent);font-weight:600}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.lang button{border:0;background:transparent;color:var(--sub);padding:4px 10px;font:12px inherit;cursor:pointer}
-.lang button.on{background:#252831;color:var(--text);font-weight:600}
-
-.nav-bar{position:sticky;top:0;z-index:10;background:rgba(17,18,21,0.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
-.nav-links{display:flex;gap:20px;flex-wrap:wrap}
-.nav-links a{color:var(--sub);text-decoration:none;font-size:13.5px;padding:4px 0;border-bottom:2px solid transparent}
-.nav-links a:hover{color:var(--text);border-bottom-color:var(--accent)}
+/* Only what the ink & blood page has and no other page does. */
+:root{--cyan-bg:rgba(20,90,126,0.32);--amber-bg:rgba(164,98,18,0.30)}
 .free-pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ok);border:1px solid rgba(76,195,138,0.45);background:rgba(76,195,138,0.09);padding:3px 10px;border-radius:999px;font-weight:600}
-
-section.sec{margin-top:38px;scroll-margin-top:64px}
-.sec-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.sec-head h2{margin:0;font-size:17px;font-weight:600}
-.sec-head span{font-size:12.5px;color:var(--sub)}
-
 .split2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 @media(max-width:860px){.split2{grid-template-columns:1fr}}
-
-.card{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .card.t-2d{border-color:rgba(72,184,230,0.38)}
 .card.t-3d{border-color:rgba(245,172,42,0.38)}
 .card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--surface2)}
@@ -58,155 +33,146 @@ section.sec{margin-top:38px;scroll-margin-top:64px}
 .pill.c3d{background:var(--amber-bg);color:#ffe4a8;border:1px solid rgba(245,172,42,0.55)}
 .pill.csumi{background:rgba(224,82,96,0.20);color:#ffb3bc;border:1px solid rgba(224,82,96,0.5)}
 .mode-toggle{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.mode-toggle button{border:0;background:transparent;color:var(--sub);padding:3px 9px;font:11.5px inherit;cursor:pointer}
+.mode-toggle button{border:0;background:transparent;color:var(--sub);padding:3px 9px;font-size:11.5px;cursor:pointer}
 .mode-toggle button.on{background:#2a2f3c;color:var(--text);font-weight:600}
-
-.media{aspect-ratio:16/9;background:#090a0d;overflow:hidden}
-.media img{width:100%;height:100%;object-fit:cover;display:block}
 .card-body{padding:14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card-body h3{margin:0;font-size:15px;font-weight:600}
 .card-body p{margin:0;font-size:13px;color:var(--sub);line-height:1.5}
 .bullets{margin:4px 0 0;padding-left:18px;color:var(--sub);font-size:12.5px}
 .bullets li{margin:3px 0}
-
 .sheet-controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.sheet-btn{border:1px solid var(--line);background:var(--surface);color:var(--sub);padding:6px 13px;border-radius:5px;font:12.5px inherit;cursor:pointer}
+.sheet-btn{border:1px solid var(--line);background:var(--surface);color:var(--sub);padding:6px 13px;border-radius:5px;font-size:12.5px;cursor:pointer}
 .sheet-btn:hover{border-color:var(--line-hi);color:var(--text)}
 .sheet-btn.on{background:#262b38;border-color:var(--accent);color:var(--text);font-weight:600}
-.sheet-wrap{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.sheet-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px}
 .sheet-wrap img{width:100%;border-radius:4px;display:block}
 .pat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:14px}
 .pat-chip{background:var(--surface2);border:1px solid var(--line);border-radius:6px;padding:9px 11px;display:flex;flex-direction:column;gap:4px}
 .pat-chip-top{display:flex;justify-content:space-between;align-items:center;gap:6px}
 .pat-code{font:600 12.5px ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--accent)}
 .pat-chip span{font-size:12px;color:var(--sub)}
-
-.helpers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:16px}
-@media(max-width:440px){.helpers-grid{grid-template-columns:1fr}}
-.helper{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.helpers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:16px}
+.helpers-grid>*,.split2>*{min-width:0}
+.helper{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:10px}
 .helper:hover{border-color:var(--line-hi)}
 .helper-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .helper-num{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:0.06em;text-transform:uppercase}
 .helper h3{margin:2px 0 0;font-size:14.5px;font-weight:600}
 .helper p{margin:0;font-size:12.5px;color:var(--sub);line-height:1.5}
 pre.code{margin:0;background:#0c0e13;border:1px solid #222633;border-radius:6px;padding:10px 12px;overflow-x:auto;font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;color:#dbe4f3}
-.copy-btn{border:1px solid var(--line-hi);background:var(--surface2);color:var(--text);padding:4px 10px;border-radius:4px;font:11.5px inherit;cursor:pointer;flex-shrink:0}
-.copy-btn:hover{border-color:var(--accent);color:var(--accent)}
-.copy-btn.done{border-color:var(--ok);color:var(--ok)}
-
-.disclosure{margin-top:34px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;font-size:12.5px;color:var(--sub);line-height:1.55}
+.disclosure{margin-top:34px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);font-size:12.5px;color:var(--sub);line-height:1.55}
 .disclosure strong{color:var(--text)}
-footer{margin-top:42px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-footer a{color:var(--sub);text-decoration:none}
-footer a:hover{color:var(--text)}
 </style>
 </head>
-<body>
-<div class="page">
-  <header class="top">
-    <div>
-      <h1 id="u-title">2D &amp; 3D Ink &amp; Gore Blood Splatter VFX</h1>
-      <p id="u-sub">Free Godot 4 companion pack — 2D camera-lens overlays &amp; 3D corner-wrapping decals with zero architecture lock-in.</p>
-    </div>
-    <div class="top-right">
-      <a href="../" id="u-home">← All Catalogs</a>
-      <a href="../slash/" id="u-slash">Anime Slash &amp; Impact Kit (63 VFX)</a>
-      <a class="store" href="https://burnt-fish.itch.io/godot-ink-blood-splatter-vfx" target="_blank" rel="noopener" id="u-itch">Free Download (itch.io) →</a>
-      <div class="lang">
-        <button id="b-en" onclick="setLang('en')">EN</button>
-        <button id="b-ja" onclick="setLang('ja')">JA</button>
+<body data-copied="完了">
+<header class="site"><div class="site-in">
+<a class="brand" href="../ja.html"><svg viewBox="0 -18 78 36" aria-hidden="true"><path fill-rule="evenodd" d="M0-16 23-.6 51-18 78 0 51 18 23 .6 0 16ZM55-2a4 4 0 1 0 8 0 4 4 0 1 0-8 0Z"/></svg>Burnt Fish 焼魚工房 <span>VFXカタログ</span></a>
+<nav class="packs"><a href="../lightning/ja.html">雷</a><a href="../slash/ja.html">斬撃</a><a href="../fire/ja.html">炎</a><a href="../callout/ja.html">文字・エモート</a><a href="../splatter/ja.html" aria-current="page">墨・血しぶき</a></nav>
+<div class="lang"><a href="./" data-lang="en" lang="en">EN</a><a href="ja.html" data-lang="ja" lang="ja" aria-current="true">JA</a></div>
+</div></header>
+<main class="page" style="--ratio:16/9">
+<section class="offer hero">
+<div class="offer-text"><h1>2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX</h1><p>Godot 4 向け無料コンパニオンパック — Autoload強制なし・HP仕様や物理レイヤーを決めつけない設計。コードやIDは1クリックでコピーできます。</p>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/godot-ink-blood-splatter-vfx" target="_blank" rel="noopener">itch.ioで無料ダウンロード</a></div><p class="terms">商用利用できます</p></div>
+<a class="panels" href="https://burnt-fish.itch.io/godot-ink-blood-splatter-vfx" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="clips/banner_gore.webp" alt=""><img src="clips/combo1_dojo.webp" alt=""></a>
+</section>
+<nav class="controls">
+  <div class="tabs" id="nav-links"></div>
+  <span class="free-pill" id="u-free">FREE · Commercial OK · Under 1 MB</span>
+</nav>
+
+<!-- SECTION 1: 2D vs 3D Clear Comparison -->
+<section class="tier" id="types">
+  <div class="tier-head">
+    <h2 id="h-types"></h2>
+    <span id="s-types"></span>
+  </div>
+  <div class="split2">
+    <article class="card t-2d">
+      <div class="card-head">
+        <span class="pill c2d" id="p-2d">2D SCREEN OVERLAY</span>
+        <div class="mode-toggle">
+          <button id="m2d-gore" class="on" onclick="set2DMode('gore')">Horror Gore</button>
+          <button id="m2d-sumi" onclick="set2DMode('sumi')">Simple Sumi</button>
+        </div>
       </div>
-    </div>
-  </header>
+      <div class="media"><img id="img-2d" src="clips/screen_gore.webp" alt="2D Camera-Lens Screen Overlay Splatter"></div>
+      <div class="card-body">
+        <h3 id="t-2d"></h3>
+        <p id="d-2d"></p>
+        <ul class="bullets" id="b-2d"></ul>
+      </div>
+    </article>
 
-  <nav class="nav-bar">
-    <div class="nav-links" id="nav-links"></div>
-    <span class="free-pill" id="u-free">FREE · Commercial OK · Under 1 MB</span>
-  </nav>
-
-  <!-- SECTION 1: 2D vs 3D Clear Comparison -->
-  <section class="sec" id="types">
-    <div class="sec-head">
-      <h2 id="h-types"></h2>
-      <span id="s-types"></span>
-    </div>
-    <div class="split2">
-      <article class="card t-2d">
-        <div class="card-head">
-          <span class="pill c2d" id="p-2d">2D SCREEN OVERLAY</span>
-          <div class="mode-toggle">
-            <button id="m2d-gore" class="on" onclick="set2DMode('gore')">Horror Gore</button>
-            <button id="m2d-sumi" onclick="set2DMode('sumi')">Simple Sumi</button>
-          </div>
+    <article class="card t-3d">
+      <div class="card-head">
+        <span class="pill c3d" id="p-3d">3D OBJECT DECAL</span>
+        <div class="mode-toggle">
+          <button id="m3d-gore" class="on" onclick="set3DMode('gore')">Horror Gore</button>
+          <button id="m3d-sumi" onclick="set3DMode('sumi')">Simple Sumi</button>
         </div>
-        <div class="media"><img id="img-2d" src="clips/screen_gore.webp" alt="2D Camera-Lens Screen Overlay Splatter"></div>
-        <div class="card-body">
-          <h3 id="t-2d"></h3>
-          <p id="d-2d"></p>
-          <ul class="bullets" id="b-2d"></ul>
-        </div>
-      </article>
+      </div>
+      <div class="media"><img id="img-3d" src="clips/surface_gore.webp" alt="3D World Object Surface Decal Splatter"></div>
+      <div class="card-body">
+        <h3 id="t-3d"></h3>
+        <p id="d-3d"></p>
+        <ul class="bullets" id="b-3d"></ul>
+      </div>
+    </article>
+  </div>
+</section>
 
-      <article class="card t-3d">
-        <div class="card-head">
-          <span class="pill c3d" id="p-3d">3D OBJECT DECAL</span>
-          <div class="mode-toggle">
-            <button id="m3d-gore" class="on" onclick="set3DMode('gore')">Horror Gore</button>
-            <button id="m3d-sumi" onclick="set3DMode('sumi')">Simple Sumi</button>
-          </div>
-        </div>
-        <div class="media"><img id="img-3d" src="clips/surface_gore.webp" alt="3D World Object Surface Decal Splatter"></div>
-        <div class="card-body">
-          <h3 id="t-3d"></h3>
-          <p id="d-3d"></p>
-          <ul class="bullets" id="b-3d"></ul>
-        </div>
-      </article>
-    </div>
-  </section>
+<!-- SECTION 2: 8 Patterns x 2 Texture Modes -->
+<section class="tier" id="patterns">
+  <div class="tier-head">
+    <h2 id="h-pat"></h2>
+    <span id="s-pat"></span>
+  </div>
+  <div class="sheet-controls" id="sheet-btns"></div>
+  <div class="sheet-wrap">
+    <img id="sheet-img" src="clips/sheet_simple_sumi.webp" alt="8 Splatter Patterns Sheet">
+  </div>
+  <div class="pat-grid" id="pat-grid"></div>
+</section>
 
-  <!-- SECTION 2: 8 Patterns x 2 Texture Modes -->
-  <section class="sec" id="patterns">
-    <div class="sec-head">
-      <h2 id="h-pat"></h2>
-      <span id="s-pat"></span>
-    </div>
-    <div class="sheet-controls" id="sheet-btns"></div>
-    <div class="sheet-wrap">
-      <img id="sheet-img" src="clips/sheet_simple_sumi.webp" alt="8 Splatter Patterns Sheet">
-    </div>
-    <div class="pat-grid" id="pat-grid"></div>
-  </section>
+<!-- SECTION 3: 5 Zero-Spec-Lock-In Workflow Helpers -->
+<section class="tier" id="helpers">
+  <div class="tier-head">
+    <h2 id="h-help"></h2>
+    <span id="s-help"></span>
+  </div>
+  <div class="helpers-grid" id="helpers-grid"></div>
+</section>
 
-  <!-- SECTION 3: 5 Zero-Spec-Lock-In Workflow Helpers -->
-  <section class="sec" id="helpers">
-    <div class="sec-head">
-      <h2 id="h-help"></h2>
-      <span id="s-help"></span>
-    </div>
-    <div class="helpers-grid" id="helpers-grid"></div>
-  </section>
+<!-- SECTION 4: Real-Game Pairing with Flagship SUMI Combat VFX -->
+<section class="tier" id="combos">
+  <div class="tier-head">
+    <h2 id="h-combo"></h2>
+    <span id="s-combo"></span>
+  </div>
+  <div class="split2" id="combos-grid"></div>
+</section>
 
-  <!-- SECTION 4: Real-Game Pairing with Flagship SUMI Combat VFX -->
-  <section class="sec" id="combos">
-    <div class="sec-head">
-      <h2 id="h-combo"></h2>
-      <span id="s-combo"></span>
-    </div>
-    <div class="split2" id="combos-grid"></div>
-  </section>
-
-  <div class="disclosure" id="u-disc"></div>
-
-  <footer>
-    <span>Burnt Fish 焼魚工房 — Godot 4 VFX Catalog</span>
-    <span id="u-foot"></span>
-  </footer>
-</div>
-
+<div class="disclosure" id="u-disc"></div>
+<section class="offer closing">
+<div class="panels"><img loading="lazy" src="../splatter/cover.webp" alt="" width="640" height="360"></div>
+<div class="offer-text"><h2>2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX</h2><p>画面に付くしぶきと、壁の角にも回り込む3Dデカール。シンプルな墨と、ホラー調の血の2種類の質感。</p>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/godot-ink-blood-splatter-vfx" target="_blank" rel="noopener">itch.ioで無料ダウンロード</a></div></div>
+</section>
+<section class="more">
+<div class="more-head"><h2>ほかの作品</h2><a href="../ja.html">すべての作品</a></div>
+<div class="kits"><a class="kit" href="../lightning/ja.html"><img loading="lazy" src="../lightning/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>Anime 3D Lightning VFX Kit</h3><div class="facts"><span>全22種</span></div></div></a><a class="kit" href="../slash/ja.html"><img loading="lazy" src="../slash/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>Anime Slash &amp; Impact VFX Kit</h3><div class="facts"><span>全63種</span></div></div></a><a class="kit" href="../fire/ja.html"><img loading="lazy" src="../fire/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>3D Fire VFX Kit</h3><div class="facts"><span>全23種</span></div></div></a><a class="kit" href="../callout/ja.html"><img loading="lazy" src="../callout/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>3D Combat Text, Lock-On &amp; Emote VFX Kit</h3><div class="facts"><span>全37種</span></div></div></a></div>
+</section>
+<footer><div><p>Godot 4.x 対応（2D・3Dともに Forward+ / Mobile / Compatibility 対応） · AGENTS.md 同梱</p></div><p>Burnt Fish 焼魚工房<a href="https://burnt-fish.itch.io/" target="_blank" rel="noopener">itch.io</a><a href="https://burntfish.booth.pm/" target="_blank" rel="noopener">BOOTH</a><a href="https://www.youtube.com/@Burnt_Fish_Games" target="_blank" rel="noopener">YouTube</a></p></footer>
+</main>
+<aside class="dock" hidden><div class="dock-in">
+<img src="../splatter/cover.webp" alt="" width="640" height="360"><div class="dock-name"><b>2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX</b><div class="facts"><b>無料</b></div></div>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/godot-ink-blood-splatter-vfx" target="_blank" rel="noopener">itch.ioで無料ダウンロード</a></div>
+</div></aside>
+<script src="../assets/catalog.js?v=95704588"></script>
 <script>
-const params = new URLSearchParams(location.search);
-let lang = params.get("lang") || (/ja\.html$/i.test(location.pathname) ? "ja" : "en");
+// The comparison, patterns, helpers and pairings of the ink & blood page.
+const lang = document.documentElement.lang;
 let mode2d = "gore";
 let mode3d = "gore";
 let sheetKey = "simple_sumi";
@@ -232,12 +198,6 @@ const PATTERNS = [
 
 const TEXT = {
   en: {
-    title: "2D & 3D Ink & Gore Blood Splatter VFX",
-    sub: "Free Godot 4 companion pack — 2D camera-lens overlays & 3D corner-wrapping decals with zero architecture lock-in.",
-    home: "← All Catalogs",
-    slash: "Anime Slash & Impact Kit (63 VFX)",
-    slashHref: "../slash/",
-    itch: "Free Download (itch.io) →",
     free: "FREE · Commercial OK · Under 1 MB",
     nav: [
       ["#types", "2D vs 3D Types"],
@@ -318,17 +278,9 @@ const TEXT = {
       },
     ],
     copy: "Copy",
-    copied: "Copied!",
     disc: "<strong>License &amp; AI Disclosure:</strong> Free for unlimited commercial and personal games or videos, no attribution required (asset redistribution prohibited). Code and shaders were written with AI coding assistance and tuned by a human; the three packed splatter texture sheets (&lt; 1 MB total) were extracted from AI-generated reference images. Separated from our 100%-procedural flagship Slash &amp; Impact kit for full transparency.",
-    foot: "Godot 4.x · Forward+, Mobile &amp; Compatibility (2D &amp; 3D) · Includes AGENTS.md"
   },
   ja: {
-    title: "2D画面＆3D付着 墨しぶき・ゴア血飛沫 VFX",
-    sub: "Godot 4 向け無料コンパニオンパック — Autoload強制なし・HP仕様や物理レイヤーを決めつけない設計。コードやIDは1クリックでコピーできます。",
-    home: "← カタログ一覧",
-    slash: "斬撃・ヒットVFX本編（全63種）",
-    slashHref: "../slash/ja.html",
-    itch: "無料ダウンロード (itch.io) →",
     free: "無料配布・商用利用OK・合計1MB未満",
     nav: [
       ["#types", "2D画面 vs 3D物体"],
@@ -409,33 +361,12 @@ const TEXT = {
       },
     ],
     copy: "コピー",
-    copied: "コピー済",
     disc: "<strong>利用条件・AI開示：</strong>商用・非商用のゲームや映像作品に無料・クレジット任意で利用可（素材自体の再配布・再販売は禁止）。コード・シェーダーはAIコーディング補助を併用して人間が調整し、飛沫の濃度マスクテクスチャ3枚（合計1MB未満）はAI生成リファレンス画像から抽出・パッキングしています。100%プロシージャル製の本編斬撃パックとはページ・配布ZIPを分離して明示しています。",
-    foot: "Godot 4.x 対応（2D・3Dともに Forward+ / Mobile / Compatibility 対応） · AGENTS.md 同梱"
   }
 };
 
 function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
-function copyText(txt, btn){
-  const orig = btn.textContent;
-  const done = () => {
-    btn.textContent = TEXT[lang].copied;
-    btn.classList.add("done");
-    setTimeout(() => { btn.textContent = orig; btn.classList.remove("done"); }, 1200);
-  };
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(txt).then(done).catch(() => fallbackCopy(txt, done));
-  } else {
-    fallbackCopy(txt, done);
-  }
-}
-function fallbackCopy(txt, cb){
-  const ta = document.createElement("textarea");
-  ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
-  document.body.appendChild(ta); ta.select();
-  try { document.execCommand("copy"); } catch(e) {}
-  document.body.removeChild(ta); cb();
-}
+const copyText = window.catalogCopy;
 
 function set2DMode(m){
   mode2d = m;
@@ -461,18 +392,8 @@ function renderSheetBtns(){
   ).join("");
 }
 
-function setLang(l){
-  lang = l;
-  document.documentElement.lang = l;
-  document.getElementById("b-en").classList.toggle("on", l === "en");
-  document.getElementById("b-ja").classList.toggle("on", l === "ja");
+function render(l){
   const t = TEXT[l];
-  document.getElementById("u-title").textContent = t.title;
-  document.getElementById("u-sub").textContent = t.sub;
-  document.getElementById("u-home").textContent = t.home;
-  document.getElementById("u-slash").textContent = t.slash;
-  document.getElementById("u-slash").href = t.slashHref;
-  document.getElementById("u-itch").textContent = t.itch;
   document.getElementById("u-free").textContent = t.free;
   document.getElementById("nav-links").innerHTML = t.nav.map(([href, label]) => `<a href="${href}">${label}</a>`).join("");
 
@@ -494,7 +415,7 @@ function setLang(l){
     <div class="pat-chip">
       <div class="pat-chip-top">
         <span class="pat-code">${esc(p.id)}</span>
-        <button class="copy-btn" onclick="copyText('${p.id.split('  ')[0]}', this)">${t.copy}</button>
+        <button class="copy" onclick="copyText('${p.id.split('  ')[0]}', this)">${t.copy}</button>
       </div>
       <span>${esc(l === 'ja' ? p.ja : p.en)}</span>
     </div>`).join("");
@@ -508,7 +429,7 @@ function setLang(l){
           <div class="helper-num">${esc(h.num)}</div>
           <h3>${esc(h.title)}</h3>
         </div>
-        <button class="copy-btn" data-hidx="${i}" onclick="copyHelper(${i}, this)">${t.copy}</button>
+        <button class="copy" data-hidx="${i}" onclick="copyHelper(${i}, this)">${t.copy}</button>
       </div>
       <p>${esc(h.desc)}</p>
       <pre class="code">${esc(h.code)}</pre>
@@ -520,7 +441,7 @@ function setLang(l){
     <article class="card">
       <div class="card-head">
         <span class="pill csumi">${esc(c.badge)}</span>
-        <button class="copy-btn" onclick="copyCombo(${i}, this)">${t.copy}</button>
+        <button class="copy" onclick="copyCombo(${i}, this)">${t.copy}</button>
       </div>
       <div class="media"><img src="clips/${c.clip}" alt="${esc(c.title)}"></div>
       <div class="card-body">
@@ -531,13 +452,12 @@ function setLang(l){
     </article>`).join("");
 
   document.getElementById("u-disc").innerHTML = t.disc;
-  document.getElementById("u-foot").innerHTML = t.foot;
 }
 
 function copyHelper(i, btn){ copyText(TEXT[lang].helpers[i].code, btn); }
 function copyCombo(i, btn){ copyText(TEXT[lang].combos[i].code, btn); }
 
-setLang(lang);
+render(lang);
 </script>
 </body>
 </html>

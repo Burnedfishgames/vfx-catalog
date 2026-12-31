@@ -3,246 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Anime 3D Lightning VFX Kit for Godot 4 — Visual Catalog</title>
-<meta name="description" content="22 anime-style 3D lightning and electric VFX for Godot 4: lightning strike, chain lightning, lightning ball, beam, sword, punch, electric shock, barrier, thunderstorm, nova, cannon, magic circle and more. Interactive catalog in English and Japanese.">
+<title>Anime 3D Lightning VFX Kit — Visual Catalog (Godot 4)</title>
+<meta name="description" content="22 anime-style 3D lightning and electric VFX for Godot 4: lightning strike, chain lightning, lightning ball, beam, sword, punch, electric shock, barrier, thunderstorm, nova, cannon, magic circle and more.">
+<link rel="canonical" href="https://burnedfishgames.github.io/vfx-catalog/lightning/">
+<link rel="alternate" hreflang="en" href="https://burnedfishgames.github.io/vfx-catalog/lightning/">
+<link rel="alternate" hreflang="ja" href="https://burnedfishgames.github.io/vfx-catalog/lightning/ja.html">
+<link rel="alternate" hreflang="x-default" href="https://burnedfishgames.github.io/vfx-catalog/lightning/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Anime 3D Lightning VFX Kit for Godot 4 — 22 VFX">
-<meta property="og:description" content="Strike, chain, ball, beam, sword, punch, shock and barrier, 3 combined skills and 11 single parts. Click a short name to copy it for your AI coding assistant.">
+<meta property="og:site_name" content="Burnt Fish 焼魚工房">
+<meta property="og:title" content="Anime 3D Lightning VFX Kit — Visual Catalog (Godot 4)">
+<meta property="og:description" content="22 anime-style 3D lightning and electric VFX for Godot 4: lightning strike, chain lightning, lightning ball, beam, sword, punch, electric shock, barrier, thunderstorm, nova, cannon, magic circle and more.">
+<meta property="og:url" content="https://burnedfishgames.github.io/vfx-catalog/lightning/">
 <meta property="og:image" content="https://burnedfishgames.github.io/vfx-catalog/lightning/og_preview.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Anime 3D Lightning VFX Kit for Godot 4 — 22 VFX">
-<meta name="twitter:description" content="Browse all 22 lightning and electric VFX for Godot 4 and copy their short names.">
-<meta name="twitter:image" content="https://burnedfishgames.github.io/vfx-catalog/lightning/og_preview.png">
-<style>
-:root{
-  --bg:#111215; --surface:#17191e; --line:#262932; --line-hi:#3a3f4d;
-  --text:#f0f2f5; --sub:#9096a4; --dim:#646a78; --accent:#f5ac2a; --ok:#4cc38a;
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Yu Gothic UI","Meiryo",sans-serif;-webkit-font-smoothing:antialiased}
-.page{max-width:1380px;margin:0 auto;padding:28px 24px 72px}
-
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.top h1{margin:0;font-size:20px;font-weight:600;letter-spacing:-0.2px}
-.top p{margin:4px 0 0;color:var(--sub);font-size:13px}
-.top-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px}
-.top-right a{color:var(--sub);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:1px}
-.top-right a:hover{color:var(--text);border-bottom-color:var(--sub)}
-.top-right a.store{color:var(--accent)}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.lang button{border:0;background:transparent;color:var(--sub);padding:4px 10px;font:12px inherit;cursor:pointer}
-.lang button.on{background:#252831;color:var(--text);font-weight:600}
-
-.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
-@media(max-width:860px){.notes{grid-template-columns:1fr}}
-.note{display:flex;gap:12px;align-items:center}
-.note img{width:112px;height:84px;object-fit:cover;background:#0a0b0d;border:1px solid var(--line);flex-shrink:0}
-.note h3{margin:0 0 3px;font-size:13px;font-weight:600;color:var(--text)}
-.note p{margin:0;font-size:12.5px;color:var(--sub);line-height:1.4}
-
-.controls{position:sticky;top:0;z-index:10;background:rgba(17,18,21,0.95);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.nav-tabs{display:flex;gap:18px;flex-wrap:wrap}
-.nav-tab{border:0;background:none;color:var(--sub);padding:6px 0;font:13.5px inherit;cursor:pointer;border-bottom:2px solid transparent}
-.nav-tab:hover{color:var(--text)}
-.nav-tab.on{color:var(--text);font-weight:600;border-bottom-color:var(--accent)}
-
-.filters{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.search{width:240px;padding:6px 10px;background:var(--surface);border:1px solid var(--line);border-radius:4px;color:var(--text);font:13px inherit;outline:none}
-.search:focus{border-color:var(--line-hi)}
-
-.tier{margin-top:34px}
-.tier-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.tier-head h2{margin:0;font-size:16px;font-weight:600;letter-spacing:-0.1px}
-.tier-head span{font-size:12.5px;color:var(--sub)}
-
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
-.item{background:var(--surface);border:1px solid var(--line);display:flex;flex-direction:column}
-.item:hover{border-color:var(--line-hi)}
-.media{aspect-ratio:4/3;background:#0a0b0e;overflow:hidden}
-.media img{width:100%;height:100%;object-fit:cover;display:block}
-.meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:5px}
-.meta-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.name{font:600 14px/1.2 ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;color:var(--text);cursor:pointer}
-.name:hover{color:var(--accent)}
-.right-meta{display:flex;align-items:center;gap:8px}
-.tag{font-size:11px;color:var(--dim);letter-spacing:0.03em}
-.copy{border:1px solid var(--line);background:transparent;color:var(--sub);padding:2px 8px;border-radius:3px;font:11.5px inherit;cursor:pointer}
-.copy:hover{border-color:var(--line-hi);color:var(--text)}
-.copy.done{border-color:var(--ok);color:var(--ok)}
-.desc{margin:0;font-size:12.5px;color:var(--sub);line-height:1.42}
-
-.color-card{background:var(--surface);border:1px solid var(--line);padding:14px}
-.color-card img{width:100%;display:block;margin:0 auto;border:1px solid var(--line)}
-
-.colors-note{margin-top:28px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;color:var(--sub)}
-.colors-note code{color:var(--text);font-family:ui-monospace,Consolas,monospace}
-.empty{padding:48px 0;text-align:center;color:var(--sub);display:none}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-</style>
+<script>(function(){var q=new URLSearchParams(location.search).get("lang"),s=null;try{if(q)localStorage.setItem("vfx-catalog-lang",q);s=localStorage.getItem("vfx-catalog-lang")}catch(e){}if((q||s||navigator.language||"").toLowerCase().indexOf("ja")===0)location.replace("ja.html"+location.search+location.hash)})()</script>
+<link rel="stylesheet" href="../assets/catalog.css?v=95704588">
 </head>
-<body>
-<div class="page">
-  <header class="top">
-    <div>
-      <h1 id="u-title">Anime 3D Lightning VFX Kit — Catalog</h1>
-      <p id="u-sub">22 lightning and electric VFX for Godot 4 · Click a short name to copy it for your AI coding assistant</p>
-    </div>
-    <div class="top-right">
-      <a href="../slash/" id="u-slash">Slash Kit Catalog</a>
-      <a href="../fire/" id="u-fire">Fire Kit Catalog</a>
-      <a class="store" href="https://burnt-fish.itch.io/anime-3d-lightning-vfx-kit" target="_blank" rel="noopener" id="u-full">Get the Lightning VFX Kit on itch.io →</a>
-      <div class="lang">
-        <button id="b-en" onclick="setLang('en')">EN</button>
-        <button id="b-ja" onclick="setLang('ja')">JA</button>
-      </div>
-    </div>
-  </header>
-
-  <section class="notes" id="showcase-root"></section>
-
-  <div class="controls">
-    <nav class="nav-tabs" id="tabs-root"></nav>
-    <div class="filters">
-      <input class="search" type="search" id="q-in" oninput="render()" placeholder="Filter...">
-    </div>
-  </div>
-
-  <div id="root"><section class="tier"><div class="tier-head"><h2>1. Basic VFX</h2><span>Attacks, weapon, damage and defense</span></div><div class="grid"><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_strike.webp" alt="lightning strike"></div><div class="meta"><div class="meta-top"><span class="name">lightning strike</span><span class="tag">LightningStrike</span></div><p class="desc">A thick bolt from the sky with an impact blast and lingering static.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/chain_lightning.webp" alt="chain lightning"></div><div class="meta"><div class="meta-top"><span class="name">chain lightning</span><span class="tag">ChainLightning</span></div><p class="desc">Jumps from target to target, fixed or moving. It can be drawn with any of the four arcs below.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_ball.webp" alt="lightning ball"></div><div class="meta"><div class="meta-top"><span class="name">lightning ball</span><span class="tag">LightningBall</span></div><p class="desc">Gathers in the hand, flies, and bursts into a sphere of lightning where it hits.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_beam.webp" alt="lightning beam"></div><div class="meta"><div class="meta-top"><span class="name">lightning beam</span><span class="tag">LightningBeam</span></div><p class="desc">A beam that fires at once, with arcs climbing around its core.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_sword.webp" alt="lightning sword"></div><div class="meta"><div class="meta-top"><span class="name">lightning sword</span><span class="tag">LightningSword</span></div><p class="desc">Current that stays on a blade while it moves. Works on any weapon.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_punch.webp" alt="lightning punch"></div><div class="meta"><div class="meta-top"><span class="name">lightning punch</span><span class="tag">LightningPunch</span></div><p class="desc">Sharp lines of lightning driven through the target, the way the blow was struck.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/electric_shock.webp" alt="electric shock"></div><div class="meta"><div class="meta-top"><span class="name">electric shock</span><span class="tag">ElectricShock</span></div><p class="desc">Current crawling over a character that was hit. No bone names needed.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_barrier.webp" alt="lightning barrier"></div><div class="meta"><div class="meta-top"><span class="name">lightning barrier</span><span class="tag">LightningBarrier</span></div><p class="desc">A shell of current. It ripples when struck, and cracks and bursts when it gives way.</p></div></article></div></section><section class="tier"><div class="tier-head"><h2>2. Combined Skills</h2><span>Large effects built from the other VFX, one call each</span></div><div class="grid"><article class="item"><div class="media"><img loading="lazy" src="clips/x1/thunderstorm.webp" alt="thunderstorm"></div><div class="meta"><div class="meta-top"><span class="name">thunderstorm</span><span class="tag">Thunderstorm</span></div><p class="desc">A magic circle opens, bolts rain all over it, and a ring of strikes ends it.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_nova.webp" alt="lightning nova"></div><div class="meta"><div class="meta-top"><span class="name">lightning nova</span><span class="tag">LightningNova</span></div><p class="desc">Discharges in every direction from one point. You set how long it lasts.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_cannon.webp" alt="lightning cannon"></div><div class="meta"><div class="meta-top"><span class="name">lightning cannon</span><span class="tag">LightningCannon</span></div><p class="desc">A magic circle stands up at the muzzle, charges, and fires a heavy beam.</p></div></article></div></section><section class="tier"><div class="tier-head"><h2>3. Single Parts</h2><span>For small moments, and for building skills of your own</span></div><div class="grid"><article class="item"><div class="media"><img loading="lazy" src="clips/x1/static_field.webp" alt="static field"></div><div class="meta"><div class="meta-top"><span class="name">static field</span><span class="tag">StaticField</span></div><p class="desc">Small discharges crackling in the air until you stop them. For traps, machines and charged rooms.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/surface_arc.webp" alt="surface arc"></div><div class="meta"><div class="meta-top"><span class="name">surface arc</span><span class="tag">SurfaceArc</span></div><p class="desc">A discharge spreading over a floor or a wall, with flying sparks.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/scorch_mark.webp" alt="scorch mark"></div><div class="meta"><div class="meta-top"><span class="name">scorch mark</span><span class="tag">ScorchMark</span></div><p class="desc">A burst that leaves a glowing, smoking burn on the ground.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/impact_burst.webp" alt="impact burst"></div><div class="meta"><div class="meta-top"><span class="name">impact burst</span><span class="tag">ImpactBurst</span></div><p class="desc">Blades of light thrown out from a point of impact, on a surface or in mid-air.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/lightning_bolt.webp" alt="lightning bolt"></div><div class="meta"><div class="meta-top"><span class="name">lightning bolt</span><span class="tag">LightningBolt</span></div><p class="desc">One branching bolt that leaps out from a point. A number picks another shape.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/edge_arc.webp" alt="edge arc"></div><div class="meta"><div class="meta-top"><span class="name">edge arc</span><span class="tag">EdgeArc</span></div><p class="desc">Joins two points with sharp bends and many thin branches. One flash, or until you stop it.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/wild_arc.webp" alt="wild arc"></div><div class="meta"><div class="meta-top"><span class="name">wild arc</span><span class="tag">WildArc</span></div><p class="desc">Joins two points with one thin line that swells here and there. For tethers and light links.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/fork_arc.webp" alt="fork arc"></div><div class="meta"><div class="meta-top"><span class="name">fork arc</span><span class="tag">ForkArc</span></div><p class="desc">Joins two points with a thick trunk and short branches. For heavy discharges.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/crossing_arc.webp" alt="crossing arc"></div><div class="meta"><div class="meta-top"><span class="name">crossing arc</span><span class="tag">CrossingArc</span></div><p class="desc">Joins two points with thick lines winding around each other. For electric fences and machines.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/jagged_strike.webp" alt="jagged strike"></div><div class="meta"><div class="meta-top"><span class="name">jagged strike</span><span class="tag">JaggedStrike</span></div><p class="desc">A bent, branching bolt from the sky, thinner than lightning strike. Good for storms.</p></div></article><article class="item"><div class="media"><img loading="lazy" src="clips/x1/magic_circle.webp" alt="magic circle"></div><div class="meta"><div class="meta-top"><span class="name">magic circle</span><span class="tag">MagicCircle</span></div><p class="desc">Running lightning draws the circle ring by ring; it stands, then fades.</p></div></article></div></section></div>
-  <div class="empty" id="empty">No matching effects.</div>
-
-  <div class="colors-note" id="u-colors"></div>
-
-  <footer>
-    <span id="u-f1"></span>
-    <span id="u-f2"></span>
-  </footer>
+<body data-copied="Copied">
+<header class="site"><div class="site-in">
+<a class="brand" href="../"><svg viewBox="0 -18 78 36" aria-hidden="true"><path fill-rule="evenodd" d="M0-16 23-.6 51-18 78 0 51 18 23 .6 0 16ZM55-2a4 4 0 1 0 8 0 4 4 0 1 0-8 0Z"/></svg>Burnt Fish 焼魚工房 <span>VFX Catalog</span></a>
+<nav class="packs"><a href="../lightning/" aria-current="page">Lightning</a><a href="../slash/">Slash</a><a href="../fire/">Fire</a><a href="../callout/">Combat Text &amp; Emotes</a><a href="../splatter/">Ink &amp; Blood</a></nav>
+<div class="lang"><a href="./" data-lang="en" lang="en" aria-current="true">EN</a><a href="ja.html" data-lang="ja" lang="ja">JA</a></div>
+</div></header>
+<main class="page" style="--ratio:4/3">
+<section class="offer hero">
+<div class="offer-text"><h1>Anime 3D Lightning VFX Kit</h1><p>22 lightning and electric VFX for Godot 4</p>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/anime-3d-lightning-vfx-kit" target="_blank" rel="noopener">Get it on itch.io</a></div><p class="terms">Commercial use allowed</p></div>
+<a class="panels" href="https://burnt-fish.itch.io/anime-3d-lightning-vfx-kit" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="clips/x1/lightning_cannon.webp" alt=""><img src="clips/x1/thunderstorm.webp" alt=""><img src="clips/x1/lightning_barrier.webp" alt=""></a>
+</section>
+<section class="notes" style="--cols:3"><div class="note"><img src="clips/x1/drawing.webp" alt=""><div><h3>Lightning Drawn the Anime Way</h3><p>Not realistic lightning. Thick trunks against thin branches, sharp bends, a white core with a blue edge. It strikes in an instant and leaves cleanly.</p></div></div>
+<div class="note"><img src="clips/x1/lightning_barrier.webp" alt=""><div><h3>Reacts to Your Game</h3><p>The barrier ripples from the side it is struck, then cracks and shatters. Signals mark the moment to deal damage.</p></div></div>
+<div class="note"><img src="clips/x1/magic_circle.webp" alt=""><div><h3>11 Single Parts to Build With</h3><p>Magic circle, bolts, static, sparks and scorch marks for traps, machines and skills of your own.</p></div></div>
+</section>
+<p class="hint">Click a short name to copy it for your AI coding assistant</p>
+<div class="controls" data-filter><nav class="tabs"><button type="button" data-tab="all" aria-pressed="true">All (22)</button><button type="button" data-tab="basic" aria-pressed="false">1. Basic VFX (8)</button><button type="button" data-tab="skills" aria-pressed="false">2. Combined Skills (3)</button><button type="button" data-tab="parts" aria-pressed="false">3. Single Parts (11)</button><button type="button" data-tab="colors" aria-pressed="false">Colors</button></nav><div class="filters"><input class="search" type="search" placeholder="Filter (strike, shield, laser, trap...)" aria-label="Filter effects"></div></div>
+<section class="tier" id="section-basic" data-id="basic">
+<div class="tier-head"><h2>1. Basic VFX</h2><span>Attacks, weapon, damage and defense</span></div>
+<div class="grid">
+<article class="item" id="lightning-strike" data-find="lightning strike lightningstrike a thick bolt from the sky with an impact blast and lingering static. 上から太い雷が落ち、着弾の衝撃と静電が残ります。 thunderbolt smite sky thunder 落雷 雷"><div class="media"><img loading="lazy" src="clips/x1/lightning_strike.webp" alt="lightning strike"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning strike">lightning strike</span><div class="right"><span class="tag">LightningStrike</span><button class="copy" type="button" data-copy="lightning strike">Copy</button></div></div><p class="desc">A thick bolt from the sky with an impact blast and lingering static.</p></div></article>
+<article class="item" id="chain-lightning" data-find="chain lightning chainlightning jumps from target to target, fixed or moving. it can be drawn with any of the four arcs below. 対象を順に跳んで伝わり、動く敵も追います。稲妻は、単体パーツの4種類の arc から選べます。 bounce arc multi target tesla style pattern shape edge wild fork crossing 連鎖雷 連鎖 種類 形 パターン"><div class="media"><img loading="lazy" src="clips/x1/chain_lightning.webp" alt="chain lightning"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="chain lightning">chain lightning</span><div class="right"><span class="tag">ChainLightning</span><button class="copy" type="button" data-copy="chain lightning">Copy</button></div></div><p class="desc">Jumps from target to target, fixed or moving. It can be drawn with any of the four arcs below.</p></div></article>
+<article class="item" id="lightning-ball" data-find="lightning ball lightningball gathers in the hand, flies, and bursts into a sphere of lightning where it hits. 手元で溜めて飛ばし、当たると稲妻の球になって弾けます。 orb projectile sphere bullet 雷弾 雷球 弾"><div class="media"><img loading="lazy" src="clips/x1/lightning_ball.webp" alt="lightning ball"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning ball">lightning ball</span><div class="right"><span class="tag">LightningBall</span><button class="copy" type="button" data-copy="lightning ball">Copy</button></div></div><p class="desc">Gathers in the hand, flies, and bursts into a sphere of lightning where it hits.</p></div></article>
+<article class="item" id="lightning-beam" data-find="lightning beam lightningbeam a beam that fires at once, with arcs climbing around its core. 溜めなしで撃つ光線です。芯のまわりを電流が走ります。 laser ray rail 雷ビーム 光線 レーザー"><div class="media"><img loading="lazy" src="clips/x1/lightning_beam.webp" alt="lightning beam"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning beam">lightning beam</span><div class="right"><span class="tag">LightningBeam</span><button class="copy" type="button" data-copy="lightning beam">Copy</button></div></div><p class="desc">A beam that fires at once, with arcs climbing around its core.</p></div></article>
+<article class="item" id="lightning-sword" data-find="lightning sword lightningsword current that stays on a blade while it moves. works on any weapon. 動く刀身に電流が走り続けます。どの武器にも付けられます。 weapon enchant blade buff katana 雷の剣 帯電 武器 強化"><div class="media"><img loading="lazy" src="clips/x1/lightning_sword.webp" alt="lightning sword"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning sword">lightning sword</span><div class="right"><span class="tag">LightningSword</span><button class="copy" type="button" data-copy="lightning sword">Copy</button></div></div><p class="desc">Current that stays on a blade while it moves. Works on any weapon.</p></div></article>
+<article class="item" id="lightning-punch" data-find="lightning punch lightningpunch sharp lines of lightning driven through the target, the way the blow was struck. 打撃の当たった点から、打った向きへ稲妻が突き抜けます。 melee electric hit fist impact 雷の拳 打撃 パンチ"><div class="media"><img loading="lazy" src="clips/x1/lightning_punch.webp" alt="lightning punch"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning punch">lightning punch</span><div class="right"><span class="tag">LightningPunch</span><button class="copy" type="button" data-copy="lightning punch">Copy</button></div></div><p class="desc">Sharp lines of lightning driven through the target, the way the blow was struck.</p></div></article>
+<article class="item" id="electric-shock" data-find="electric shock electricshock current crawling over a character that was hit. no bone names needed. 攻撃を受けたキャラクターの体に電流が這います。骨の名前の指定は不要です。 electrocution paralysis stun damage status 感電 麻痺 被弾"><div class="media"><img loading="lazy" src="clips/x1/electric_shock.webp" alt="electric shock"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="electric shock">electric shock</span><div class="right"><span class="tag">ElectricShock</span><button class="copy" type="button" data-copy="electric shock">Copy</button></div></div><p class="desc">Current crawling over a character that was hit. No bone names needed.</p></div></article>
+<article class="item" id="lightning-barrier" data-find="lightning barrier lightningbarrier a shell of current. it ripples when struck, and cracks and bursts when it gives way. 電流の球がキャラを守ります。攻撃を受けると波紋が広がり、耐えきれないと砕けます。 shield guard force field dome defense 雷のバリア シールド 結界 防御"><div class="media"><img loading="lazy" src="clips/x1/lightning_barrier.webp" alt="lightning barrier"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning barrier">lightning barrier</span><div class="right"><span class="tag">LightningBarrier</span><button class="copy" type="button" data-copy="lightning barrier">Copy</button></div></div><p class="desc">A shell of current. It ripples when struck, and cracks and bursts when it gives way.</p></div></article>
 </div>
-
-<script>
-const SHOWCASES = [{"clip": "clips/x1/drawing.webp", "title_en": "Lightning Drawn the Anime Way", "title_ja": "アニメの描き方の稲妻", "desc_en": "Not realistic lightning. Thick trunks against thin branches, sharp bends, a white core with a blue edge. It strikes in an instant and leaves cleanly.", "desc_ja": "写実的な雷ではありません。太い幹と細い枝の強弱、鋭い折れ、白い芯に青い縁。一瞬で走り、潔く消えます。"}, {"clip": "clips/x1/lightning_barrier.webp", "title_en": "Reacts to Your Game", "title_ja": "ゲームの出来事に反応", "desc_en": "The barrier ripples from the side it is struck, then cracks and shatters. Signals mark the moment to deal damage.", "desc_ja": "バリアは攻撃を受けた側から波紋が走り、耐えきれないと砕けます。ダメージの瞬間は合図で受け取れます。"}, {"clip": "clips/x1/magic_circle.webp", "title_en": "11 Single Parts to Build With", "title_ja": "自由に組める単体パーツ11種", "desc_en": "Magic circle, bolts, static, sparks and scorch marks for traps, machines and skills of your own.", "desc_ja": "魔法陣、稲妻、静電、火花、焼け跡。罠や機械、自作のスキルに使えます。"}];
-const ITEMS = [{"name": "lightning strike", "tier": "basic", "tag": "LightningStrike", "en": "A thick bolt from the sky with an impact blast and lingering static.", "ja": "上から太い雷が落ち、着弾の衝撃と静電が残ります。", "kw": "thunderbolt smite sky thunder 落雷 雷", "clip": "lightning_strike"}, {"name": "chain lightning", "tier": "basic", "tag": "ChainLightning", "en": "Jumps from target to target, fixed or moving. It can be drawn with any of the four arcs below.", "ja": "対象を順に跳んで伝わり、動く敵も追います。稲妻は、単体パーツの4種類の arc から選べます。", "kw": "bounce arc multi target tesla style pattern shape edge wild fork crossing 連鎖雷 連鎖 種類 形 パターン", "clip": "chain_lightning"}, {"name": "lightning ball", "tier": "basic", "tag": "LightningBall", "en": "Gathers in the hand, flies, and bursts into a sphere of lightning where it hits.", "ja": "手元で溜めて飛ばし、当たると稲妻の球になって弾けます。", "kw": "orb projectile sphere bullet 雷弾 雷球 弾", "clip": "lightning_ball"}, {"name": "lightning beam", "tier": "basic", "tag": "LightningBeam", "en": "A beam that fires at once, with arcs climbing around its core.", "ja": "溜めなしで撃つ光線です。芯のまわりを電流が走ります。", "kw": "laser ray rail 雷ビーム 光線 レーザー", "clip": "lightning_beam"}, {"name": "lightning sword", "tier": "basic", "tag": "LightningSword", "en": "Current that stays on a blade while it moves. Works on any weapon.", "ja": "動く刀身に電流が走り続けます。どの武器にも付けられます。", "kw": "weapon enchant blade buff katana 雷の剣 帯電 武器 強化", "clip": "lightning_sword"}, {"name": "lightning punch", "tier": "basic", "tag": "LightningPunch", "en": "Sharp lines of lightning driven through the target, the way the blow was struck.", "ja": "打撃の当たった点から、打った向きへ稲妻が突き抜けます。", "kw": "melee electric hit fist impact 雷の拳 打撃 パンチ", "clip": "lightning_punch"}, {"name": "electric shock", "tier": "basic", "tag": "ElectricShock", "en": "Current crawling over a character that was hit. No bone names needed.", "ja": "攻撃を受けたキャラクターの体に電流が這います。骨の名前の指定は不要です。", "kw": "electrocution paralysis stun damage status 感電 麻痺 被弾", "clip": "electric_shock"}, {"name": "lightning barrier", "tier": "basic", "tag": "LightningBarrier", "en": "A shell of current. It ripples when struck, and cracks and bursts when it gives way.", "ja": "電流の球がキャラを守ります。攻撃を受けると波紋が広がり、耐えきれないと砕けます。", "kw": "shield guard force field dome defense 雷のバリア シールド 結界 防御", "clip": "lightning_barrier"}, {"name": "thunderstorm", "tier": "skills", "tag": "Thunderstorm", "en": "A magic circle opens, bolts rain all over it, and a ring of strikes ends it.", "ja": "魔法陣が開き、その中に落雷が降り注ぎ、円状の一撃で締めます。", "kw": "aoe area rain ultimate magic circle 雷の嵐 範囲攻撃 大技", "clip": "thunderstorm"}, {"name": "lightning nova", "tier": "skills", "tag": "LightningNova", "en": "Discharges in every direction from one point. You set how long it lasts.", "ja": "一点から全方向へ放電します。放射の長さは自由に決められます。", "kw": "aoe burst discharge radial 雷の放電 全方位 周囲", "clip": "lightning_nova"}, {"name": "lightning cannon", "tier": "skills", "tag": "LightningCannon", "en": "A magic circle stands up at the muzzle, charges, and fires a heavy beam.", "ja": "発射口に魔法陣が立ち、溜めてから極太の光線を撃ちます。", "kw": "ultimate beam laser charge magic circle 雷砲 砲撃 ビーム", "clip": "lightning_cannon"}, {"name": "static field", "tier": "parts", "tag": "StaticField", "en": "Small discharges crackling in the air until you stop them. For traps, machines and charged rooms.", "ja": "空中で小さな放電が弾け続けます。罠、機械、帯電した部屋に。", "kw": "ambient loop electricity trap machine 静電 帯電 空間 罠", "clip": "static_field"}, {"name": "surface arc", "tier": "parts", "tag": "SurfaceArc", "en": "A discharge spreading over a floor or a wall, with flying sparks.", "ja": "床や壁を電流が走り、火花が飛び散ります。", "kw": "sparks ground wall short circuit bullet hit 面を這う放電 火花 床 壁", "clip": "surface_arc"}, {"name": "scorch mark", "tier": "parts", "tag": "ScorchMark", "en": "A burst that leaves a glowing, smoking burn on the ground.", "ja": "弾けたあとに、赤く熱を持った焦げと煙が地面に残ります。", "kw": "burn scar decal smoke ground 焼け跡 焦げ 煙", "clip": "scorch_mark"}, {"name": "impact burst", "tier": "parts", "tag": "ImpactBurst", "en": "Blades of light thrown out from a point of impact, on a surface or in mid-air.", "ja": "当たった点から光の筋が飛び散ります。地面でも空中でも使えます。", "kw": "flash hit explosion shock parry 着弾の衝撃 閃光 命中", "clip": "impact_burst"}, {"name": "lightning bolt", "tier": "parts", "tag": "LightningBolt", "en": "One branching bolt that leaps out from a point. A number picks another shape.", "ja": "一点から伸びる、枝分かれした一本の稲妻です。数字ひとつで形が変わります。", "kw": "arc branch fork tesla coil wand 稲妻 枝分かれ 放電", "clip": "lightning_bolt"}, {"name": "edge arc", "tier": "parts", "tag": "EdgeArc", "en": "Joins two points with sharp bends and many thin branches. One flash, or until you stop it.", "ja": "2つの点を結ぶ稲妻。鋭い折れと、たくさんの細い枝。一瞬だけでも、止めるまで続けることもできます。", "kw": "electric arc link connect tesla coil electrode spark gap fence 稲妻 2点 つなぐ 放電 電極", "clip": "edge_arc"}, {"name": "wild arc", "tier": "parts", "tag": "WildArc", "en": "Joins two points with one thin line that swells here and there. For tethers and light links.", "ja": "2つの点を結ぶ稲妻。細い一本線で、所々だけ太くなります。つながりや吸収の表現に。", "kw": "electric arc link connect tether drain thin 稲妻 2点 つなぐ 細い 吸収", "clip": "wild_arc"}, {"name": "fork arc", "tier": "parts", "tag": "ForkArc", "en": "Joins two points with a thick trunk and short branches. For heavy discharges.", "ja": "2つの点を結ぶ稲妻。太い幹と短い枝。強い放電に。", "kw": "electric arc link connect thick heavy staff wand 稲妻 2点 つなぐ 太い 放電", "clip": "fork_arc"}, {"name": "crossing arc", "tier": "parts", "tag": "CrossingArc", "en": "Joins two points with thick lines winding around each other. For electric fences and machines.", "ja": "2つの点を結ぶ稲妻。太い線が絡み合います。電撃の柵や機械に。", "kw": "electric arc link connect tesla coil fence machine trap 稲妻 2点 つなぐ 柵 機械 罠", "clip": "crossing_arc"}, {"name": "jagged strike", "tier": "parts", "tag": "JaggedStrike", "en": "A bent, branching bolt from the sky, thinner than lightning strike. Good for storms.", "ja": "lightning strike より細く、折れ曲がって枝分かれする落雷です。嵐の演出に。", "kw": "thunder weather sky ambient 斜めの落雷 雷 天候", "clip": "jagged_strike"}, {"name": "magic circle", "tier": "parts", "tag": "MagicCircle", "en": "Running lightning draws the circle ring by ring; it stands, then fades.", "ja": "稲妻が走って陣を描き、しばらく保ってから薄れます。", "kw": "summon cast rune seal warning area 魔法陣 召喚 詠唱", "clip": "magic_circle"}];
-
-const TEXT = {"en": {"title": "Anime 3D Lightning VFX Kit — Catalog", "sub": "22 lightning and electric VFX for Godot 4 · Click a short name to copy it for your AI coding assistant", "slash": "Slash Kit Catalog", "fire": "Fire Kit Catalog", "full": "Get the Lightning VFX Kit on itch.io →", "ph": "Filter (strike, shield, laser, trap...)", "copy": "Copy", "done": "Copied", "empty": "No VFX match your filter.", "colorsBar": "<strong>Any color:</strong> blue is the default. One property recolors any of the VFX, for example <code>fx.color = Color(\"ff2929\")</code>.", "f1": "Tested on Godot 4.7.2 with Forward+ and Mobile on PC · Commercial use allowed · Contains strong flashing", "f2": "The included AGENTS.md maps every short name to its Godot scene.", "tabs": [["all", "All (22)"], ["basic", "1. Basic VFX (8)"], ["skills", "2. Combined Skills (3)"], ["parts", "3. Single Parts (11)"], ["colors", "Colors"]], "tiers": {"basic": ["1. Basic VFX", "Attacks, weapon, damage and defense"], "skills": ["2. Combined Skills", "Large effects built from the other VFX, one call each"], "parts": ["3. Single Parts", "For small moments, and for building skills of your own"], "colors": ["Colors", "Thunderstorm, Lightning Ball and Lightning Barrier in six colors"]}}, "ja": {"title": "Anime 3D Lightning VFX Kit — 収録VFX一覧", "sub": "Godot 4用の雷・電撃VFX 全22種 · 短縮名をクリックでコピーし、AIアシスタントにそのまま指示できます", "slash": "斬撃キット一覧", "fire": "炎キット一覧", "full": "Lightning VFX Kitを購入 (itch.io) →", "ph": "検索（落雷、防御、罠...）", "copy": "コピー", "done": "完了", "empty": "該当するVFXがありません。", "colorsBar": "<strong>色は自由：</strong>初期設定は青です。設定ひとつで、どのVFXも好きな色に変えられます（例：<code>fx.color = Color(\"ff2929\")</code>）。", "f1": "Godot 4.7.2 の Forward+ と Mobile を PC で確認 · 商用利用可 · 強い点滅を含みます", "f2": "同梱の AGENTS.md に、短縮名と Godot のシーンの対応表があります。", "tabs": [["all", "すべて (22)"], ["basic", "1. 基本のVFX (8)"], ["skills", "2. 組み合わせたスキル (3)"], ["parts", "3. 単体パーツ (11)"], ["colors", "色見本"]], "tiers": {"basic": ["1. 基本のVFX", "攻撃、武器、被弾、防御"], "skills": ["2. 組み合わせたスキル", "ほかのVFXを組み合わせた大型の例。1回の呼び出しで始まります"], "parts": ["3. 単体パーツ", "小さな演出や、自分のスキルを組む時に"], "colors": ["色見本", "雷の嵐、雷弾、雷のバリアを6色で"]}}};
-
-let lang = new URLSearchParams(location.search).get("lang") === "ja" ? "ja" : "en";
-let tab = "all";
-
-function setLang(l){
-  lang = l;
-  document.documentElement.lang = l;
-  document.getElementById("b-en").classList.toggle("on", l === "en");
-  document.getElementById("b-ja").classList.toggle("on", l === "ja");
-  const t = TEXT[l];
-  document.getElementById("u-title").textContent = t.title;
-  document.getElementById("u-sub").textContent = t.sub;
-  document.getElementById("u-slash").textContent = t.slash;
-  document.getElementById("u-fire").textContent = t.fire;
-  document.getElementById("u-full").textContent = t.full;
-  document.getElementById("q-in").placeholder = t.ph;
-  document.getElementById("empty").textContent = t.empty;
-  document.getElementById("u-colors").innerHTML = t.colorsBar;
-  document.getElementById("u-f1").textContent = t.f1;
-  document.getElementById("u-f2").textContent = t.f2;
-
-  document.getElementById("showcase-root").innerHTML = SHOWCASES.map(s => `
-    <div class="note">
-      <img src="${s.clip}" alt="${l === 'ja' ? s.title_ja : s.title_en}">
-      <div>
-        <h3>${l === 'ja' ? s.title_ja : s.title_en}</h3>
-        <p>${l === 'ja' ? s.desc_ja : s.desc_en}</p>
-      </div>
-    </div>`).join("");
-
-  renderTabs();
-  render();
-}
-
-function renderTabs(){
-  const t = TEXT[lang];
-  document.getElementById("tabs-root").innerHTML = t.tabs.map(([id, lbl]) =>
-    `<button class="nav-tab ${tab === id ? 'on' : ''}" onclick="setTab('${id}')">${lbl}</button>`
-  ).join("");
-}
-
-function setTab(id){ tab = id; renderTabs(); render(); }
-
-function copyName(name, btn){
-  navigator.clipboard.writeText(name).then(() => {
-    const t = TEXT[lang];
-    btn.textContent = t.done;
-    btn.classList.add("done");
-    setTimeout(() => { btn.textContent = t.copy; btn.classList.remove("done"); }, 1200);
-  });
-}
-
-function cardHtml(it){
-  const t = TEXT[lang];
-  const desc = lang === "ja" ? it.ja : it.en;
-  return `
-    <article class="item">
-      <div class="media"><img loading="lazy" src="clips/x1/${it.clip}.webp" alt="${it.name}"></div>
-      <div class="meta">
-        <div class="meta-top">
-          <span class="name" onclick="copyName('${it.name}', this.parentElement.querySelector('.copy'))">${it.name}</span>
-          <div class="right-meta">
-            <span class="tag">${it.tag}</span>
-            <button class="copy" onclick="copyName('${it.name}', this)">${t.copy}</button>
-          </div>
-        </div>
-        <p class="desc">${desc}</p>
-      </div>
-    </article>`;
-}
-
-function render(){
-  const root = document.getElementById("root");
-  const q = document.getElementById("q-in").value.trim().toLowerCase();
-  const t = TEXT[lang];
-
-  // a search looks through all the VFX, also from the colour tab, which has none of its own
-  const scope = tab === "colors" && q ? "all" : tab;
-  if (scope === "colors"){
-    document.getElementById("empty").style.display = "none";
-    root.innerHTML = `
-      <section class="tier">
-        <div class="tier-head"><h2>${t.tiers.colors[0]}</h2><span>${t.tiers.colors[1]}</span></div>
-        <div class="color-card"><img src="clips/x1/colors.webp" alt="Thunderstorm, Lightning Ball and Lightning Barrier in six colors"></div>
-      </section>
-`;
-    return;
-  }
-
-  const list = ITEMS.filter(it => {
-    if (scope !== "all" && it.tier !== scope) return false;
-    if (q){
-      const hay = (it.name + " " + it.en + " " + it.ja + " " + it.kw).toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-
-  if (!list.length){
-    root.innerHTML = "";
-    document.getElementById("empty").style.display = "block";
-    return;
-  }
-  document.getElementById("empty").style.display = "none";
-
-  const order = scope === "all" ? ["basic", "skills", "parts"] : [scope];
-  let html = "";
-  for (const tid of order){
-    const sub = list.filter(i => i.tier === tid);
-    if (!sub.length) continue;
-    html += `
-      <section class="tier">
-        <div class="tier-head"><h2>${t.tiers[tid][0]}</h2><span>${t.tiers[tid][1]}</span></div>
-        <div class="grid">${sub.map(cardHtml).join("")}</div>
-      </section>`;
-  }
-  root.innerHTML = html;
-}
-
-setLang(lang);
-</script>
+</section>
+<section class="tier" id="section-skills" data-id="skills">
+<div class="tier-head"><h2>2. Combined Skills</h2><span>Large effects built from the other VFX, one call each</span></div>
+<div class="grid">
+<article class="item" id="thunderstorm" data-find="thunderstorm thunderstorm a magic circle opens, bolts rain all over it, and a ring of strikes ends it. 魔法陣が開き、その中に落雷が降り注ぎ、円状の一撃で締めます。 aoe area rain ultimate magic circle 雷の嵐 範囲攻撃 大技"><div class="media"><img loading="lazy" src="clips/x1/thunderstorm.webp" alt="thunderstorm"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="thunderstorm">thunderstorm</span><div class="right"><span class="tag">Thunderstorm</span><button class="copy" type="button" data-copy="thunderstorm">Copy</button></div></div><p class="desc">A magic circle opens, bolts rain all over it, and a ring of strikes ends it.</p></div></article>
+<article class="item" id="lightning-nova" data-find="lightning nova lightningnova discharges in every direction from one point. you set how long it lasts. 一点から全方向へ放電します。放射の長さは自由に決められます。 aoe burst discharge radial 雷の放電 全方位 周囲"><div class="media"><img loading="lazy" src="clips/x1/lightning_nova.webp" alt="lightning nova"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning nova">lightning nova</span><div class="right"><span class="tag">LightningNova</span><button class="copy" type="button" data-copy="lightning nova">Copy</button></div></div><p class="desc">Discharges in every direction from one point. You set how long it lasts.</p></div></article>
+<article class="item" id="lightning-cannon" data-find="lightning cannon lightningcannon a magic circle stands up at the muzzle, charges, and fires a heavy beam. 発射口に魔法陣が立ち、溜めてから極太の光線を撃ちます。 ultimate beam laser charge magic circle 雷砲 砲撃 ビーム"><div class="media"><img loading="lazy" src="clips/x1/lightning_cannon.webp" alt="lightning cannon"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning cannon">lightning cannon</span><div class="right"><span class="tag">LightningCannon</span><button class="copy" type="button" data-copy="lightning cannon">Copy</button></div></div><p class="desc">A magic circle stands up at the muzzle, charges, and fires a heavy beam.</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-parts" data-id="parts">
+<div class="tier-head"><h2>3. Single Parts</h2><span>For small moments, and for building skills of your own</span></div>
+<div class="grid">
+<article class="item" id="static-field" data-find="static field staticfield small discharges crackling in the air until you stop them. for traps, machines and charged rooms. 空中で小さな放電が弾け続けます。罠、機械、帯電した部屋に。 ambient loop electricity trap machine 静電 帯電 空間 罠"><div class="media"><img loading="lazy" src="clips/x1/static_field.webp" alt="static field"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="static field">static field</span><div class="right"><span class="tag">StaticField</span><button class="copy" type="button" data-copy="static field">Copy</button></div></div><p class="desc">Small discharges crackling in the air until you stop them. For traps, machines and charged rooms.</p></div></article>
+<article class="item" id="surface-arc" data-find="surface arc surfacearc a discharge spreading over a floor or a wall, with flying sparks. 床や壁を電流が走り、火花が飛び散ります。 sparks ground wall short circuit bullet hit 面を這う放電 火花 床 壁"><div class="media"><img loading="lazy" src="clips/x1/surface_arc.webp" alt="surface arc"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="surface arc">surface arc</span><div class="right"><span class="tag">SurfaceArc</span><button class="copy" type="button" data-copy="surface arc">Copy</button></div></div><p class="desc">A discharge spreading over a floor or a wall, with flying sparks.</p></div></article>
+<article class="item" id="scorch-mark" data-find="scorch mark scorchmark a burst that leaves a glowing, smoking burn on the ground. 弾けたあとに、赤く熱を持った焦げと煙が地面に残ります。 burn scar decal smoke ground 焼け跡 焦げ 煙"><div class="media"><img loading="lazy" src="clips/x1/scorch_mark.webp" alt="scorch mark"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="scorch mark">scorch mark</span><div class="right"><span class="tag">ScorchMark</span><button class="copy" type="button" data-copy="scorch mark">Copy</button></div></div><p class="desc">A burst that leaves a glowing, smoking burn on the ground.</p></div></article>
+<article class="item" id="impact-burst" data-find="impact burst impactburst blades of light thrown out from a point of impact, on a surface or in mid-air. 当たった点から光の筋が飛び散ります。地面でも空中でも使えます。 flash hit explosion shock parry 着弾の衝撃 閃光 命中"><div class="media"><img loading="lazy" src="clips/x1/impact_burst.webp" alt="impact burst"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="impact burst">impact burst</span><div class="right"><span class="tag">ImpactBurst</span><button class="copy" type="button" data-copy="impact burst">Copy</button></div></div><p class="desc">Blades of light thrown out from a point of impact, on a surface or in mid-air.</p></div></article>
+<article class="item" id="lightning-bolt" data-find="lightning bolt lightningbolt one branching bolt that leaps out from a point. a number picks another shape. 一点から伸びる、枝分かれした一本の稲妻です。数字ひとつで形が変わります。 arc branch fork tesla coil wand 稲妻 枝分かれ 放電"><div class="media"><img loading="lazy" src="clips/x1/lightning_bolt.webp" alt="lightning bolt"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="lightning bolt">lightning bolt</span><div class="right"><span class="tag">LightningBolt</span><button class="copy" type="button" data-copy="lightning bolt">Copy</button></div></div><p class="desc">One branching bolt that leaps out from a point. A number picks another shape.</p></div></article>
+<article class="item" id="edge-arc" data-find="edge arc edgearc joins two points with sharp bends and many thin branches. one flash, or until you stop it. 2つの点を結ぶ稲妻。鋭い折れと、たくさんの細い枝。一瞬だけでも、止めるまで続けることもできます。 electric arc link connect tesla coil electrode spark gap fence 稲妻 2点 つなぐ 放電 電極"><div class="media"><img loading="lazy" src="clips/x1/edge_arc.webp" alt="edge arc"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="edge arc">edge arc</span><div class="right"><span class="tag">EdgeArc</span><button class="copy" type="button" data-copy="edge arc">Copy</button></div></div><p class="desc">Joins two points with sharp bends and many thin branches. One flash, or until you stop it.</p></div></article>
+<article class="item" id="wild-arc" data-find="wild arc wildarc joins two points with one thin line that swells here and there. for tethers and light links. 2つの点を結ぶ稲妻。細い一本線で、所々だけ太くなります。つながりや吸収の表現に。 electric arc link connect tether drain thin 稲妻 2点 つなぐ 細い 吸収"><div class="media"><img loading="lazy" src="clips/x1/wild_arc.webp" alt="wild arc"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="wild arc">wild arc</span><div class="right"><span class="tag">WildArc</span><button class="copy" type="button" data-copy="wild arc">Copy</button></div></div><p class="desc">Joins two points with one thin line that swells here and there. For tethers and light links.</p></div></article>
+<article class="item" id="fork-arc" data-find="fork arc forkarc joins two points with a thick trunk and short branches. for heavy discharges. 2つの点を結ぶ稲妻。太い幹と短い枝。強い放電に。 electric arc link connect thick heavy staff wand 稲妻 2点 つなぐ 太い 放電"><div class="media"><img loading="lazy" src="clips/x1/fork_arc.webp" alt="fork arc"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="fork arc">fork arc</span><div class="right"><span class="tag">ForkArc</span><button class="copy" type="button" data-copy="fork arc">Copy</button></div></div><p class="desc">Joins two points with a thick trunk and short branches. For heavy discharges.</p></div></article>
+<article class="item" id="crossing-arc" data-find="crossing arc crossingarc joins two points with thick lines winding around each other. for electric fences and machines. 2つの点を結ぶ稲妻。太い線が絡み合います。電撃の柵や機械に。 electric arc link connect tesla coil fence machine trap 稲妻 2点 つなぐ 柵 機械 罠"><div class="media"><img loading="lazy" src="clips/x1/crossing_arc.webp" alt="crossing arc"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="crossing arc">crossing arc</span><div class="right"><span class="tag">CrossingArc</span><button class="copy" type="button" data-copy="crossing arc">Copy</button></div></div><p class="desc">Joins two points with thick lines winding around each other. For electric fences and machines.</p></div></article>
+<article class="item" id="jagged-strike" data-find="jagged strike jaggedstrike a bent, branching bolt from the sky, thinner than lightning strike. good for storms. lightning strike より細く、折れ曲がって枝分かれする落雷です。嵐の演出に。 thunder weather sky ambient 斜めの落雷 雷 天候"><div class="media"><img loading="lazy" src="clips/x1/jagged_strike.webp" alt="jagged strike"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="jagged strike">jagged strike</span><div class="right"><span class="tag">JaggedStrike</span><button class="copy" type="button" data-copy="jagged strike">Copy</button></div></div><p class="desc">A bent, branching bolt from the sky, thinner than lightning strike. Good for storms.</p></div></article>
+<article class="item" id="magic-circle" data-find="magic circle magiccircle running lightning draws the circle ring by ring; it stands, then fades. 稲妻が走って陣を描き、しばらく保ってから薄れます。 summon cast rune seal warning area 魔法陣 召喚 詠唱"><div class="media"><img loading="lazy" src="clips/x1/magic_circle.webp" alt="magic circle"></div><div class="meta"><div class="meta-top"><span class="name" data-copy="magic circle">magic circle</span><div class="right"><span class="tag">MagicCircle</span><button class="copy" type="button" data-copy="magic circle">Copy</button></div></div><p class="desc">Running lightning draws the circle ring by ring; it stands, then fades.</p></div></article>
+</div>
+</section>
+<section class="tier" id="section-colors" data-id="colors" data-extra="1" hidden>
+<div class="tier-head"><h2>Colors</h2><span>Thunderstorm, Lightning Ball and Lightning Barrier in six colors</span></div>
+<div class="sheet"><img loading="lazy" src="clips/x1/colors.webp" alt="Thunderstorm, Lightning Ball and Lightning Barrier in six colors"></div>
+</section>
+<p class="empty" hidden>No effects match your filter.</p>
+<div class="pack-note"><strong>Any color:</strong> blue is the default. One property recolors any of the VFX, for example <code>fx.color = Color("ff2929")</code>.</div>
+<section class="offer closing">
+<div class="panels"><img loading="lazy" src="../lightning/cover.webp" alt="" width="640" height="360"></div>
+<div class="offer-text"><h2>Put all 22 VFX in your game</h2><p>Strike, chain, ball, beam, sword, punch, shock and barrier, plus combined skills and single parts to build with.</p>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/anime-3d-lightning-vfx-kit" target="_blank" rel="noopener">Get it on itch.io</a></div></div>
+</section>
+<section class="more">
+<div class="more-head"><h2>More kits</h2><a href="../">All kits</a></div>
+<div class="kits"><a class="kit" href="../slash/"><img loading="lazy" src="../slash/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>Anime Slash &amp; Impact VFX Kit</h3><div class="facts"><span>63 VFX</span></div></div></a><a class="kit" href="../fire/"><img loading="lazy" src="../fire/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>3D Fire VFX Kit</h3><div class="facts"><span>23 VFX</span></div></div></a><a class="kit" href="../callout/"><img loading="lazy" src="../callout/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>3D Combat Text, Lock-On &amp; Emote VFX Kit</h3><div class="facts"><span>37 VFX</span></div></div></a><a class="kit" href="../splatter/"><img loading="lazy" src="../splatter/cover.webp" alt="" width="640" height="360"><div class="kit-body"><h3>2D &amp; 3D Ink &amp; Gore Blood Splatter VFX</h3><div class="facts"><b>Free</b></div></div></a></div>
+</section>
+<footer><div><p>Tested on Godot 4.7.2 with Forward+ and Mobile on PC · Commercial use allowed · Contains strong flashing</p><p>The included AGENTS.md maps every short name to its Godot scene.</p></div><p>Burnt Fish 焼魚工房<a href="https://burnt-fish.itch.io/" target="_blank" rel="noopener">itch.io</a><a href="https://burntfish.booth.pm/" target="_blank" rel="noopener">BOOTH</a><a href="https://www.youtube.com/@Burnt_Fish_Games" target="_blank" rel="noopener">YouTube</a></p></footer>
+</main>
+<aside class="dock" hidden><div class="dock-in">
+<img src="../lightning/cover.webp" alt="" width="640" height="360"><div class="dock-name"><b>Anime 3D Lightning VFX Kit</b><div class="facts"><span>22 VFX</span></div></div>
+<div class="get"><a class="btn main" href="https://burnt-fish.itch.io/anime-3d-lightning-vfx-kit" target="_blank" rel="noopener">Get it on itch.io</a></div>
+</div></aside>
+<script src="../assets/catalog.js?v=95704588"></script>
 </body>
 </html>
